@@ -5,6 +5,7 @@ country: uae
 category: private-jobs
 author: mr-jay
 date: 2026-11-24T23:12:00+04:00
+updated: 2026-12-15T18:45:00+04:00
 organization: Emirates
 sourceUrl: https://gulfnews.com/business/aviation/emirates-group-offers-more-than-120-jobs-packages-reach-dh12-million-1.500758486
 sourceName: "Gulf News – Emirates Group offers more than 120 jobs, packages reach Dh1.2 million"
@@ -14,7 +15,8 @@ keyPoints:
   - "Emirates is advertising First Officer, Accelerated Command and Direct Entry Captain (A350/A380) jobs, all based in Dubai."
   - "Published total packages run from AED 900,000 a year for a First Officer to AED 1,185,000 for a Captain, tax free."
   - "First Officers need at least 2,000 hours on jets, a valid ICAO ATPL, a Class 1 medical and ICAO English Level 4."
-  - "The Emirates Group careers site listed 127 open jobs on 24 November 2026; the pilot adverts show no closing date."
+  - "Emirates lists pilot roadshows for 2027 in London and Manchester (8–14 January), Brussels (28 February), Macau (15–16 March) and Taipei (18–19 March)."
+  - "The pilot adverts show no closing date; you apply online, free, on the Emirates Group careers site."
 faq:
   - q: "How many flying hours do I need to join Emirates as a pilot?"
     a: "At least 2,000 hours for First Officer, 5,000 hours for Accelerated Command and 7,000 hours for Direct Entry Captain, counted on jet or turboprop multi-crew aircraft as each advert defines."
@@ -30,6 +32,8 @@ faq:
 
 Gulf News reported on 23 November 2026 that the Emirates Group has over 120 vacancies across flying, engineering, IT and airport roles. When we checked the official site on 24 November 2026, it showed 127 open jobs. This article covers only the pilot roles, using the airline's own job adverts.
 
+**Update, 15 December 2026:** the official pilots page now lists 2027 roadshows in the UK, Belgium, Macau and Taiwan (table below). Gulf News reported the same pay packages again on 15 December.
+
 ## Which pilot jobs are open?
 
 All three experienced-pilot roles are based in Dubai. The figures below come from Emirates' own adverts and role pages, checked on 24 November 2026.
@@ -41,11 +45,9 @@ All three experienced-pilot roles are based in Dubai. The figures below come fro
 | Accelerated Command | 5,000 hours, 2,000 in command | ICAO ATPL, Class 1 medical, ICAO English 5+ | Up to AED 970,000 | AED 37,100 |
 | Direct Entry Captain (A350/A380) | 7,000 hours, 3,000 as captain on Airbus FBW | ICAO ATPL, Class 1 medical, ICAO English 5+ | Up to AED 1,185,000 | AED 48,000 |
 
-Monthly cash is Emirates' own figure for basic pay plus flying pay at an average of 85 hours. The total package also counts housing, schooling, insurance, leave tickets and the pension contribution, worked out for a pilot with a spouse and two children.
+Monthly cash is Emirates' figure for basic pay plus flying pay at 85 hours. The total package also counts housing, schooling, insurance, leave tickets and pension, for a pilot with a spouse and two children.
 
 ## Requirements: who can apply?
-
-Each advert lists its own minimums. In plain terms:
 
 **First Officer.** You need 2,000 hours on jets of 20 tonnes or more for the Boeing 777, or on jets of 50 tonnes or more for the A350 and A380. Training (P3), helicopter and piston time does not count. You also need 1,000 hours on the Boeing or Airbus fly-by-wire type you are applying for, you must be flying that type now, and you need 150 hours on it in the last 12 months.
 
@@ -69,15 +71,33 @@ Captains get leave tickets in Business Class that can be upgraded to First. Firs
 2. Check your logbook against the minimums above. Count only the hours each advert accepts.
 3. Prepare scans of the four documents Emirates asks for: your CV, your passport, your ATPL showing the type rating you fly now (or your CPL and ATPL exam results if your ATPL is frozen), and your Class 1 medical certificate.
 4. Press Apply, create a candidate account and upload the documents.
-5. Watch your email for a reply from an @emirates.com address. Emirates also holds pilot roadshows: the pilots page lists dates in Johannesburg and Cape Town (1–5 December), London and Manchester (8–14 January), and later in Brussels, Macau and Taipei. You must register for these on the same page.
+5. Watch your email for a reply from an @emirates.com address.
+6. Optional: register for a pilot roadshow (dates below) to meet the recruitment team.
 
-**Deadline:** no closing date is published on the pilot adverts. Re-check the advert on the careers site before you apply.
+**Deadline:** no closing date is published on the pilot adverts. Re-check the advert before you apply.
+
+## Where are the Emirates pilot roadshows in 2027?
+
+The [Emirates Group careers pilots page](https://www.emiratesgroupcareers.com/pilots/), checked on 15 December 2026, lists these sessions. The South Africa dates have passed.
+
+| City | Date (2027) | Start time | Venue |
+|---|---|---|---|
+| London Stansted | 8 January | 12pm | Novotel London Stansted Airport |
+| London Luton | 9 January | 12pm | Holiday Inn London Luton North |
+| London Gatwick | 10 January | 12pm | Hilton London Gatwick Airport |
+| London Heathrow | 11 January | 12pm | Hyatt Place London Heathrow Airport |
+| Manchester | 13 January; 14 January | 10am, 1pm; 10am | Holiday Inn Manchester Airport |
+| Brussels | 28 February | 10am, 1pm | Sheraton Brussels Airport Hotel |
+| Macau | 15 March; 16 March | 10am, 1pm; 10am | Not published |
+| Taipei | 18 March; 19 March | 10am, 1pm; 10am | Not published |
+
+Book through the "Register now" button beside each session on that page. No session is listed in Pakistan, India or the Gulf, so pilots there should apply online. Emirates can change the list, so re-check it before you book travel.
 
 ## Tips for applicants from Pakistan and India
 
-**Licence and logbook first.** Emirates asks for an ICAO ATPL with a matching Class 1 medical from the same authority. Make sure your licence, type rating and medical are all valid on the day you apply.
+**Licence and logbook first.** Emirates asks for an ICAO ATPL with a matching Class 1 medical from the same authority.
 
-**Attestation.** Degree or school certificates from home may need a UAE stamp. Per the [MOFA attestation service](https://www.mofa.gov.ae/en/Services/Attestation), the ministry confirms seals and signatures on documents issued inside or outside the UAE, together with UAE missions. If Emirates asks for attested certificates after an offer, start early.
+**Attestation.** Degree or school certificates from home may need a UAE stamp. Per the [MOFA attestation service](https://www.mofa.gov.ae/en/Services/Attestation), the ministry confirms seals and signatures on documents issued inside or outside the UAE, together with UAE missions.
 
 **Police clearance.** In India, a Police Clearance Certificate is requested on the [Passport Seva](https://www.passportindia.gov.in/) portal. In Pakistan, ask your provincial police service, and only get one if the employer asks for it.
 
@@ -87,7 +107,7 @@ Captains get leave tickets in Business Class that can be upgraded to First. Firs
 
 **Pakistan: BE&OE and the Protector of Emigrants.** Pakistani workers taking a job abroad register with the Bureau of Emigration and Overseas Employment, which the [Ministry of Overseas Pakistanis](https://ophrd.gov.pk/) lists as one of its departments. The bureau's own site, beoe.gov.pk, did not open from our checks on 24 November 2026, so confirm the current document list and fees there or at your nearest Protectorate office before booking a flight.
 
-**Scam warning.** Emirates' [recruitment fraud page](https://www.emiratesgroupcareers.com/recruitment-fraud/) says it never asks applicants for money, never asks for payment towards travel, visas or permits, and only posts jobs on its official careers site. Real emails come from @emirates.com or @dnata.com. Do not hand any agent money for an Emirates interview, job offer or visa: the real process is free. See our guide to [spotting a fake UAE job offer](/uae/uae-job-offer-scam-warning-signs/) has more warning signs.
+**Scam warning.** Emirates' [recruitment fraud page](https://www.emiratesgroupcareers.com/recruitment-fraud/) says it never asks applicants for money, never asks for payment towards travel, visas or permits, and only posts jobs on its official careers site. Real emails come from @emirates.com or @dnata.com. Do not hand any agent money for an Emirates interview, job offer or visa: the real process is free. Our guide to [spotting a fake UAE job offer](/uae/uae-job-offer-scam-warning-signs/) has more warning signs.
 
 Not a pilot? Our [Emirates cabin crew requirements guide](/uae/emirates-cabin-crew-requirements-how-to-apply-2026/) covers the cabin crew route.
 
