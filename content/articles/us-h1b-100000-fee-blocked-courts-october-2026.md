@@ -71,4 +71,4 @@ DHS has also proposed a **$103,265 fee** on new cap-subject petitions through fo
 - [USCIS: proclamation alert](https://www.uscis.gov/newsroom/alerts/presidential-proclamation-on-restriction-on-entry-of-certain-nonimmigrant-workers)
 - [First Circuit opinion denying a stay](https://www.ca1.uscourts.gov/sites/ca1/files/opnfiles/26-1699O-01A.pdf)
 
-Related: [H-1B layoff checks and social media screening](/usa/us-h1b-layoffs-scrutiny-social-media-screening-visas/) and [USCIS plans to end deference for H-1B extensions](/usa/uscis-proposes-ending-deference-h1b-l1-extensions/).
+Related: [H-1B layoff checks and social media screening](/usa/us-h1b-layoffs-scrutiny-social-media-screening-visas/) and [USCIS plans to end deference for H-1B extensions](/usa/uscis-proposes-ending-deference-h1b-l1-extensions/). Looking at US government work instead? Read [whether Pakistanis and other non-citizens can get US federal jobs](/usa/usajobs-can-non-citizens-apply-federal-jobs/).

@@ -24,7 +24,10 @@ faq:
     a: "No. Under the Decreto Flussi the Italian employer, or an authorised representative, applies for the work permit (nulla osta). You need a real job offer first, then you apply for the visa at the Italian embassy."
   - q: "How do I avoid Italy work visa scams?"
     a: "Nobody can guarantee a click-day slot. Do not pay agents without a written job offer you can verify, and use only licensed overseas employment promoters registered with Pakistan's Bureau of Emigration."
+noindex: true # merged into the Italy click day 2027 guide, 16 Dec 2026
 ---
+
+> **Updated guide:** the full, current steps are in our [Italy click day 2027 guide for workers from Pakistan](/europe/italy-decreto-flussi-2026-2028-work-visas-click-day-2027/).
 
 Italy has given Pakistan a dedicated quota of **10,500 jobs over three years**, according to Pakistan's Ministry of Overseas Pakistanis and Human Resource Development. Italy is the first European country to give Pakistan its own labour quota.
 

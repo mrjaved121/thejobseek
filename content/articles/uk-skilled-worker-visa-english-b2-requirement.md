@@ -72,4 +72,4 @@ You do not need to prove English if you are a national of a listed **majority En
 - [GOV.UK: approved Secure English Language Tests](https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt)
 - [GOV.UK: Explanatory memorandum to HC 1333](https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025/explanatory-memorandum-to-the-statement-of-changes-to-the-immigration-rules-hc-1333-14-october-2025-accessible)
 
-Also read about the [UK rule changes from 8 October 2026](/uk/uk-immigration-rules-changes-8-october-2026/) and why [overseas care worker visas are closed](/uk/uk-care-worker-visa-overseas-recruitment-closed-options/).
+Also read about the [UK immigration rule changes in 2026 for Pakistani workers](/uk/uk-immigration-rules-changes-8-october-2026/) and why [overseas care worker visas are closed](/uk/uk-care-worker-visa-overseas-recruitment-closed-options/).

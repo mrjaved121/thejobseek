@@ -1,6 +1,5 @@
 ---
 title: "Qatar Airways Cabin Crew Requirements 2026: Steps to Apply"
-seoTitle: "Qatar Airways Cabin Crew Requirements 2026: Arm Reach, Benefits and How to Apply"
 description: "Qatar Airways cabin crew requirements 2026: 212 cm arm reach, 10 years of schooling, fluent English, Doha base. Benefits, apply steps, Pakistan/India tips."
 country: qatar
 category: guides
