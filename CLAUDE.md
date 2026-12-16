@@ -9,10 +9,28 @@ currently not indexed": 152 pages, only 26 indexed). Impressions fell from 340�
 (21–25 Oct 2026) to almost zero after 342 articles in four weeks (56 on one day).
 Fewer, deeper, more useful pages win.
 
+## Strategy (owner, 16 Dec 2026): follow the Travelaxis playbook
+Travelaxis gets steady Google views from one kind of page: an evergreen, Pakistan-first guide
+("<country> visit visa from Pakistan") that fully solves one searched problem, repeated for each
+country. TheJobSeek now does the same for jobs. News is the exception, not the main product.
+- Work through `content-queue.md` in order: take the first unchecked topic, write the guide (or
+  improve the existing page it names), and tick it (`- [x]`) in the same commit.
+- Pakistan first: write for a reader in Pakistan (India second). Use the queue's main keyword,
+  which says "from Pakistan" / "for Pakistani", in the title, description, first sentence and
+  first tag. Give costs in PKR as well as the local currency when an official source states them.
+- Main keyword difficulty under 20, never above 30 (confirm with Google autocomplete and the
+  first page of results, as the routine prompt explains). New queue ideas need an autocomplete
+  check before they are added.
+- Every guide links to 2–3 related TheJobSeek guides (work visa ↔ protector ↔ attestation ↔
+  medical ↔ "how to get a job in …"), so the series forms one connected cluster.
+- When the queue is empty, add the next topics from its "Ideas waiting for a demand check" list
+  after checking demand, before writing.
+
 ## Pace
-- Morning run: ONE evergreen guide (category `guides`) + at most ONE hiring news article.
-- Evening run: at most TWO hiring news articles.
-- Never more than 4 new articles in a Dubai day (`npm run check:quality` fails at 5).
+- Morning run: ONE guide from `content-queue.md` (category `guides`). No news in the morning.
+- Evening run: ONE more guide from the queue, OR at most ONE hiring news article if a strong Gulf
+  story with an official apply page broke that day. Never both.
+- So at most 2 new articles in a Dubai day (`npm run check:quality` still fails at 5).
 - Publishing nothing is better than publishing a weak article.
 
 ## Every article must pass `npm run check:quality` before pushing
