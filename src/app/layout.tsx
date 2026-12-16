@@ -9,7 +9,7 @@ import { organizationSchema, websiteSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `UAE & Gulf Job News: Jobs, Hiring & Visa Updates | ${SITE.name}`,
+    default: `Jobs & Work Visa Guides: UAE, USA and Gulf | ${SITE.name}`,
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,

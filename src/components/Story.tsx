@@ -5,12 +5,21 @@ import Thumb from "./Thumb";
 
 type Variant = "lead" | "card" | "list" | "river" | "text";
 
+/** Guides show when they were last updated; news shows its publication date. */
+function StoryDate({ a }: { a: Article }) {
+  return a.category === "guides" && a.updated ? (
+    <time dateTime={a.updated}>Updated {formatDate(a.updated)}</time>
+  ) : (
+    <time dateTime={a.date}>{formatDate(a.date)}</time>
+  );
+}
+
 function Meta({ a }: { a: Article }) {
   const domain = sourceDomain(a);
   const closing = isClosingSoon(a);
   return (
     <div className="story-meta">
-      <time dateTime={a.date}>{formatDate(a.date)}</time>
+      <StoryDate a={a} />
       {domain && " "}
       {domain &&
         (a.sourceOfficial ? (
@@ -65,7 +74,7 @@ export default function Story({ a, variant = "card", priority = false }: { a: Ar
         <Link href={href} tabIndex={-1} aria-hidden className="story-media"><Thumb a={a} size="sm" /></Link>
         <div className="story-body">
           <h3 className="story-title"><Link href={href}>{a.title}</Link></h3>
-          <div className="story-meta"><time dateTime={a.date}>{formatDate(a.date)}</time></div>
+          <div className="story-meta"><StoryDate a={a} /></div>
         </div>
       </article>
     );
