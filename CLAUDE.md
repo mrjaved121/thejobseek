@@ -12,7 +12,11 @@ Fewer, deeper, more useful pages win.
 ## Strategy (owner, 16 Dec 2026): follow the Travelaxis playbook
 Travelaxis gets steady Google views from one kind of page: an evergreen, Pakistan-first guide
 ("<country> visit visa from Pakistan") that fully solves one searched problem, repeated for each
-country. TheJobSeek now does the same for jobs. News is the exception, not the main product.
+country. TheJobSeek now does the same for jobs.
+- NO SHORT NEWS (owner, 16 Dec 2026). Publish full guides only. A big hiring story (for example
+  a named Gulf employer recruiting from Pakistan with an official apply page) is not written as
+  news: turn it into a full guide on that employer or job ("<employer> jobs from Pakistan: how
+  to apply"), or use it as a fresh example inside a queue guide.
 - Work through `content-queue.md` in order: take the first unchecked topic, write the guide (or
   improve the existing page it names), and tick it (`- [x]`) in the same commit.
 - Pakistan first: write for a reader in Pakistan (India second). Use the queue's main keyword,
@@ -27,10 +31,9 @@ country. TheJobSeek now does the same for jobs. News is the exception, not the m
   after checking demand, before writing.
 
 ## Pace
-- Morning run: ONE guide from `content-queue.md` (category `guides`). No news in the morning.
-- Evening run: ONE more guide from the queue, OR at most ONE hiring news article if a strong Gulf
-  story with an official apply page broke that day. Never both.
-- So at most 2 new articles in a Dubai day (`npm run check:quality` still fails at 5).
+- Morning run: ONE guide from `content-queue.md` (category `guides`).
+- Evening run: ONE more guide from the queue (category `guides`). No news.
+- So 2 guides a Dubai day, never more (`npm run check:quality` still fails at 5).
 - Publishing nothing is better than publishing a weak article.
 
 ## Every article must pass `npm run check:quality` before pushing
@@ -45,8 +48,11 @@ country. TheJobSeek now does the same for jobs. News is the exception, not the m
    Emigrants, beoe.gov.pk; India: eMigrate, ECR/ECNR, emigrate.gov.in), verified on the official
    site in the same run, plus a scam warning (never pay an agent for a job, visa or interview).
 7. At least two independent sources: the employer's or government's own page plus one more.
-8. Length: news 700–1,200 words; guides 1,100–1,800 words. No padding, no boilerplate blocks,
-   no visible keyword lines.
+8. Length (from 17 Dec 2026): guides 1,800–2,500 words, never under 1,500 (`check:quality`
+   enforces 1,500). Length must come from useful detail, not filler: a comparison or cost table,
+   every document with where to get it in Pakistan, fees in PKR and local currency, timelines,
+   common refusal or rejection reasons, a checklist, 6–8 FAQs. No padding, no boilerplate
+   blocks repeated from other guides, no visible keyword lines.
 9. Skip stories the big outlets already cover in full unless we add the official requirements,
    apply page, salary, deadline and steps. No official apply page → don't publish.
 
