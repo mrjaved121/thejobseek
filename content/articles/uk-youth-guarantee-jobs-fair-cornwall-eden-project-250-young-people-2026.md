@@ -23,6 +23,7 @@ faq:
     a: "Young people under 25 in Great Britain, who should be offered a job, education, an apprenticeship, a traineeship, work experience or a sector-based work academy place."
   - q: "When is the next fair?"
     a: "DWP says at least one fair will be held in every region but has not published dates. Ask your local Jobcentre."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young people across Britain have a new route to work through **Youth Guarantee jobs fairs**. The first one in Cornwall, held at the **Eden Project**, drew **more than 500 young people**, and **over 250** left with a job opportunity, the Department for Work and Pensions (DWP) said on **30 October 2026**.

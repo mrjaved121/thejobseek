@@ -24,6 +24,7 @@ faq:
     a: "Construction should start in early 2027. Ryanair's original plan aimed for operations in late 2028; no new date has been given."
   - q: "Where can I apply for Ryanair engineering jobs?"
     a: "On Ryanair's official careers site, which lists engineering and apprentice roles, including positions at Shannon."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Ryanair** has won planning permission for a **€50 million** aircraft maintenance expansion at **Shannon Airport** in Co Clare. The airline said on **22 October 2026** that the new hangar will bring **more than 400 high-skilled jobs** and a new **engineering academy** to train hundreds of aircraft mechanics.

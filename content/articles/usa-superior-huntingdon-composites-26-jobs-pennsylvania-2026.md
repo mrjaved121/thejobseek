@@ -23,6 +23,7 @@ faq:
     a: "At 1200 Susquehanna Avenue, Huntingdon, Pennsylvania."
   - q: "When was it announced?"
     a: "Pennsylvania's Department of Community and Economic Development announced it on 28 October 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for **Pennsylvania manufacturing jobs**: **Superior Huntingdon Composites** will put **$4.4 million** into its plant in **Huntingdon** to bring a long-idle production line back to life, creating **26 new full-time jobs** over three years. The state's Department of Community and Economic Development (DCED) announced the project on **28 October 2026**.

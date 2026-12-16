@@ -23,6 +23,7 @@ faq:
     a: "Report to the government entity named in their nomination, starting Tuesday 3 November 2026, to complete the hiring procedures on schedule."
   - q: "How do Kuwaitis register for government jobs?"
     a: "Through the Civil Service Commission's central employment system, which matches registered citizens to vacancies in government bodies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Kuwait government jobs** are being filled this week. The **Civil Service Commission (CSC)** has nominated **882 Kuwaiti men and women** for positions in government institutions, as part of the national employment plan. Nominees were asked to report to their assigned employers from **Tuesday 3 November 2026**.

@@ -24,6 +24,7 @@ faq:
     a: "Atmos Renewables. Vestas supplies the turbines and state-owned Synergy will buy the power."
   - q: "When will the wind farm be finished?"
     a: "It is expected to be operating by late 2028."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Building work has officially begun on the **Parron Maam Marang wind farm** in Western Australia, a **470 MW** project that will create **up to 400 jobs at the peak of construction**. The start was announced over the weekend and reported by RenewEconomy on **26 October 2026**.

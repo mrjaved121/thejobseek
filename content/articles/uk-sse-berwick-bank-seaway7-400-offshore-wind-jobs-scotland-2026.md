@@ -24,6 +24,7 @@ faq:
     a: "Not yet. Seaway7 is preferred supplier; the final award depends on SSE's final investment decision, expected in late 2027."
   - q: "How can I apply for SSE jobs?"
     a: "SSE lists its vacancies, apprenticeships and early-careers schemes on its official careers site, careers.sse.com."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 A major offshore wind contract is set to bring hundreds of skilled jobs to Scotland. **SSE Renewables** has chosen Aberdeen-based **Seaway7** as preferred supplier for key construction work at the **Berwick Bank B** offshore wind farm, a deal expected to support about **400 skilled offshore jobs in Scotland**, Project Scotland reported on **20 October 2026**.

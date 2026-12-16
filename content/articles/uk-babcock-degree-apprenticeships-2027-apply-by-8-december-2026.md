@@ -25,6 +25,7 @@ faq:
     a: "No. Babcock says only one application is reviewed per cycle, and only the first one received is considered."
   - q: "Can international applicants apply to Babcock?"
     a: "All staff need at least a BPSS security check, which usually means the right to work in the UK and three or more years of UK residency."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Babcock degree apprenticeships for 2027 are open now: the defence company is taking applications for Degree Apprenticeships in England and Graduate Apprenticeships in Scotland, and the listings we checked close on 8 December 2026.** You apply directly on Babcock's own careers site, the programmes start in September 2027, and you earn a salary while the company pays for your degree.

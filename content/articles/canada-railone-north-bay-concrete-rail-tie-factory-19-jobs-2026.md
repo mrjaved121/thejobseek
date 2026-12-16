@@ -23,6 +23,7 @@ faq:
     a: "The Northern Ontario Heritage Fund Corporation is providing $1 million to refurbish a building, buy equipment and support marketing."
   - q: "How can I apply for RailOne jobs in North Bay?"
     a: "Hiring details have not been published yet. Watch for RailOne job postings and contact the North Bay employment services office."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Ontario jobs** are coming to the North. **RailOne Rainbow Canada Corp.** is setting up a **concrete railroad tie factory in North Bay**, backed by **$1 million** from Ontario's Northern Ontario Heritage Fund Corporation (NOHFC). The project is expected to create **19 jobs**.

@@ -25,6 +25,7 @@ faq:
     a: "The notice lists $56,992 during the academy. Entry-level patrol pay is about $78,000 from January 2027 and $82,540 from October 2027 under the new contract."
   - q: "How old do you have to be to join Laredo PD?"
     a: "The city's published minimum standards say 21 to 42, or 18 to 20 with 60 college hours, an associate degree or two years of honorable military service."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Laredo Police Department application for 2026 opens on Monday 30 November and closes on Saturday 12 December, the department announced on 12 November.** New officers earn $56,992 while in the academy, and base pay reaches $82,540 from October 2027. Information and the application link are on the official recruiting site, JoinLaredoPD.com.

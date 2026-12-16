@@ -25,6 +25,7 @@ faq:
     a: "The event is listed as EU/EEA only, so it is aimed at people who can already work in Germany without a visa."
   - q: "How do I register?"
     a: "Register for free on the official European Job Days event page and apply to jobs listed there."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for **jobs in Germany for foreigners**? The EU's job mobility network **EURES** is hosting an online recruitment event called **"Direct to Deutschland"** on **18 November 2026**. **20 employers** will offer **41 permanent jobs** in Germany, and registration is already open.

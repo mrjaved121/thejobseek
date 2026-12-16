@@ -24,6 +24,7 @@ faq:
     a: "Engineering, mechanic and apprentice vacancies are advertised on the engineering section of Ryanair's official careers website."
   - q: "Does Ryanair take apprentices in Portugal?"
     a: "Yes. Apprenticeship roles are part of the 150 jobs, and the airline has partnerships with Portuguese training organisations."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Ryanair opened a €40 million maintenance facility at Porto Airport on 10 November 2026 and says it will create more than 150 engineering, mechanic and apprenticeship jobs in northern Portugal.** The new two-bay hangar triples the airline's maintenance space in the city. Roles are advertised on the [Ryanair engineering careers page](https://careers.ryanair.com/engineering/).

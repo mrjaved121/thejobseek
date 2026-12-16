@@ -23,6 +23,7 @@ faq:
     a: "No. The programme is aimed at moving these job titles to Omani nationals."
   - q: "When does the Local Content Certificate apply to government bodies?"
     a: "From 2027, for government entities covered by the Tenders Law."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Oman is widening its **Omanisation jobs** drive in the oil and gas industry, with a programme aimed at filling **130 job titles** at service companies and contractors with Omani nationals. The plan was reviewed by the **Executive Committee for Local Content** at its second meeting of 2026, chaired by Minister of Economy **Dr Khamis bin Saif al Jabri**, the Oman Observer reported.

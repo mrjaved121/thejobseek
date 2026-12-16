@@ -24,6 +24,7 @@ faq:
     a: "Friday 6 and Saturday 7 November 2026, 10am to 2pm, at 14650 Santa Fe Trail Dr., Lenexa, Kansas."
   - q: "How do I apply for UPS seasonal jobs?"
     a: "Complete an application on the official UPS jobs website first, then attend the job fair, or apply online if you cannot attend."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The holiday rush means big **seasonal jobs USA** hiring in the Kansas City area. In **Lenexa, Kansas**, **UPS** needs **over 1,500 seasonal staff** for the holiday peak, paying **$21 to $37 an hour**, and is holding job fairs on **6 and 7 November 2026**.

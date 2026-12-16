@@ -24,6 +24,7 @@ faq:
     a: "Use the participant application on the official site, 2026seouljobfair.com. Pre-registered visitors can enter without queuing, the site says."
   - q: "How many companies are at the Seoul Global Job Fair?"
     a: "Korea JoongAng Daily reports that 91 companies will operate recruitment and promotional booths."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Seoul Global Job Fair 2026 takes place on Wednesday 18 November, from 10am to 5pm, at SETEC in Gangnam, with 91 companies meeting foreign job seekers.** The Seoul Metropolitan Government hosts it, and visitors can register and reserve 20-minute interviews on the official website before the day.

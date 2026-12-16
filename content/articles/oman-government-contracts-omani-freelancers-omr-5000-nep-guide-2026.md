@@ -23,6 +23,7 @@ faq:
     a: "Omani nationals who work as independent freelancers, are not in a regular job and hold an official freelance licence."
   - q: "Where will the government freelance projects be advertised?"
     a: "Through official government platforms, licensed freelance channels and official media outlets, according to the guide."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Oman jobs** opportunities are opening for self-employed nationals. Oman's **National Employment Program (NEP)** has published a guide that lets government bodies award services and projects worth **up to OMR 5,000** directly to **Omani freelancers** who are not in regular employment. The guide was reported on 2 November 2026.

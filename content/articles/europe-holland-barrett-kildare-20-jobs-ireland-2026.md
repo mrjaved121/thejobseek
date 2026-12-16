@@ -23,6 +23,7 @@ faq:
     a: "€17.5 million over three years: €8.2m new investment in online fulfilment and €9.3m in store fulfilment."
   - q: "When do Irish orders start shipping from Ireland?"
     a: "From November 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Health and wellness retailer **Holland & Barrett** is bringing new **jobs in Ireland** to County Kildare. The company announced on **28 October 2026** a **€17.5 million** investment in its Irish business over three years, which will create around **20 new roles** in **Kildare town**, plus 6 to 10 indirect jobs in the area.

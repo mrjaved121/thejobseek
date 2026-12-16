@@ -24,6 +24,7 @@ faq:
     a: "NHS England released the August 2026 workforce statistics on 29 October 2026."
   - q: "Where do I apply for NHS jobs?"
     a: "On the official NHS Jobs website, jobs.nhs.uk, where NHS trusts in England and Wales post their vacancies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for anyone searching for **NHS jobs**: the number of qualified clinical staff working in the NHS in England grew by **13,047 full-time equivalents (FTE)** in the year to August 2026. NHS England published the figures on **29 October 2026**, and they show clinical hiring is still growing even though the wider workforce shrank slightly.

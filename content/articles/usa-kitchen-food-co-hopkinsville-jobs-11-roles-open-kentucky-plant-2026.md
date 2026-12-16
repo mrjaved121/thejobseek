@@ -24,6 +24,7 @@ faq:
     a: "When the project was announced in December 2024, the state said it could create up to 925 jobs as operations expand."
   - q: "Where is the Kitchen Food Co plant?"
     a: "It is on Frank Yost Lane, just outside Pembroke in Christian County, close to the T.RAD North America and Krusteaz sites."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Kitchen Food Co Hopkinsville jobs are open today: the Australian ready-meal maker started production at its first US factory on 19 October 2026 and its official job board lists 11 roles at the Kentucky plant.** You apply online, straight to the company, through its US careers page. No recruiter is needed and applying costs nothing.

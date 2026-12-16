@@ -23,6 +23,7 @@ faq:
     a: "The Australian Government funds it and the NSW Government delivers it through the Sustainable Communities Program."
   - q: "How do I find jobs from these projects?"
     a: "There is no single application page. Contact the businesses directly or watch local job boards and council notices in the region."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Regional towns in southern New South Wales are set for a jobs boost, a welcome piece of **Australia hiring 2026** news for people who want to work outside the big cities. On **27 October 2026**, Regional NSW Minister **Tara Moriarty** announced **$50 million** for **20 business projects** in the southern Murray-Darling Basin. Together they are expected to **create and retain 624 jobs**.

@@ -23,6 +23,7 @@ faq:
     a: "King Saud University offers a renewable energy master's with hydrogen courses, and King Fahd University of Petroleum and Minerals offers a related undergraduate concentration."
   - q: "What skills will Saudi green hydrogen jobs need?"
     a: "Experts point to specialised technical, engineering and vocational skills in hydrogen production, storage and use, supported by closer links between universities and industry."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **NEOM jobs** in clean energy are on the horizon. Saudi Arabia is preparing to start commercial operations at the **world's largest green hydrogen plant**, in **NEOM's industrial city of Oxagon**, in **2027**, and experts say the country now needs to train enough Saudis to run this new industry, Arab News reported on 6 November 2026.

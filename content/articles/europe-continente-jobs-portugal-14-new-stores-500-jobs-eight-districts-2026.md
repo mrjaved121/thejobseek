@@ -24,6 +24,7 @@ faq:
     a: "Apply online through the MC (Sonae) recruitment site, where store operator vacancies are listed by shop and town."
   - q: "Will Continente hire local people for the new stores?"
     a: "Yes. The company says recruitment will favour people already living in the communities where the stores open."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Continente jobs in Portugal are about to grow: the supermarket chain will open 14 new stores in eight districts over the next three months and says the openings will create more than 500 jobs.** Hiring will favour people who live close to each new shop, and vacancies are posted on the [MC recruitment site](https://recrutamento.sonae.pt/SonaeMC/go/Oportunidade/9025202/), the careers portal of the Sonae business that owns the brand.

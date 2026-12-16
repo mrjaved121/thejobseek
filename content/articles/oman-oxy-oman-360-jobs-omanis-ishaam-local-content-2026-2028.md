@@ -24,6 +24,7 @@ faq:
     a: "The Ishaam roles are aimed at Omani nationals; expats can still check Oxy's global careers site for other openings."
   - q: "How do I apply for jobs at Oxy Oman?"
     a: "Use Occidental's official careers website and filter for Oman, and watch for openings at Oxy Oman's contractors and suppliers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Occidental Oman (Oxy Oman) says its Ishaam programme will secure 360 more jobs for Omani nationals between 2026 and 2028, on top of 89 jobs created in 2024 and 2025.** The figures were shared at the company's 2026 local content event in Muscat on 9 November, where it also signed three new agreements with Omani suppliers. Omanis interested in the oil and gas sector can check Occidental's [official careers site](https://www.oxy.com/careers/) and watch for roles at the firm's contractors.

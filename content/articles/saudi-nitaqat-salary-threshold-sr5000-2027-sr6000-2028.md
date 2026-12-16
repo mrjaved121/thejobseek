@@ -24,6 +24,7 @@ faq:
     a: "Private-sector companies covered by Nitaqat Saudization targets, and Saudi nationals working or job hunting in the private sector."
   - q: "Does it apply to expat salaries?"
     a: "No. The threshold is about how Saudi nationals are counted in a company's Saudization percentage."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi job seekers in the private sector are set to see better starting pay offers. The **Ministry of Human Resources and Social Development** announced on **25 October 2026** that the monthly salary a Saudi employee must earn to count fully under the **Nitaqat** Saudization programme will rise in two steps, first to **SR5,000** and then to **SR6,000**.

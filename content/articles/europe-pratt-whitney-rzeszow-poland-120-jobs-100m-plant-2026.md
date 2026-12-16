@@ -24,6 +24,7 @@ faq:
     a: "Critical rotating engine parts, such as turbine and compressor disks, for commercial and military jet engines."
   - q: "How many people does RTX employ in Poland?"
     a: "More than 9,500 people across Pratt & Whitney, Collins Aerospace and Raytheon."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Poland's aerospace sector keeps growing, bringing new **jobs in Poland** for engineers and skilled machinists. US engine maker **Pratt & Whitney** has started building a **$100 million** facility in **Rzeszów**, south-east Poland, which will create **more than 120 jobs**. The work began on **23 October 2026**, and the plant is due to be up and running in **2028**.

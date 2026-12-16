@@ -24,6 +24,7 @@ faq:
     a: "Homes across Teesside, County Durham and North Yorkshire."
   - q: "How do I apply for Amazon jobs in Teesside?"
     a: "Through Amazon's official jobs website, amazon.jobs, by searching for Stockton-on-Tees or Teesside roles."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Teesside jobs** are now available in logistics. **Amazon** has opened a **£40 million delivery station** near **Ingleby Barwick** in Stockton-on-Tees, creating **100 jobs**. The site, called **DZM1**, has started sending parcels to homes across Teesside, County Durham and North Yorkshire.

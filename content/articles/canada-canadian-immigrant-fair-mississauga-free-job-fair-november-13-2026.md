@@ -24,6 +24,7 @@ faq:
     a: "INsauga reports it is open to skilled immigrants, newcomers, international students and Canadians looking for work, study or networking."
   - q: "What should I bring to the fair?"
     a: "Bring printed copies of a Canadian-style resume, a short introduction about yourself and a way to take notes on employers you meet."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Canadian Immigrant Fair in Mississauga takes place tomorrow, Friday 13 November 2026, from 10am to 3pm at the Living Arts Centre, and it is free to attend.** Newcomers can meet hiring employers and recruiters face to face, have a resume reviewed and sit in on career talks. Register on the organiser's own page before you go; nobody needs to pay or use an agent to get in.

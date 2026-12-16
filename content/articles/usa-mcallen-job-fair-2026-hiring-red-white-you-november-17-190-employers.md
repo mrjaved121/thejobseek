@@ -24,6 +24,7 @@ faq:
     a: "No. Veterans get the first hour, but Workforce Solutions says the event is free and open to the general public."
   - q: "Do I need to register for the McAllen job fair?"
     a: "No. The organiser says preregistration is not required. Just arrive with résumés and dress professionally."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The McAllen job fair 2026, called Hiring Red, White & You!, is on Tuesday 17 November, and over 190 employers will be recruiting inside the McAllen Convention Center.** Veterans go in at 8:30am and everyone else from 9:30am to 1pm. It costs nothing and you do not have to sign up first.

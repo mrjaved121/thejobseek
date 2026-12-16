@@ -25,6 +25,7 @@ faq:
     a: "You must be a Kenyan citizen and a TSC-registered teacher. Primary posts need at least a P1 certificate; junior and secondary posts need at least a Diploma in Education."
   - q: "Can I apply for more than one TSC vacancy?"
     a: "No. TSC says a candidate who fills in more than one employment application form will be disqualified."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Kenya's Teachers Service Commission (TSC) is hiring 7,720 teachers for public primary, junior and secondary schools, with applications open from 10 November until midnight on 23 November 2026.** The posts are permanent and pensionable. Only applications made through the [TSC online portal](https://teachersonline.tsc.go.ke/) will be accepted.

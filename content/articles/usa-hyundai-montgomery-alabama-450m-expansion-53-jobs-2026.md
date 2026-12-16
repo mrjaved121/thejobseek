@@ -22,6 +22,7 @@ faq:
     a: "The new roles average $30.03 an hour, which works out at roughly $62,467 a year."
   - q: "Where do I apply for Hyundai jobs in Montgomery?"
     a: "Openings at the plant are listed on HMMA's official job search page at hmmausa.com."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 There is fresh **US hiring 2026** news from the car industry. **Hyundai Motor Manufacturing Alabama (HMMA)** said on 28 October that it will spend close to **$450 million** upgrading its factory in **Montgomery, Alabama**, a move that brings **53 new full-time jobs** paying an average of **$30.03 an hour**. Governor Kay Ivey joined company leaders for the announcement.

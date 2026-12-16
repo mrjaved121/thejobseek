@@ -23,6 +23,7 @@ faq:
     a: "Winners included QNB, Ooredoo, Katara Hospitality, Hassad Food, Microsoft Doha, Commercial Bank, Visit Qatar and Qatar Red Crescent Society."
   - q: "When is the next Qatarisation award?"
     a: "The second edition of the award is planned for 2028."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 There is good news for Qataris weighing up **Qatar jobs** outside government. Figures shared on **27 October 2026** show that **more than 8,500 Qataris** have been appointed to roles in private-sector companies since 2022. The numbers came out at the first **Qatar Private Sector Nationalisation Award** ceremony, where the employers doing the most to recruit and develop national talent were honoured.

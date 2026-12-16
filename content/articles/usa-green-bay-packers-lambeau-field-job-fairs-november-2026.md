@@ -24,6 +24,7 @@ faq:
     a: "At least 16 for guest services and security positions, according to the Packers."
   - q: "Can I apply for Packers jobs online?"
     a: "Yes. If you cannot attend a job fair, apply online through the Packers' official employment page at packers.com/employment."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Football fans looking for **seasonal jobs USA** can work at one of America's most famous stadiums. The **Green Bay Packers** are holding two **walk-in job fairs** at **Lambeau Field** in November 2026, with **on-site interviews** for gameday guest services, security and food and beverage roles.

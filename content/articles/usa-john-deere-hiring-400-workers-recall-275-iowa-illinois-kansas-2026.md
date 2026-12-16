@@ -24,6 +24,7 @@ faq:
     a: "No. The company has not published salaries or how many roles go to each site."
   - q: "How do I apply for John Deere jobs?"
     a: "Through the official John Deere careers site, jobs.deere.com, where you can search by location."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring 2026** gets a lift from farm machinery giant **John Deere**. In a statement on **30 October 2026**, the company said it plans to take on **400+ new workers** at factories and a parts centre in **Iowa, Illinois and Kansas** over the next few months. It is also calling back **more than 275 laid-off workers** in Waterloo, Iowa.

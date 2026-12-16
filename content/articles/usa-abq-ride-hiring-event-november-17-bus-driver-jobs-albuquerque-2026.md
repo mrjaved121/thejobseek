@@ -24,6 +24,7 @@ faq:
     a: "Motorcoach Operators are eligible for $2,500 without a CDL or $5,000 with a CDL. The city says the money is paid in instalments."
   - q: "Do I have to RSVP for the ABQ RIDE job fair?"
     a: "No. The city encourages an RSVP through its event page, but walk-ins are welcome. Applying online first speeds things up."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The ABQ RIDE hiring event takes place on Tuesday 17 November 2026 at America's Job Center Albuquerque, where the city's transit department will interview people for bus driver jobs and may hand out conditional job offers the same day.** You do not need a commercial driver's licence (CDL) to apply, training is paid for, and new Motorcoach Operators can receive a hiring bonus of up to $5,000. Successful candidates could start work as early as 30 November.

@@ -23,6 +23,7 @@ faq:
     a: "More than 20, including the Orange County Sheriff's Office, across a range of industries."
   - q: "What should I bring to the job fair?"
     a: "Several copies of your CV, and be ready to network and interview with employers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Job hunters in Central Florida have a fresh chance to meet employers. **CareerSource Central Florida's** annual **Paychecks for Patriots** job fair takes place on **Tuesday 10 November 2026** in **Orlando**, with **more than 20 employers**. It is organised in honour of veterans but is **open to all job seekers**.

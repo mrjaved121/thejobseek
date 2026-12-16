@@ -24,6 +24,7 @@ faq:
     a: "Veterans, transitioning service members, military spouses and anyone in the community looking for work."
   - q: "What should I do before the job fair?"
     a: "Create or update your account on ConnectingColorado.gov and check the participating employer list on the Pikes Peak Workforce Center website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring 2026** continues in Colorado. **Pikes Peak Workforce Center** and **USAA** will host the annual **Community & Veterans Job Fair** on **Tuesday 10 November 2026** in Colorado Springs, with **up to 150 employers** ready to talk to job seekers about current openings. Anyone looking for work can attend.

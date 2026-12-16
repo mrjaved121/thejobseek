@@ -24,6 +24,7 @@ faq:
     a: "Not yet confirmed. The government says build timeframes and milestones will be announced later."
   - q: "Who will build the trains?"
     a: "No manufacturer has been chosen. An expression of interest for train makers opened in September 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **Hunter region** is set to become home to New South Wales' next generation of trains. The NSW Government has named a former **Glencore** mine site at **Teralba**, in Lake Macquarie, as its **preferred location** for a new state-owned train factory, it announced on **20 October 2026**.

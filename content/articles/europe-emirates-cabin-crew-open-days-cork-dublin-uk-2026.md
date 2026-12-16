@@ -24,6 +24,7 @@ faq:
     a: "Age 21+, height 160 cm or more with a 212 cm reach, fluent English, 1 year of hospitality or customer service experience, Grade 12 education and no visible tattoos in uniform."
   - q: "How much do Emirates cabin crew earn?"
     a: "Emirates says basic pay is AED 4,980 a month plus flying pay, for an average of about AED 11,244 a month."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dubai airline **Emirates** is recruiting **cabin crew in Ireland**, starting with a walk-in **open day in Cork on Wednesday 28 October**. The event was flagged by Yay Cork on **27 October 2026**, and the airline's own careers site lists more open days in **Dublin** and across the **UK** through November.

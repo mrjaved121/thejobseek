@@ -24,6 +24,7 @@ faq:
     a: "The company has not said. Check each job advert and the UK register of licensed sponsors before applying from abroad."
   - q: "Where do I apply for Camlin jobs?"
     a: "On the official Camlin Group careers page, which links to its current vacancies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Engineers and tech workers hunting for **jobs in UK with visa sponsorship** should keep an eye on Northern Ireland. **Camlin Group**, a Lisburn company that makes monitoring technology for power grids and railways, says it will create **at least 100 new jobs** through a **£20 million** investment, The Irish News reported on 30 October 2026. BBC News NI also covered the plan the next day.

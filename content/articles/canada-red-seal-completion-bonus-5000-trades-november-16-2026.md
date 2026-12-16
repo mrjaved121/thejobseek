@@ -25,6 +25,7 @@ faq:
     a: "Journeypersons who completed an apprenticeship and were certified in an eligible Red Seal trade on or after 1 April 2025. The government's release says applicants must be Canadian citizens, permanent residents or protected persons."
   - q: "Can temporary foreign workers get the Red Seal bonus?"
     a: "According to the government's announcement, the bonus is for citizens, permanent residents and protected persons, not people on temporary permits."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada is short of skilled trades workers, and Ottawa is now paying people to finish their training. A new **$5,000 Red Seal Completion Bonus** opens for applications on **16 November 2026**. For newcomers looking at **Canada jobs for foreigners**, it is a reminder that the trades are one of the country's strongest hiring areas – and that permanent residents can share in the rewards.

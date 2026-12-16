@@ -25,6 +25,7 @@ faq:
     a: "General Duty Recruits need a KCSE mean grade of D plain and must be 18 to 26 years old."
   - q: "Do I pay anything for KDF recruitment?"
     a: "No. The Ministry of Defence says recruitment is free and that paying a bribe is a criminal offence."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **KDF recruitment 2026 runs from 14 to 28 December, and Nairobi has 18 sub-county slots at 17 venues between Monday 14 and Monday 21 December.** General Duty Recruits simply go to the centre for their sub-county on the right day. Cadets, Specialist Officers and Tradesmen/women must instead apply online at recruit.mod.go.ke by 12 December 2026. Everything is free.

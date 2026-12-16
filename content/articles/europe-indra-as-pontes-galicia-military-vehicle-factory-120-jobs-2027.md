@@ -24,6 +24,7 @@ faq:
     a: "Military vehicles including bridge-layers, amphibious combat vehicles for the Marines and wheeled self-propelled howitzers."
   - q: "Do I need to speak Spanish to work at Indra?"
     a: "For a factory in Galicia, Spanish is very likely to be needed for most roles. Check each job ad for language requirements."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Spain's defence industry is growing, bringing new **Europe jobs for foreigners** and local workers with technical skills. On **28 October 2026**, defence and technology group **Indra** presented its new military vehicle factory in **As Pontes**, in the province of A Coruña, Galicia. The plant will create **70 to 120 direct, highly skilled jobs** and start production in **2027**.

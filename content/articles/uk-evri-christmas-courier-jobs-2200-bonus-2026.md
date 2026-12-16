@@ -24,6 +24,7 @@ faq:
     a: "No. Evri couriers are self-employed and are paid per parcel, plus any bonus they qualify for."
   - q: "How do I become an Evri courier?"
     a: "Apply through the 'Be a courier' page on Evri's official website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Parcel firm **Evri** is signing up new **self-employed couriers** across the UK for its Christmas rush, and eligible starters can collect **up to £2,200 in bonuses**. Weekly top-ups of **£200 to £250** begin after five delivery days and run until **January 2027**. You can apply through the "Be a courier" page on Evri's official website.

@@ -24,6 +24,7 @@ faq:
     a: "Use Konecta's official Portugal careers portal at talentok.grupokonecta.com/web/portugal. Open the offers list or send a spontaneous application with your CV."
   - q: "Do I need experience for Konecta contact centre jobs?"
     a: "Konecta's Portugal careers portal says its contact centre area does not require previous experience, although individual offers set their own requirements."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Konecta Lisbon jobs are set to rise sharply: the customer experience group will open a new service centre in the Portuguese capital in the first quarter of 2027 and expects to create 700 new jobs in Portugal during that year.** Hiring runs through Konecta's own Portugal careers portal, where you can view offers or leave your CV today, so there is no need to wait for the building to open.

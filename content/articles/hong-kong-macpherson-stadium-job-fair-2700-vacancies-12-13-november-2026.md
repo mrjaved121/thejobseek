@@ -24,6 +24,7 @@ faq:
     a: "The Labour Department says most vacancies offer monthly salaries between HK$12,000 and HK$25,000."
   - q: "Do I need experience or a degree to get a job at the fair?"
     a: "Mostly not. About 94 per cent of vacancies ask for Secondary Seven education or below, and around 52 per cent accept applicants without relevant experience."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The MacPherson Stadium job fair in Mong Kok takes place on 12 and 13 November 2026, with more than 60 employers offering over 2,700 vacancies and interviews on the spot.** Hong Kong's Labour Department is running the event, called the Opening Up a New Terrain Job Fair. Entry is free, and the vacancy details are on the department's [Interactive Employment Service website](https://www2.jobs.gov.hk/0/en/jobfairs/).

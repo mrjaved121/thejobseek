@@ -22,6 +22,7 @@ faq:
     a: "Bloomberg plans to double its Irish headcount by 2030. It did not give an exact number of new jobs."
   - q: "What roles is Bloomberg hiring for in Dublin?"
     a: "Mainly software engineering, product development and data operations roles linked to its DL+ enterprise data platform."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Financial data giant **Bloomberg** plans to **double its workforce in Ireland** by the end of the decade, after already doubling its Dublin team over the past 12 months. The plan, backed by **IDA Ireland**, was announced on **20 October 2026**.

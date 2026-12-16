@@ -24,6 +24,7 @@ faq:
     a: "The Australian Resources and Energy Employer Association says 24,000 new workers will be needed by 2027."
   - q: "Do North West Queensland mines hire FIFO workers?"
     a: "Yes. AIC Mines says it prefers local staff first, then FIFO workers based in Townsville and Brisbane."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Copper mines in **North West Queensland** are restarting and expanding, and employers say they cannot find enough workers. That is good news for job seekers with trade or engineering skills, ABC News reported on **27 October 2026**.

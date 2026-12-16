@@ -25,6 +25,7 @@ faq:
     a: "On USAJOBS, the federal job site. The forest's Fire Hire page explains which announcements to use."
   - q: "Is housing provided?"
     a: "Government housing may be offered at some duty stations, but not at all of them."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Want to spend 2027 outdoors fighting fires? The **Klamath National Forest** in **Northern California** is hiring **temporary seasonal workers** for its **2027 field season**, including **wildland firefighters, fire lookouts and animal packers**. Applications are made on **USAJOBS** and must be in by **November 12, 2026**, so there are only a few days left.

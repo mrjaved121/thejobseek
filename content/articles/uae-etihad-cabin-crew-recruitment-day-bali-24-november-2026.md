@@ -24,6 +24,7 @@ faq:
     a: "The Bali posting says up to AED 10,000 a month tax-free, including pay for flight hours and layovers, depending on the roster."
   - q: "What are the Etihad cabin crew requirements?"
     a: "At least 21 years old, a high school certificate, fluent English, and no tattoos or piercings visible in uniform."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Etihad cabin crew recruitment day in Bali takes place on Tuesday 24 November 2026 at 9:00 AM, and registration is open now on Etihad's official careers platform.** The jobs are based in Abu Dhabi, with tax-free pay of up to AED 10,000 a month. You cannot simply turn up: apply online, and Etihad invites the candidates it shortlists.

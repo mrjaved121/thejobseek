@@ -24,6 +24,7 @@ faq:
     a: "The company says thousands of Canadian jobs, including in its supply chain, but has not given an exact figure."
   - q: "What is the DHC-515?"
     a: "An amphibious waterbomber that scoops water from lakes to fight wildfires, also known as the Canadair 515."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **De Havilland Aircraft of Canada** will hire new staff across five Canadian cities after signing a financing deal worth up to **$2.5 billion** to **double production** of its DHC-515 firefighting aircraft, the company announced on 30 October 2026. It is one of the biggest **Canada hiring 2026** stories in aerospace, with the company saying the expansion will support thousands of jobs.

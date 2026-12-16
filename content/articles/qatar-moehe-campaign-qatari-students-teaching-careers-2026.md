@@ -23,6 +23,7 @@ faq:
     a: "It is a teacher-preparation programme the ministry presented to students alongside Qatar University's College of Education courses as a route into teaching."
   - q: "Which schools took part in the first phase?"
     a: "Two girls' and two boys' government secondary schools in Doha: Al Ab, Mohammed bin Abdulaziz Al Mana, Al Sailiya and Hamad bin Abdullah bin Jassim."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Qatari students interested in **Qatar government jobs** are being encouraged to look at teaching. The **Ministry of Education and Higher Education (MoEHE)** has launched the first phase of a campaign urging Qatari students to become teachers, presenting it as a stable, well-paid career with clear promotion paths.

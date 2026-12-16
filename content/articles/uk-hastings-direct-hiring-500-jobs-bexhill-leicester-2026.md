@@ -23,6 +23,7 @@ faq:
     a: "Yes. The hiring plan includes graduate and apprentice places as well as roles for experienced professionals."
   - q: "What jobs are open at Hastings Direct?"
     a: "Customer service, claims handling, pricing, underwriting, commercial, data and technology roles."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Graduates and career changers interested in insurance have a fresh target. **Hastings Direct**, the UK online car and home insurer, plans to add **500-plus staff within a year**, mostly at its **Bexhill-on-Sea** and **Leicester** sites. It wants experienced hires, **graduates and apprentices**, so watch its official careers channels for new adverts.

@@ -24,6 +24,7 @@ faq:
     a: "Not most of them. Only 23% see generative AI as a threat to their long-term job security."
   - q: "What matters to UAE employees besides pay?"
     a: "Career progression, flexibility and learning opportunities are becoming more important alongside salary."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The market for **UAE jobs** looks lively heading into 2027. Recruitment firm **Michael Page** launched its **UAE Salary Guide 2027** in Dubai on **27 October 2026**, and its message for job seekers is upbeat: employers are hiring at encouraging levels, demand for specialist skills is holding up, and **78% of professionals** say they are open to a new role.

@@ -25,6 +25,7 @@ faq:
     a: "Apply on hiring.amazon.ca, Amazon's only official hiring site. Jobs are posted on a rolling basis and can fill fast."
   - q: "Can Amazon seasonal jobs become permanent?"
     a: "Yes. Amazon says seasonal workers can move into permanent roles."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for work before the holidays? **Amazon** is hiring about **9,000 seasonal workers across Canada** for the 2026 holiday rush. That is up by more than **25%** from the roughly 7,000 seasonal staff it hired last year, according to reports published on **20–22 October 2026**.

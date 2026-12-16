@@ -26,6 +26,7 @@ faq:
     a: "More than 20,000 completed applications arrived in the first 48 hours."
   - q: "What happens at a Future Perfects audition?"
     a: "You answer one question on camera in about four minutes. There is nothing to prepare in advance."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dubai's **Museum of the Future** has been flooded with interest in its **Future Perfects** hiring drive. It received **more than 20,000 completed applications in just 48 hours**, WAM reported, in a story carried by Gulf News on **24 October 2026**. The campaign website logged **42,000 visits** in the same two days.

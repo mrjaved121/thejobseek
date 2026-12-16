@@ -24,6 +24,7 @@ faq:
     a: "Candidates take a driving assessment, a written assessment and an interview. Those who pass are booked for a medical."
   - q: "How do I contact Bus Éireann recruitment?"
     a: "Through the official Bus Éireann careers website or by email at recruitment@buseireann.ie."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for **jobs in Ireland** that you can land in a single day? **Bus Éireann**, the national bus and coach operator, has announced two new recruitment events for **professional bus drivers** and **heavy vehicle mechanics**. The first is an **open evening in Limerick on Wednesday 11 November 2026**, followed by an **open day in Cork on Wednesday 9 December**, according to the company's official careers site.

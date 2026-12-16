@@ -24,6 +24,7 @@ faq:
     a: "Posted bands on 15 November 2026 included $200K–$600K for several engineering and research roles and $180K–$300K for Deployment Lead, plus equity. Sales roles showed no band."
   - q: "Does Aaru offer remote work or visa sponsorship?"
     a: "The job adverts describe Aaru as an in-person company working five days a week in the office. They also list visa sponsorship and relocation support among the benefits."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Aaru careers in New York are about to grow fast: the AI company intends to create over 650 jobs in the city within five years, and its official job board already lists 27 open roles in NYC.** Many engineering and research posts advertise pay from $200,000 a year plus equity. You apply directly at aaru.com/careers.
