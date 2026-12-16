@@ -67,4 +67,4 @@ Another change from **8 October 2026** protects workers: anyone on a Skilled Wor
 - [GOV.UK: Health and Care Worker visa, your job](https://www.gov.uk/health-care-worker-visa/your-job)
 - [GOV.UK: Victims freed from abusive employers under new visa rules](https://www.gov.uk/government/news/victims-freed-from-abusive-employers-under-new-visa-rules)
 
-See also: [UK Skilled Worker English requirement is now B2](/uk/uk-skilled-worker-visa-english-b2-requirement/) and [Italy's 497,550 work visa quota](/europe/italy-decreto-flussi-2026-2028-work-visas-click-day-2027/).
+See also: [UK Skilled Worker English requirement is now B2](/uk/uk-skilled-worker-visa-english-b2-requirement/) and [Italy click day 2027 and work visas from Pakistan](/europe/italy-decreto-flussi-2026-2028-work-visas-click-day-2027/).

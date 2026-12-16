@@ -35,7 +35,7 @@ Bulletin), and warn about "visa sponsorship job" scams and fake agents. Use the 
 - [ ] Degree attestation for UAE in Pakistan: HEC, MOFA and UAE embassy steps [degree attestation for uae in pakistan]
 - [ ] Improve: usa-teacher-jobs-for-foreigners-shortage-how-to-apply-j1-2026 → J-1 visa for Pakistanis: teacher, intern and trainee routes, fees and steps [j1 visa for pakistani]
 - [ ] "Free visa" jobs in Dubai for Pakistanis: what it really means and the risks [jobs in dubai for pakistani with free visa]
-- [ ] Improve: usajobs-can-non-citizens-apply-federal-jobs (top page in Search Console: 215 impressions, 0 clicks) [can non citizens apply for federal jobs]
+- [x] Improve: usajobs-can-non-citizens-apply-federal-jobs (top page in Search Console: 215 impressions, 0 clicks) [can non citizens apply for federal jobs]
 - [ ] Teaching jobs in Dubai for Pakistani teachers: licence, schools, how to apply [teaching jobs in dubai for pakistani]
 
 ## 2. Paperwork every Pakistani worker needs (all countries)
