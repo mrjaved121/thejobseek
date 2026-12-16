@@ -47,12 +47,29 @@ function checkArticle(file, data, body) {
   return problems;
 }
 
+// Internal article links must point to a published file: a link to a draft is a 404 on the live site.
+function brokenLinks(body) {
+  return [...body.matchAll(/\]\(\/([a-z-]+)\/([a-z0-9-]+)\/?(?:#[^)]*)?\)/g)]
+    .filter(([, section]) => !['jobs', 'category', 'author'].includes(section))
+    .filter(([, country, slug]) => {
+      const file = path.join(DIR, `${slug}.md`);
+      if (!fs.existsSync(file)) return true;
+      const { data } = matter(fs.readFileSync(file, 'utf8'));
+      return data.draft || data.country !== country;
+    })
+    .map(([, country, slug]) => `/${country}/${slug}/`);
+}
+
 const perDay = {};
 let failed = 0;
 let checked = 0;
 for (const name of fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort()) {
   const { data, content } = matter(fs.readFileSync(path.join(DIR, name), 'utf8'));
   if (data.draft || data.noindex || !data.date) continue;
+  for (const link of brokenLinks(content)) {
+    failed += 1;
+    console.log(`✗ ${name}\n    - broken internal link ${link} (missing page, draft or wrong country)`);
+  }
   const date = new Date(data.date);
   const isNew = date >= CUTOFF || isLong(data);
   if (!isNew && !reportAll) continue;

@@ -4,12 +4,12 @@ export const SITE = {
   name: "TheJobSeek",
   domain: "thejobseek.com",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://thejobseek.com").replace(/\/$/, ""),
-  tagline: "UAE & Gulf job news",
+  tagline: "Jobs & work visa guides",
   alternateNames: ["The Job Seek", "TheJobSeek.com", "thejobseek.com"],
   // Add every official profile you create (LinkedIn page, X, YouTube, Google Business, etc.): used in schema sameAs.
   profiles: [] as string[],
   description:
-    "Daily job news for the UAE and Gulf: who is hiring, official apply links, salaries and work visa updates, plus jobs in the UK, USA and Europe.",
+    "Step-by-step job and work visa guides for the UAE, USA and Gulf: requirements, costs, documents and official links for job seekers in Pakistan and India.",
   locale: "en",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@thejobseek.com",
   social: {
@@ -88,6 +88,15 @@ export const ESSENTIAL_GUIDES: { country: string; slug: string; label: string }[
   { country: "uae", slug: "how-to-find-a-job-in-uae-guide", label: "How to find a job in the UAE" },
   { country: "uae", slug: "uae-end-of-service-gratuity-calculation-guide", label: "UAE gratuity calculator guide" },
   { country: "uae", slug: "uae-job-offer-scam-warning-signs", label: "How to spot a fake UAE job offer" },
+];
+
+// "Start here" list on the homepage, in the order a job seeker needs them. A guide that is missing or hidden is skipped.
+export const START_HERE: { slug: string; label: string }[] = [
+  { slug: "how-to-find-a-job-in-uae-guide", label: "Find a job in the UAE" },
+  { slug: "uae-job-offer-scam-warning-signs", label: "Check that a job offer is real" },
+  { slug: "uae-work-permit-types-mohre-13-explained", label: "Check your UAE work permit online" },
+  { slug: "world-wafid-medical-appointment-booking-fee-result-unfit-2026", label: "Book your Wafid (GAMCA) medical" },
+  { slug: "saudi-arabia-saudi-work-visa-for-pakistani-workers-2026-steps-fees-protector", label: "Get a Saudi work visa from Pakistan" },
 ];
 
 export const CATEGORIES = taxonomy.categories as Record<string, { name: string; description: string }>;

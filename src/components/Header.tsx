@@ -22,7 +22,7 @@ export default function Header() {
         <div className="wrap utility-inner">
           <TodayDate />
           <span className="utility-sep" aria-hidden>|</span>
-          <span className="utility-note">Job &amp; work visa news for the Gulf and the world</span>
+          <span className="utility-note">Job &amp; work visa guides for Pakistan, India and the Gulf</span>
         </div>
       </div>
 
@@ -71,9 +71,9 @@ export default function Header() {
             <span className="visually-hidden">All countries</span>
           </Link>
           <div className="nav-inner">
-            <NavLinks items={[{ href: "/", label: "Home" }, { href: "/jobs/", label: "Jobs" }, ...nav.map((c) => ({ href: `/${c}/`, label: COUNTRIES[c].name }))]} />
+            <NavLinks items={[{ href: "/", label: "Home" }, { href: "/category/guides/", label: "Guides" }, { href: "/jobs/", label: "Jobs" }, ...nav.map((c) => ({ href: `/${c}/`, label: COUNTRIES[c].name }))]} />
           </div>
-          <Link href="/search/" className="nav-icon" title="Search news">
+          <Link href="/search/" className="nav-icon" title="Search">
             <Icon d={<><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></>} />
             <span className="visually-hidden">Search</span>
           </Link>

@@ -70,3 +70,4 @@ Short existing guides (300–530 words) to rewrite to 2,000+ words, same check f
 uae-job-offer-scam-warning-signs, kuwait-labour-law-private-sector-leave-indemnity-notice,
 qatar-minimum-wage-1000-riyals-allowances, canada-noc-teer-categories-explained,
 canada-employment-insurance-ei-new-workers-2026.
+Also: uae-labour-law-guide-private-sector-workers (pillar page, hidden until rewritten; the sidebar links to it).

@@ -120,7 +120,7 @@ The ministry calls this service "Submit labour complaints (individuals)". Its pa
 
 **India: eMigrate, ECR and ECNR.** Oman appears in the list of ECR (notified) countries served by India's [eMigrate portal](https://emigrate.gov.in/) on 7 December 2026. According to the portal's FAQ, an ECR passport holder heading to one of these countries is cleared online by the Protector of Emigrants, and someone hired directly by an Omani employer applies for emigrant registration on the public eMigrate site. If your passport is ECNR, read the portal's current rules for Oman before you fly.
 
-**Scam warning.** Never pay an agent for a job, visa or interview in Oman. Article 31 bans recruiters from charging workers for a job, and genuine contracts are approved through the Ministry of Labour. Pakistani readers can [check whether a promoter is licensed](/pakistan/verify-licensed-overseas-employment-promoter-pakistan/) before handing over a passport.
+**Scam warning.** Never pay an agent for a job, visa or interview in Oman. Article 31 bans recruiters from charging workers for a job, and genuine contracts are approved through the Ministry of Labour. Read the [warning signs of a fake Gulf job offer](/uae/uae-job-offer-scam-warning-signs/) before handing over a passport.
 
 There is no closing date for any of this: these are standing rights under the law, and the Ministry of Labour can update its decisions, so check its site before you act. Comparing countries? Read our [UAE working hours and overtime guide](/uae/uae-working-hours-overtime-pay-rules/) and the [Kuwait labour law guide](/kuwait/kuwait-labour-law-private-sector-leave-indemnity-notice/). This guide is general information, not legal advice.
 

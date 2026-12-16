@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "static-out", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "4173", "--bind", "127.0.0.1", "--directory", "out"], "port": 4173 }
+  ]
+}

@@ -113,7 +113,7 @@ These points matter when you sign a Saudi job, because they shape what you can c
 
 **India: eMigrate, ECR and ECNR.** India's official [eMigrate site](https://emigrate.gov.in/) names Saudi Arabia among 18 ECR countries. If your passport is ECR, you need emigration clearance before you leave, and a Pravasi Bharatiya Bima Yojana (PBBY) policy covering INR 10 lakh (the premium is INR 275 for a two-year policy, INR 375 for three years). ECNR holders can register voluntarily. If your dues are unpaid, the portal's Pravasi Bhartiya Sahayata Kendra helpline is 1800 11 3090 (WhatsApp +91 74283 21144).
 
-**Scam warning.** Article 40 puts recruitment fees on the employer. Never pay an agent for a Saudi job, visa or interview, and never sign away your end-of-service rights to get a release. Pakistani readers can [check that a promoter is licensed](/pakistan/verify-licensed-overseas-employment-promoter-pakistan/) before dealing with one.
+**Scam warning.** Article 40 puts recruitment fees on the employer. Never pay an agent for a Saudi job, visa or interview, and never sign away your end-of-service rights to get a release. Our list of [warning signs of a fake job offer](/uae/uae-job-offer-scam-warning-signs/) shows what to look for.
 
 ## Quick checklist before you leave a Saudi job
 
