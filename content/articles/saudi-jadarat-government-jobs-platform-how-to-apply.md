@@ -25,6 +25,7 @@ faq:
     a: "Choose 'New User', log in through Nafath with your national ID, complete your profile and verify your email and mobile number."
   - q: "Do I need to pay to apply on Jadarat?"
     a: "No. Applying on Jadarat is free, so never pay anyone to submit an application."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Jadarat** is Saudi Arabia's official job platform for both **government and private sector** vacancies. It is run by the **Human Resources Development Fund (HRDF)** and replaced the older Jadara system. Most Saudi public sector jobs are advertised here.

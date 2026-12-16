@@ -17,14 +17,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: u("/jobs/"), lastModified: latest, changeFrequency: "hourly", priority: 0.9 },
     ...jobCountries().map(({ country }) => ({ url: u(`/jobs/${country}/`), lastModified: latest, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: u("/countries/"), lastModified: latest, changeFrequency: "daily", priority: 0.6 },
-    ...enabledCountries.filter((c) => all.some((a) => a.country === c)).map((c) => ({
+    ...enabledCountries.filter((c) => getIndexable().some((a) => a.country === c)).map((c) => ({
       url: u(`/${c}/`),
       lastModified: latest,
       changeFrequency: "hourly" as const,
       priority: 0.9,
     })),
     ...Object.keys(CATEGORIES)
-      .filter((c) => getByCategory(c).length > 0)
+      .filter((c) => getByCategory(c).some((a) => !a.noindex))
       .map((c) => ({ url: u(`/category/${c}/`), lastModified: latest, changeFrequency: "daily" as const, priority: 0.7 })),
     ...getIndexable().map((a) => ({
       url: u(articlePath(a)),

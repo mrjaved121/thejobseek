@@ -24,6 +24,7 @@ faq:
     a: "The Wage Protection System, through which private companies registered with MoHRE must pay wages, or through another system approved by the ministry."
   - q: "What happens to UAE employers who pay salaries late?"
     a: "They can face penalties, including fines and a freeze on issuing new work permits. Repeat cases can be referred to the authorities."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you work in the UAE private sector, there is now a fixed date when your salary is legally due. Under **Ministerial Resolution No. 340 of 2026** from the Ministry of Human Resources and Emiratisation (MoHRE), in force since **1 June 2026**, wages for each month are due on the **first day of the following calendar month**.

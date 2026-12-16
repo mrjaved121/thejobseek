@@ -24,6 +24,7 @@ faq:
     a: "It is a new three-year phase of the Developed Nitaqat programme that started in 2026. HRSD says it aims to localize more than 340,000 additional private sector jobs, with targets set by sector and company size."
   - q: "Does the Nitaqat phase end in 2029?"
     a: "HRSD has said the phase runs for three years starting in 2026 but has not published a specific end year."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia has made several big Saudization moves in 2026 that change which private sector jobs expats can get. The **Ministry of Human Resources and Social Development (HRSD)** has set a **60% quota in marketing and sales**, completed the **100% localization of 69 admin jobs**, and launched a **new Nitaqat phase** to localize more than **340,000** jobs.

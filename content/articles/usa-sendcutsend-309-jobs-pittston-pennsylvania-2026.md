@@ -25,6 +25,7 @@ faq:
     a: "Go to SendCutSend's official careers page and click View Openings. If Pittston roles are not listed yet, you can submit your resume to the company's talent community."
   - q: "What does SendCutSend make?"
     a: "Custom laser-cut and CNC-machined parts in metal and wood, ordered online and shipped quickly to customers."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Online parts manufacturer **SendCutSend** is coming to north-eastern Pennsylvania with **309 new jobs**. The company will invest **$63.2 million** in a new plant in **Pittston, Luzerne County**, Governor Josh Shapiro announced on **20 October 2026**.

@@ -25,6 +25,7 @@ faq:
     a: "The number of accounting workers is multiplied by 50% and rounded to the nearest whole number. For example, 23 accountants means 12 must be Saudi."
   - q: "What salary must a Saudi accountant earn to count toward Saudization?"
     a: "At least SAR 6,000 a month for bachelor's degree holders and SAR 4,500 for diploma holders."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia moves to the **second phase** of its accounting Saudization drive on **27 October 2026**. From that date, private-sector establishments with **five or more workers in accounting professions** must make sure **50%** of those roles are held by Saudi nationals, up from 40%.

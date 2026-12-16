@@ -22,6 +22,7 @@ faq:
     a: "The UAE has many fast-growing small and mid-sized firms that need senior skills but cannot always hire a full-time executive, so part-time leadership roles are in demand."
   - q: "Where did the applicants come from?"
     a: "Non-resident applicants came from 27 countries, with Europe making up 36% and South Asia 24%."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UAE is the top choice for senior leaders looking for flexible work abroad. New figures from **Fractional**, a network of part-time C-suite executives, show that **73%** of members who applied to work in another country chose **Dubai or Abu Dhabi**. Khaleej Times reported the data on **21 October 2026**.

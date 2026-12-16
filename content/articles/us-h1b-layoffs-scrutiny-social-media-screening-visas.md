@@ -25,6 +25,7 @@ faq:
     a: "The order covers the Departments of State, Labor and Homeland Security. Labor's Wage and Hour Division must also review past Labor Condition Application data."
   - q: "Does the executive order cancel my existing H-1B?"
     a: "No. It does not revoke existing petitions."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US authorities are looking harder at **H-1B employers that cut staff** and at the **online activity of visa applicants**. Two separate measures are now in force.

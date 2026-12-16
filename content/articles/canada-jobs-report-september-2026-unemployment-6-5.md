@@ -22,6 +22,7 @@ faq:
     a: "Alberta, which added 23,000 jobs, and its unemployment rate fell to 6.4%."
   - q: "Which sectors lost jobs in Canada in September 2026?"
     a: "Educational services (−35,000), health care and social assistance (−23,000) and manufacturing (−13,000)."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada's job market weakened for a second straight month. According to **Statistics Canada's Labour Force Survey**, released on **9 October 2026**, employment fell by **68,000** in September and the unemployment rate rose to **6.5%**.

@@ -21,6 +21,7 @@ faq:
     a: "Mostly support functions, which account for around 60% of the cuts, including software developer roles. Reports say UK retail banking operations, many staffed from India, are heavily affected."
   - q: "Is AI the reason for the Barclays job cuts?"
     a: "The bank says AI has made it more efficient, but CEO C.S. Venkatakrishnan said years of system upgrades and simpler operations also played a part."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Barclays** is cutting around **5,000 jobs**, about **5% of its global workforce**, as artificial intelligence lets fewer staff handle more work. The plan came out alongside the bank's third-quarter results on **22 October 2026**.

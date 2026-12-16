@@ -21,6 +21,7 @@ faq:
     a: "54.5, up from 54.1 in August and the highest in seven months."
   - q: "Why is UAE hiring slow?"
     a: "S&P Global says firms remain unsure about the economic outlook after the mid-year slowdown linked to the regional conflict."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 UAE companies outside the oil industry **added staff again in September 2026**, after cutting back in August. The **S&P Global UAE PMI**, released on **5 October**, held at **55.3**, matching August's 20-month high. But the rise in jobs was described as **modest**.

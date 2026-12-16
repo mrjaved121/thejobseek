@@ -22,6 +22,7 @@ faq:
     a: "Health care, which added 17,000 jobs in September 2026, led by outpatient care and hospitals."
   - q: "Is it a good time for foreign professionals to look for US jobs?"
     a: "Overall hiring is slow, so competition for sponsored roles is tougher, but health care is still hiring strongly."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US hiring stayed slow in September. The **Bureau of Labor Statistics (BLS)** reported on **2 October 2026** that employers added only **29,000 jobs**, and the unemployment rate held at **4.2%**.

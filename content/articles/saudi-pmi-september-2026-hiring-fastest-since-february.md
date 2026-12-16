@@ -22,6 +22,7 @@ faq:
     a: "55.3, up from 53.8 in August. Anything above 50 means the non-oil private sector is growing."
   - q: "Which jobs are Saudi firms adding?"
     a: "The survey says firms expanded sales teams and technical staff to support new investments."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's non-oil private sector hired more staff in **September 2026**, according to the **Riyad Bank Saudi Arabia PMI** released on **5 October**. The headline index climbed to **55.3** from **53.8** in August, the best result since February and the sixth monthly improvement in a row.

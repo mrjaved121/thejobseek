@@ -24,6 +24,7 @@ faq:
     a: "No hiring date has been set. Construction starts around 2028 and full production is due in 2031, but training through Georgia Quick Start and technical colleges is planned to begin earlier."
   - q: "What will the plant make?"
     a: "Premium SUVs designed for North American customers, up to 200,000 vehicles a year."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 German carmaker **Audi** has picked **Georgia** for its first factory in the United States. The company plans to invest about **$4 billion** at the **Middle Georgia Megasite** and create around **4,500 jobs**, Governor Brian Kemp and Audi CEO Gernot Döllner announced on **24 October 2026**.

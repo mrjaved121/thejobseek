@@ -24,6 +24,7 @@ faq:
     a: "Mélanie Joly says Ottawa could go to court to force compliance, seek penalties or push for a sale of Stelco."
   - q: "Why is Stelco laying off workers?"
     a: "The company blames US tariffs and trade disruption, which cut demand for its cold-rolled and coated steel."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The Canadian government has given the owner of **Stelco** **15 days** to reverse plans to lay off up to **500 steelworkers** in Ontario, or face possible legal action. Industry Minister **Mélanie Joly** set the deadline in a letter sent on **22 October 2026** to Stelco, which is owned by US steelmaker **Cleveland-Cliffs**.

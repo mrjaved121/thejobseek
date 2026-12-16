@@ -26,6 +26,7 @@ faq:
     a: "India is not on the list published by RAKEZ. Some agent websites claim India will be added, but no official source has confirmed this."
   - q: "Where do I get the good conduct certificate?"
     a: "If you are outside the UAE or on a tourist visa, get it from police in your home country and have it attested by the UAE embassy. If you are in the UAE with a cancelled visa, get it from UAE police."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Some foreign workers now need a **certificate of good conduct** (police clearance) to get a **new UAE employment visa**. The **Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)** lists it as a required document for a work entry permit, but only "according to the announced categories". It is **not** a rule for every nationality.

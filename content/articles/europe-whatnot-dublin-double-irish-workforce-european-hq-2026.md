@@ -24,6 +24,7 @@ faq:
     a: "Engineering and AI, operations, strategy, trust and safety, trust and risk, and customer experience roles."
   - q: "How do I apply to Whatnot?"
     a: "Through the company's careers page at whatnot.com/careers."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Whatnot**, the live video shopping marketplace, has opened its **European headquarters in Dublin** and plans to **double its Irish workforce** within **18 months**. The company already has **more than 130 staff** in Ireland, so the plan points to well over **130 new jobs**. IDA Ireland announced the move on **20 October 2026**.

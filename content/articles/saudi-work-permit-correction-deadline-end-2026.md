@@ -22,6 +22,7 @@ faq:
     a: "Expat workers whose work permit expired more than 12 months ago, and those who joined their employer more than six months ago but never had a permit issued."
   - q: "What should I do if my Saudi work permit has expired?"
     a: "Check your status in the official government apps or with HR, and ask your employer in writing to correct it before the end of 2026."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's Ministry of Human Resources and Social Development (HRSD) has extended a grace period for fixing the status of certain expatriate workers **until the end of 2026**. With about ten weeks left in the year, affected workers and employers should act now.

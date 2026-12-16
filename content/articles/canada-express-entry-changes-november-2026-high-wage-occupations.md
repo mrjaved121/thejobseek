@@ -24,6 +24,7 @@ faq:
     a: "No. If you qualify for both, IRCC gives you whichever is higher."
   - q: "Do I need to update my Express Entry profile?"
     a: "If you have a qualifying job offer, add it before 3 November 2026. Points for Canadian experience are recalculated automatically."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada is changing how Express Entry ranks skilled workers. Immigration Minister Lena Metlege Diab announced on 16 October 2026 that, **from 3 November 2026**, candidates with Canadian work experience or a job offer in a **high-wage occupation** will receive extra points in the Comprehensive Ranking System (CRS).

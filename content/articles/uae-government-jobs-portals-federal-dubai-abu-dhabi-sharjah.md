@@ -24,6 +24,7 @@ faq:
     a: "On the federal jobs portal of the Federal Authority for Government Human Resources (FAHR), which lists jobs at federal ministries and authorities."
   - q: "Do I have to pay to apply for a UAE government job?"
     a: "No. Applying is free. Anyone charging a fee for a government job is likely running a scam."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Government jobs in the UAE are popular for their stability and benefits. But there is no single portal for every emirate, and **some portals are open only to UAE nationals**. Here is where each government advertises jobs and who can apply.

@@ -24,6 +24,7 @@ faq:
     a: "Yes, through the Federal Skilled Worker Program if you have at least 1 year of continuous skilled work in the last 10 years, CLB 7 and secondary education, and meet the other requirements. CEC needs Canadian work experience."
   - q: "Which jobs count for Express Entry?"
     a: "FSW and CEC accept jobs in TEER 0, 1, 2 and 3. FST accepts only certain skilled trades in TEER 2 and 3."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Express Entry** is Canada's online system for skilled workers who want permanent residence. It covers three programs, and you must qualify for at least one of them to enter the pool. Here is how they compare, based on IRCC's official comparison.

@@ -22,6 +22,7 @@ faq:
     a: "4.7% in June to August 2026, down 0.1 points on the quarter and the year."
   - q: "Can overseas workers still get UK jobs?"
     a: "Yes, but competition is higher. Most need an employer with a sponsor licence and a role that qualifies for a Skilled Worker visa."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK job market cooled again this autumn. Figures released by the **Office for National Statistics (ONS)** on **20 October 2026** show fewer open jobs than in the previous quarter and the previous year.

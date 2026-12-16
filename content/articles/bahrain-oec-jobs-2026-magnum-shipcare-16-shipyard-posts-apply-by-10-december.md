@@ -25,6 +25,7 @@ faq:
     a: "The advert states BD 110 basic plus a BD 30 food allowance and overtime for welders. Accommodation and the visa are provided by the company."
   - q: "Can Indian citizens apply through OEC?"
     a: "No. OEC recruits Pakistani citizens with a valid CNIC. Indian workers going to Bahrain use India's eMigrate system and registered recruiting agents instead."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **OEC Bahrain jobs 2026: Pakistan's state-owned Overseas Employment Corporation (OEC) is hiring 16 Pakistani shipyard workers for an employer in Askar, Bahrain, and applications close on 10 December 2026.** You apply online on the [OEC job portal](https://jobs.oec.gov.pk/filter_jobs/6b07eeeca6c644bbae38d651). The posts are in [Advertisement No. 216](https://oec.gov.pk/uploads/announcements/announcement-1795689749070-616672528.pdf). Advert posted 26 November 2026.

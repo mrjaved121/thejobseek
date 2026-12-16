@@ -22,6 +22,7 @@ faq:
     a: "It cited Chinese competition, tariffs, weak demand including in the US, slowing electric car sales and high development costs."
   - q: "Will Volvo Cars staff be made redundant?"
     a: "Some will. The cuts combine ending consultant contracts, not replacing people who leave, and targeted exit packages for employees."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Volvo Cars** will cut about **2,500 jobs** worldwide, with roughly **2,000 of them in Sweden**, after the carmaker fell to a loss in the third quarter. The company announced the plan with its results on **23 October 2026**, Reuters reported.

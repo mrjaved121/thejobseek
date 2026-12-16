@@ -22,6 +22,7 @@ faq:
     a: "Recruiting someone without providing work is one of the five violations carrying a fine of Dh100,000 to Dh1 million."
   - q: "Can I work in the UAE without a MoHRE work permit?"
     a: "No. Private sector employers must get a work permit from MoHRE before you start work."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UAE **Ministry of Human Resources and Emiratisation (MoHRE)** has warned companies that five labour law violations each carry a fine of **at least Dh100,000 and up to Dh1 million**. The reminder, reported by Gulf News and Emarat Al Youm on **23 October 2026**, targets practices that often leave workers stranded.

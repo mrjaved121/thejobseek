@@ -25,6 +25,7 @@ faq:
     a: "Yes, so far. Temporary worker arrivals fell 47% in 2025 compared with 2024, and targets for 2026 to 2028 are lower than for 2025. The minister has hinted that some levels could go up in the new plan."
   - q: "How many permanent residents will Canada admit?"
     a: "The current plan targets 380,000 new permanent residents in each of 2026, 2027 and 2028."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada is about to announce its **Immigration Levels Plan for 2027 to 2029**. The plan sets how many permanent residents, foreign workers and students the country will admit. Under the **Immigration and Refugee Protection Act**, the minister must table it with the annual report to Parliament **on or before 1 November**, or within 30 sitting days after that if Parliament is not sitting. Last year's plan came out on **4 November 2025**.

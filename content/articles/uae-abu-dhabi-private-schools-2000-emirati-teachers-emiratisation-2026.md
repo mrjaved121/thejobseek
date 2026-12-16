@@ -25,6 +25,7 @@ faq:
     a: "Yes. A training programme with Emirates College of Advanced Education is open to Emirati jobseekers and career changers who meet the eligibility rules."
   - q: "Is there pay during training?"
     a: "Trainees in the Nafis programme can receive a monthly incentive of up to AED 4,000 during training."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Abu Dhabi's **Department of Education and Knowledge (Adek)** said on **23 October 2026** that private schools in the emirate will take on **2,000 Emirati teachers** over the next **five years**. The plan sits under a new **Emiratisation Policy for Private Education**, run with the Ministry of Human Resources and Emiratisation, the **Nafis** programme and private school operators.

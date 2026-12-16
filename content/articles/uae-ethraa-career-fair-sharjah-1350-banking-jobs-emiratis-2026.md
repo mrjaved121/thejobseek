@@ -24,6 +24,7 @@ faq:
     a: "At Expo Centre Sharjah. It opened on Thursday, 22 October 2026."
   - q: "Can expats apply at the Ethraa fair?"
     a: "No. Ethraa is an Emiratisation programme, so the roles at the fair are aimed at UAE nationals only."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Emirati job seekers interested in banking and finance have a big opportunity this week. The **Ethraa Career Fair 2026** opened at **Expo Centre Sharjah** on **Thursday, 22 October 2026**, with **more than 70 financial institutions** offering **over 1,350 jobs** to **UAE nationals**.

@@ -25,6 +25,7 @@ faq:
     a: "Through the company's official careers page at blue-bird.com/careers."
   - q: "When will the new Blue Bird plant be built?"
     a: "Construction is expected to begin in the first quarter of 2027."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 School bus maker **Blue Bird Corporation** will create **375 new jobs** in **Fort Valley, Georgia**, Governor **Brian Kemp** announced on **21 October 2026**. The company plans to spend about **$300 million** turning a former diesel motorhome factory into a new bus plant.

@@ -25,6 +25,7 @@ faq:
     a: "No. Amazon says no CV or previous work experience is needed for these entry-level roles."
   - q: "Where can I apply?"
     a: "Through Amazon's official page at jobsatamazon.co.uk/youthpromise."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Amazon** has promised **30,000 entry-level jobs** to young people in the UK between **2026 and 2030**. The plan, called the **Amazon Youth Promise**, was launched on **20 October 2026**. It focuses on young people in areas where jobs are hardest to find.

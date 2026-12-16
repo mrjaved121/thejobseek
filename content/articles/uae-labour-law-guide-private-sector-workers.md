@@ -25,6 +25,7 @@ faq:
     a: "30 days of paid annual leave a year after one year of service, and gratuity of 21 days' basic salary per year for the first 5 years and 30 days per year after that, capped at two years' wages."
   - q: "How do I complain about my employer in the UAE?"
     a: "Raise the issue with your employer in writing first. If it is not fixed, take it to MoHRE: complaints are free by app, online or by calling 600590000."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 This page brings together the main rules of the **UAE Labour Law** for private-sector workers, in plain English. Each section links to a detailed guide with worked examples.

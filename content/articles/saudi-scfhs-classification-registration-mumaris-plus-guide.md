@@ -24,6 +24,7 @@ faq:
     a: "Two years. You can renew up to three months before it ends, with the required CPD hours."
   - q: "How many CPD hours do I need to renew SCFHS registration?"
     a: "20 hours for technicians, 40 for specialists and pharmacists, and 60 for doctors per registration period."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Every doctor, nurse, pharmacist and allied health worker who wants to practise in Saudi Arabia must be licensed by the **Saudi Commission for Health Specialties (SCFHS)**. The whole process runs online through the commission's **Mumaris Plus** system. It has two separate stages, and many applicants confuse them.

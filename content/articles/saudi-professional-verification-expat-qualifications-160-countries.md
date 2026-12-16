@@ -22,6 +22,7 @@ faq:
     a: "1,007 professions, focused on occupation groups 1 to 3: managers, professionals such as engineers and health workers, and technicians."
   - q: "Is Professional Verification the same as the Saudi skills test?"
     a: "No. The skills test is a practical check for craft and trade jobs such as electricians and plumbers; Professional Verification checks degrees for skilled roles."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are hired for a skilled job in Saudi Arabia, your degree may be checked **before you even travel**. That is the role of the **Professional Verification** service run by the **Ministry of Human Resources and Social Development (HRSD)** together with the Ministry of Foreign Affairs.

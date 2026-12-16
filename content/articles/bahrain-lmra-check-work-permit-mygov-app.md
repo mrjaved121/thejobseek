@@ -22,6 +22,7 @@ faq:
     a: "The Labour Market Regulatory Authority (LMRA)."
   - q: "Why should I check my Bahrain work permit?"
     a: "To confirm your permit is valid and matches your employer. Working without a valid permit can lead to penalties."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Workers in Bahrain can now check their **work permit details more easily**. The **Labour Market Regulatory Authority (LMRA)** has upgraded its service for viewing a registered worker's permit, according to an announcement reported by the Bahrain News Agency on **5 October 2026**.

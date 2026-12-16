@@ -24,6 +24,7 @@ faq:
     a: "Yes, in your current job, including during your notice period, as long as you applied before your current visa expired. Do not start the new job until your new permission is confirmed."
   - q: "Can a UK Skilled Worker do a second job?"
     a: "Yes, up to 20 hours a week if the second job meets the rules, for example it is a higher-skilled eligible occupation or in the same sector and level as your main job. More than 20 hours needs a visa update and a second certificate of sponsorship."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Social media posts and some news sites in South Asia are sharing the headline that the UK has "freed" skilled workers from their employers. **That is only partly true.** The change is real, but it covers a specific group of workers. Here is what the UK government actually announced, and what every Skilled Worker visa holder needs to know about changing jobs.

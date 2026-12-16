@@ -23,6 +23,7 @@ faq:
     a: "NAB CEO Andrew Irvine said customer-facing banking roles would not be materially affected; the cuts focus on back-office and senior management."
   - q: "What did the union say?"
     a: "The Finance Sector Union said it was appalled and criticised the timing so close to Christmas."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **National Australia Bank (NAB)** will cut about **2,500 jobs** in a major restructure, with around **1,500** set to go **before the end of 2026**. The bank announced the plan on **20 October 2026**. The remaining roles will go by the end of its **2027 financial year**.

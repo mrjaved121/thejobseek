@@ -21,6 +21,7 @@ faq:
     a: "The official holiday is two days, but with the Friday–Saturday weekend many people get four days off, from 25 to 28 November."
   - q: "What if I have to work on Oman National Day?"
     a: "Organisations that must keep running are expected to follow the holiday schedule and compensate employees who work."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Oman's **National Day** holiday this year falls on **Wednesday 25** and **Thursday 26 November 2026**, according to the **Ministry of Labour's** holiday announcements reported on **22 October 2026**. Because it runs straight into the Friday–Saturday weekend, many workers will enjoy **four days off**, from 25 to 28 November.

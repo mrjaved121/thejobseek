@@ -17,6 +17,8 @@ country. TheJobSeek now does the same for jobs.
   a named Gulf employer recruiting from Pakistan with an official apply page) is not written as
   news: turn it into a full guide on that employer or job ("<employer> jobs from Pakistan: how
   to apply"), or use it as a fresh example inside a queue guide.
+- All remaining short news pages were hidden from Google (`noindex: true`) on 16 Dec 2026. Never
+  remove `noindex` from one unless it has been rewritten as a full guide.
 - FOCUS: the UAE and the USA (owner, 16 Dec 2026), for readers in Pakistan, India and the Gulf
   who want to work there. Other Gulf countries come after them in the queue.
 - Work through `content-queue.md` in order: take the first unchecked topic, write the guide (or
@@ -55,8 +57,8 @@ country. TheJobSeek now does the same for jobs.
    Emigrants, beoe.gov.pk; India: eMigrate, ECR/ECNR, emigrate.gov.in), verified on the official
    site in the same run, plus a scam warning (never pay an agent for a job, visa or interview).
 7. At least two independent sources: the employer's or government's own page plus one more.
-8. Length (from 17 Dec 2026): guides 1,800–2,500 words, never under 1,500 (`check:quality`
-   enforces 1,500). Length must come from useful detail, not filler: a comparison or cost table,
+8. Length (owner, 16 Dec 2026): every new or rewritten guide is at least 2,000 words, normally
+   2,000–2,800, not counting link addresses (`check:quality` enforces 2,000). Length must come from useful detail, not filler: a comparison or cost table,
    every document with where to get it in Pakistan, fees in PKR and local currency, timelines,
    common refusal or rejection reasons, a checklist, 6–8 FAQs. No padding, no boilerplate
    blocks repeated from other guides, no visible keyword lines.

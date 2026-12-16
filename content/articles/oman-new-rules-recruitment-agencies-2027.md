@@ -22,6 +22,7 @@ faq:
     a: "On 1 January 2027."
   - q: "How can I check an Oman recruitment agency is genuine?"
     a: "Ask for its Ministry of Labour licence and check it, and make sure you get a written job offer with the salary before you travel."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Oman's Ministry of Labour has issued new rules for agencies that recruit expatriate workers. **Ministerial Decision No. 390/2026** takes effect on **1 January 2027** and includes important protections for workers coming to Oman.

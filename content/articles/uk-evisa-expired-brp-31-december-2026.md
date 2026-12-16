@@ -25,6 +25,7 @@ faq:
     a: "Sign in to your UKVI account, view your eVisa and generate a share code to give to your employer."
   - q: "I have indefinite leave stamped in an old passport. Must I get an eVisa?"
     a: "It is optional. You can apply free through a No Time Limit application, which can take up to six months, and keep using your physical document meanwhile."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK has moved to **eVisas**, a digital record of your immigration status. The Home Office says **all biometric residence permits (BRPs) have now expired** and been replaced. If you still hold an expired BRP, you have until **31 December 2026** at the latest to use it to get into your online account.

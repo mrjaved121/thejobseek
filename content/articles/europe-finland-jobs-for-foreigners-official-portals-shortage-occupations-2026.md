@@ -24,6 +24,7 @@ faq:
     a: "Not always. Many tech, gaming and international firms work in English, but health care and public sector jobs usually need Finnish or Swedish."
   - q: "Should I pay an agent to get a job in Finland?"
     a: "No. Official guidance says job seekers never pay for recruitment. Be careful with any offer that asks for fees or promises a visa."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Posts promising **"Work in Finland"** opportunities are spreading on social media, many of them from immigration consultancies. Finland does have real labour shortages, but the safest way in is through the country's **official job portals**, where employers post vacancies directly and job seekers pay nothing.

@@ -22,6 +22,7 @@ faq:
     a: "Size is one of the inputs to Nitaqat, Saudi Arabia's Saudization system, which affects how many Saudis a company must employ and therefore how freely it can hire and renew foreign workers."
   - q: "Is Qiwa's size category the same as Monsha'at's SME classification?"
     a: "No. Qiwa counts workers only. Monsha'at, the SME authority, uses both full-time staff numbers and annual revenue, so the same company can be classified differently."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's **Qiwa** labour platform, which belongs to the **Ministry of Human Resources and Social Development (HRSD)**, groups private-sector employers into **seven size categories** based purely on headcount. The breakdown was reported by the Saudi daily **Okaz** on **21 October 2026**.

@@ -24,6 +24,7 @@ faq:
     a: "Trailers for the trucking industry, including dry and refrigerated vans, flatbeds, truck bodies and dollies."
   - q: "Is there training for these jobs?"
     a: "Yes. Illinois is setting up a Manufacturing Training Academy at Joliet Junior College for maintenance technicians, advanced manufacturing and welding."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Hyundai Translead**, the trailer-making arm of Hyundai Motor Company, has raised its hiring target in Illinois to **3,750 full-time jobs**. Governor **JB Pritzker** announced the bigger plan in Joliet on **22 October 2026**. The company had first promised about **2,500 jobs** when it unveiled the project in March.

@@ -22,6 +22,7 @@ faq:
     a: "Yes. You can attend interviews and walk-in hiring events, meet licensed recruiters and take trade tests requested by employers."
   - q: "Who pays for the UAE work visa?"
     a: "The employer should cover the cost of the work permit and residence visa process. Be wary of anyone asking you to pay for it."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Coming to Dubai on a visit visa to search for a job is very common, especially for job seekers from Pakistan and India. But many people misunderstand what a visit visa actually allows, and some end up in serious trouble.

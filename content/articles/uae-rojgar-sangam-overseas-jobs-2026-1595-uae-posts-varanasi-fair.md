@@ -24,6 +24,7 @@ faq:
     a: "The portal lists the job fair for 15 and 16 December 2026 at Government ITI, Karaundi, Varanasi. News reports say candidates should arrive at 10 am with a CV and a passport-size photo."
   - q: "Can Pakistani citizens apply through Rojgar Sangam?"
     a: "No. The fair and the portal are for Indian citizens. Pakistani workers can use the government's OEC job portal, which lists UAE and Qatar vacancies posted by licensed promoters."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Rojgar Sangam overseas jobs 2026: the Uttar Pradesh government's job portal is listing 1,595 posts in the UAE for Indian workers, and overseas recruiters are due at a state job fair in Varanasi on 15 and 16 December 2026.** Closing dates on the portal run from 31 December 2026 to 4 February 2027. You apply on the official [Rojgaar Sangam Overseas Job List](https://rojgaarsangam.up.gov.in/OverseasJobs) after signing up as a job seeker, or you can meet the recruiters at the fair.

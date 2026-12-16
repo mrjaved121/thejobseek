@@ -22,6 +22,7 @@ faq:
     a: "Engineering (mechanical, civil, electrical), health care roles such as physicians and therapists, production and manufacturing, and data centre work."
   - q: "Are tech jobs recovering in the US?"
     a: "Data centre and AI-related roles are growing fast, but software development postings remain below their early-2020 level."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US employers are posting more jobs than a year ago, and the gains are spreading to more types of work. That is the main message from **Indeed Hiring Lab's** October snapshot, published on **22 October 2026**.

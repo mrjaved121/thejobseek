@@ -65,3 +65,8 @@ permit guide exists: improve it instead), US B1/B2 vs work visa for Pakistanis, 
 lottery (DV) for Pakistanis (check eligibility on travel.state.gov first), H-2B seasonal jobs,
 security guard jobs in Dubai for Pakistanis, UAE driving licence for Pakistanis, OEC job portal
 registration.
+
+Short existing guides (300–530 words) to rewrite to 2,000+ words, same check first: qatar-change-jobs-without-noc-notice-period,
+uae-job-offer-scam-warning-signs, kuwait-labour-law-private-sector-leave-indemnity-notice,
+qatar-minimum-wage-1000-riyals-allowances, canada-noc-teer-categories-explained,
+canada-employment-insurance-ei-new-workers-2026.

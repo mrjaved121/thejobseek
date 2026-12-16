@@ -22,6 +22,7 @@ faq:
     a: "The qualification, profession and actual work must be compatible with each other, and the request must follow PAM's approved procedures."
   - q: "How do I apply to correct my profession in Kuwait?"
     a: "Speak to your employer's HR or PRO about applying through PAM and keep your attested certificates ready. Fees and documents were not set out in the announcement, so check PAM's official channels."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Many expat workers in Kuwait have a job title or qualification on their work permit that does not match the work they actually do. Kuwait's **Public Authority for Manpower (PAM)** now allows these records to be corrected.

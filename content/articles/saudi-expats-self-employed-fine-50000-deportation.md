@@ -22,6 +22,7 @@ faq:
     a: "Up to SAR 50,000, with possible imprisonment of up to six months and deportation, depending on the violation."
   - q: "How do I report residency or labour violations in Saudi Arabia?"
     a: "Call 911 in Makkah, Madinah, Riyadh and the Eastern Province, or 999 in other regions. The ministry says reports are confidential."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Expatriates in Saudi Arabia have been told by the **Ministry of Interior** not to **work for themselves** in breach of the Kingdom's residency and labour rules. The warning, reported in late August 2026, is a reminder of how heavy the penalties are for informal side jobs and self-employment.

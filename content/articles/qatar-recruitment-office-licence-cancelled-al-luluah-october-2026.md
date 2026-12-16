@@ -22,6 +22,7 @@ faq:
     a: "The ministry cited breaches of the rules on recruitment activity, failure to follow ministry decisions and failure to cooperate in resolving complaints."
   - q: "How do I complain about a recruitment office in Qatar?"
     a: "You can contact the Ministry of Labour directly on the hotline 16505."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Qatar's **Ministry of Labour** has shut down a licensed recruitment office and cancelled its licence, a reminder that agencies bringing workers into the country can lose their right to operate if they ignore the rules or leave complaints unresolved.

@@ -22,6 +22,7 @@ faq:
     a: "Yes. Full-time employment rose by 34,400 in September 2026, while part-time employment fell by 73,700."
   - q: "What does this mean for people who want to work in Australia?"
     a: "Full-time, employer-sponsored roles are holding up, but expect more competition for part-time and casual work. Check that any job offer meets the current visa salary threshold."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Australia's labour market eased slightly in September. The **Australian Bureau of Statistics (ABS)** reported on **15 October 2026** that the seasonally adjusted unemployment rate was **4.7%**.

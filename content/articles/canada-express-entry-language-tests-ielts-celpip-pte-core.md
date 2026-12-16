@@ -22,6 +22,7 @@ faq:
     a: "Less than 2 years. The results must be valid when you create your profile and again when you submit your permanent residence application."
   - q: "Which French tests does IRCC accept?"
     a: "TEF Canada and TCF Canada."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Your language test score is one of the biggest parts of your Express Entry points. But taking the wrong version of a test is a common and costly mistake. Here is what **Immigration, Refugees and Citizenship Canada (IRCC)** actually accepts.

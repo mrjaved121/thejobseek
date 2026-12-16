@@ -24,6 +24,7 @@ faq:
     a: "The first hotel is due to open by the end of 2026 and others will open in stages until 2029, so hiring will follow each opening."
   - q: "Which companies are involved?"
     a: "Nineteen investors, including BSF Capital, Sedal, Rikaz and Jenan."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia has approved its first group of hotel investment projects, and officials expect them to bring **more than 17,000 jobs**. The **Ministry of Tourism**, working with the **Ministry of Investment**, announced the **19 projects** on **20 October 2026**, according to the Saudi Press Agency.

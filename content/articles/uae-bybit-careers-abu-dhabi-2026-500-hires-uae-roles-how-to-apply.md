@@ -24,6 +24,7 @@ faq:
     a: "Salary is not published by the employer. None of the 64 UAE adverts gives a pay figure; the adverts list benefits such as a study fund and internal job moves."
   - q: "Does Bybit give visa support for UAE jobs?"
     a: "Only a few adverts say so. One payments role promises visa support for candidates outside the UAE and one growth role offers relocation support. Ask the recruiter in writing."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Bybit careers Abu Dhabi 2026: the crypto exchange opened an office in the UAE capital on 9 December 2026 and says it plans to take on 500+ staff between Abu Dhabi and Dubai.** On 12 December its job board showed 64 adverts naming a UAE location. No closing date is published, and you apply free on the [Bybit job board](https://job-boards.eu.greenhouse.io/bybit).
