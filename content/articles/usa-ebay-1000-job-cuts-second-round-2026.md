@@ -21,6 +21,7 @@ faq:
     a: "Yes. eBay cut about 800 roles, around 6% of its workforce, in February 2026."
   - q: "Which eBay teams are affected?"
     a: "eBay has not said which teams or locations are affected. Staff will be notified in the coming days."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Online marketplace **eBay** is cutting about **1,000 jobs**, around **9%** of its workforce, in its **second round of layoffs in 2026**. Reuters first reported the move on **21 October 2026**, based on an internal memo from chief executive **Jamie Iannone**, and an eBay spokesperson confirmed it.

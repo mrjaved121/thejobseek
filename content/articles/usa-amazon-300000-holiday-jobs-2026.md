@@ -24,6 +24,7 @@ faq:
     a: "From 1 January, seasonal staff working 30+ hours a week get healthcare from day one. Holiday hires still in qualifying roles on that date gain cover then."
   - q: "Where do I apply for Amazon holiday jobs?"
     a: "On Amazon's official hiring site, hiring.amazon.com."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Amazon** plans to hire **more than 300,000 workers** across the United States for the **2026 holiday season**. That is **20% more** than last year and the company's **largest holiday hiring target on record**, GeekWire reported on **20 October 2026**.

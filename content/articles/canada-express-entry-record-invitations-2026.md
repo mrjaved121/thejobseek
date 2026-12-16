@@ -24,6 +24,7 @@ faq:
     a: "CEC cut-offs in 2026 have ranged from 507 to 523 points. The latest CEC draw on 15 October 2026 invited 2,500 candidates with a cut-off of 519."
   - q: "Can I get an Express Entry invitation from the UAE?"
     a: "Yes, through the Federal Skilled Worker Program or a category-based draw such as French-language or trades, but the general CEC draws are only for people with Canadian work experience."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada is having its **biggest Express Entry year on record**. According to the official rounds of invitations published by **Immigration, Refugees and Citizenship Canada (IRCC)**, the department held **62 draws** and sent **143,467 invitations to apply** for permanent residence between **5 January and 16 October 2026**.

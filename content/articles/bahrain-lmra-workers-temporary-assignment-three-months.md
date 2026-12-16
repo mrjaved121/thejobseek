@@ -22,6 +22,7 @@ faq:
     a: "No. The worker must give written consent, and both the original and receiving employers must agree."
   - q: "Does this rule help people get jobs in Bahrain from abroad?"
     a: "No. It only applies to people already authorised to work in Bahrain and does not create a new recruitment route."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Bahrain has made it easier for companies to share workers, with new protections for the workers involved. The Labour Market Regulatory Authority (LMRA) announced **Resolution No. 2 of 2026** at the end of September 2026.

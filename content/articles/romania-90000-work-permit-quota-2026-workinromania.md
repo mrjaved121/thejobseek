@@ -24,6 +24,7 @@ faq:
     a: "A Romanian employer or licensed agency files the application on the official WorkinRomania.gov.ro portal. You then apply for a long-stay work visa and should receive a bilingual contract."
   - q: "Is the WorkinRomania portal working?"
     a: "Partly. After a Bucharest Court of Appeal suspension in September 2026, employer registration, authorisation and single applications for D/AM2 visas were deactivated, and were still blocked as of 21 October 2026."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Romania has set a quota of **90,000 work and secondment permits for 2026** for workers from outside the EU, EEA and Switzerland. The limit was set by **Government Decision 1169/2025**, which took effect on 31 December 2025.

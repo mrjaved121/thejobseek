@@ -22,6 +22,7 @@ faq:
     a: "120mm and 155mm gun barrels and breeches, including barrels for the Challenger 3 tank and future artillery."
   - q: "Where can I find Rheinmetall UK jobs?"
     a: "On Rheinmetall's official careers website, filtered for UK and Telford roles."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 German defence company **Rheinmetall** has opened a new gun barrel factory in **Telford, Shropshire**, bringing new manufacturing jobs to the West Midlands. The **UK Gun Hall** was officially opened on **22 October 2026** and has created **35 new jobs** so far. That number is expected to grow to **around 100** as production speeds up.

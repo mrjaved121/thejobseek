@@ -23,6 +23,7 @@ faq:
     a: "A plan under the Private Sector Jobs Nationalisation Law with targets, incentives and monitoring to raise the number of Qataris working in private companies."
   - q: "Where do Qataris find private sector jobs?"
     a: "Through the Ministry of Labour's national employment platform, Kawader, and employer recruitment days."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Qatar's **Ministry of Labour** is stepping up efforts to get more citizens into private sector jobs. It recently held an **Open Recruitment Day** with **Qatar Islamic Bank (QIB)**, announced on **13 October 2026**, and has begun talks with state-owned companies on its **Private Sector Nationalisation Plan**.

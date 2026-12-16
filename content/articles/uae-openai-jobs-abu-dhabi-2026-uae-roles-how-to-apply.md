@@ -24,6 +24,7 @@ faq:
     a: "Salary is not published by the employer for any of the three UAE listings. The careers page lists benefits such as health cover, a retirement plan and paid parental leave."
   - q: "Does OpenAI have Dubai vacancies?"
     a: "No listing named Dubai when we checked on 4 December 2026. The UAE locations shown were Abu Dhabi and, for one talent pool, UAE – Remote."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **OpenAI jobs Abu Dhabi 2026: the ChatGPT maker is building a Gulf team, and on 4 December 2026 its official careers board showed one open engineering vacancy in Abu Dhabi and two talent pools that accept applicants for the UAE.** No closing date is published. You apply free of charge on [OpenAI's careers page](https://openai.com/careers/search/).

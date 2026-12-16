@@ -25,6 +25,7 @@ faq:
     a: "Not necessarily. The government has appealed the court rulings, and DHS has separately proposed a $103,265 fee on new cap-subject petitions through rulemaking, which is not yet final."
   - q: "How does the new H-1B lottery work?"
     a: "Since 27 February 2026, registrations are weighted by wage level: Level IV gets 4 entries, Level III gets 3, Level II gets 2 and Level I gets 1."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **$100,000 H-1B fee** is still on the books, but it is **not being collected**. In September 2026 the White House **extended** it for another year, yet two federal courts have blocked the agencies from enforcing it.

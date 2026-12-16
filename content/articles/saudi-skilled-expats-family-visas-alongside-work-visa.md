@@ -22,6 +22,7 @@ faq:
     a: "Spouses, sons under 25 and unmarried daughters."
   - q: "Who counts as a highly skilled worker in Saudi Arabia?"
     a: "The announcement did not publish a detailed definition. Check with your employer and the official Saudi visa platforms for your occupation."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia has made it easier for **highly skilled foreign workers** to move with their families. The **Ministry of Interior** announced on **6 October 2026** that eligible workers can now start their **family visa** process **while their own work visa is still being processed**.

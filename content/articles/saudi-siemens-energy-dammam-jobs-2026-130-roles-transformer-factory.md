@@ -24,6 +24,7 @@ faq:
     a: "Salary is not published by the employer. The adverts list a competitive salary package, a targeted bonus and work on innovative projects."
   - q: "Why does the careers site say Omterra and not Siemens Energy?"
     a: "The company says Siemens Energy and Siemens Gamesa are moving to a new brand, Omterra, in phases. The old careers address now redirects to jobs.omterra.com."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Siemens Energy Dammam jobs 2026: the company expects to create 130 new jobs at its factory in Dammam, Saudi Arabia, and seven transformer roles were already advertised on its official careers site on 2 December 2026.** No closing date is published for any of them. You apply free of charge at [jobs.omterra.com](https://jobs.omterra.com/en_US/jobs/Jobs?folderSearch=Dammam), the company's own careers site.

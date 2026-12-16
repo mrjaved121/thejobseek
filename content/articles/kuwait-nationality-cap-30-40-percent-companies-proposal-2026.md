@@ -22,6 +22,7 @@ faq:
     a: "Kuwait is studying allowing domestic workers on Article 20 residency to transfer to private-sector Article 18 residency. No decision has been announced."
   - q: "When will the Kuwait nationality cap start?"
     a: "No date has been set because the plan is still under study."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Kuwait is weighing a rule that would stop any **single nationality** from making up more than **30% to 40%** of a company's workforce. First Deputy Prime Minister and Interior Minister **Sheikh Fahad Al-Yousef** described the idea at a meeting with business owners on **22 October 2026**, saying it is **under review**.

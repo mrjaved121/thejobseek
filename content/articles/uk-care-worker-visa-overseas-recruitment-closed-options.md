@@ -25,6 +25,7 @@ faq:
     a: "Yes. Care workers already on a Skilled Worker or Health and Care Worker visa in these jobs can extend, update their visa or change sponsor."
   - q: "What are the alternatives to the UK care visa?"
     a: "Qualified nurses can still apply under the Health and Care Worker route. Other options depend on your skills, such as Skilled Worker jobs in eligible occupations, or work visas in other countries."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK has stopped recruiting **care workers from overseas**. Since **22 July 2025**, employers cannot sponsor someone outside the UK for a **care worker (SOC 6135)** or **senior care worker (SOC 6136)** job. The change was made in the **Statement of Changes HC 997**.

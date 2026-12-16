@@ -22,6 +22,7 @@ faq:
     a: "According to the report, some state-controlled projects had budgets cut, leading to fewer contract renewals, and the NEOM project was significantly scaled back. The regional conflict also played a role."
   - q: "Is it still worth looking for jobs in Saudi Arabia?"
     a: "Yes, but focus on growing areas. Q3 2026 data from Cooper Fitch showed Saudi hiring up 1.5%, with energy and technical roles in demand."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's foreign workforce has **shrunk, the first drop in over two years**. According to official quarterly data reported by **Semafor** on **6 October 2026**, there were **16,000 fewer** foreign workers in the Kingdom (**domestic workers are not counted**) by the end of **June 2026** than three months earlier.

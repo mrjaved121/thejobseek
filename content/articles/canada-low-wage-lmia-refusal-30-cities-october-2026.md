@@ -25,6 +25,7 @@ faq:
     a: "No. The rule only stops new low-wage LMIA applications from being processed. It does not cancel permits that have already been issued."
   - q: "Which jobs are exempt from the low-wage LMIA freeze?"
     a: "Primary agriculture, construction, food manufacturing, hospitals, nursing and residential care, certain in-home caregiver roles, LMIAs only supporting permanent residence, and some short jobs of 120 days or less."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada has widened its freeze on **low-wage foreign worker hiring**. Employment and Social Development Canada (ESDC) updated its quarterly list on **9 October 2026**, and Service Canada will now refuse to process low-wage Labour Market Impact Assessment (LMIA) applications in **30 census metropolitan areas** where unemployment is **6% or higher**.

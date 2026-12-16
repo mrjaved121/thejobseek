@@ -25,6 +25,7 @@ faq:
     a: "Open btevta.gob.pk/job-seeker/auth, choose Create profile, and enter your name as on your CNIC, your CNIC number, a mobile number and a password. Email is optional."
   - q: "What is the salary for the BTEVTA Gulf jobs?"
     a: "Salary is not published. Neither the reports nor the B-TEVTA website name the employers, the countries or the pay, so ask for the contract at the interview."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The BTEVTA overseas employment program 2026 has a new round: Balochistan's technical training authority is offering jobs in Gulf countries to general labourers and unskilled workers aged 21 to 35, with walk-in interviews on 16 and 17 December 2026.** The interviews are at the Deputy Commissioners' offices in Quetta, Turbat, Hub, Nasirabad, Loralai and Zhob. Register first on the official [B-TEVTA Job Seeker Portal](https://btevta.gob.pk/job-seeker/auth), then go to the interview with your original documents.

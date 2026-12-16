@@ -22,6 +22,7 @@ faq:
     a: "Bahraini nationality, a minimum age of 18, medical fitness, the required qualifications and training, and a good conduct certificate."
   - q: "Who would regulate private security companies?"
     a: "The Ministry of Interior would license, supervise and monitor companies providing security services to others."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Private security could soon become a Bahraini-only career. A **draft law** referred to Bahrain's **Council of Representatives** would **reserve private security jobs for Bahraini citizens**, according to a report by **News of Bahrain** on **17 October 2026**. Foreign workers would only be allowed in these roles **temporarily and as an exception**.

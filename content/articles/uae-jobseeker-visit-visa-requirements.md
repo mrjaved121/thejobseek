@@ -24,6 +24,7 @@ faq:
     a: "No. No sponsor or host is needed in the UAE."
   - q: "Where do I apply for the UAE job seeker visa?"
     a: "Through ICP Smart Services ('search for job' visa) or GDRFA Dubai (visit visa to explore job opportunities)."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you want to come to the UAE to look for work without a sponsor, the **job seeker visit visa** is designed for you. Here is who can get it and how it works.

@@ -25,6 +25,7 @@ faq:
     a: "Paper filings where the deadline is set as a number of days, such as a 30-day response period, when the last day is a weekend or federal holiday."
   - q: "Does PA-2026-15 change H-1B or OPT eligibility?"
     a: "No. It changes how USCIS counts filing deadlines, not who qualifies for a visa or work permit."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 A small USCIS policy change that starts **today, 23 October 2026**, could decide whether an H-1B extension, an OPT application or a response to USCIS arrives "on time". Policy Alert **PA-2026-15**, titled *Definition of Day for Purposes of Filing Deadlines*, was issued on **23 September 2026** and applies to paper filings USCIS receives from 23 October onward.

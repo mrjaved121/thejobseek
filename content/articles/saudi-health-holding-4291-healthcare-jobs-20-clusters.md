@@ -22,6 +22,7 @@ faq:
     a: "These openings are aimed at Saudi healthcare practitioners. Expats should look at specialist and private-sector roles that remain open to foreign professionals."
   - q: "How do I apply for the Saudi health cluster jobs?"
     a: "Apply online through your region's health cluster recruitment portal within 15 days of that cluster's announcement."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's state-owned **Health Holding Company** has announced **4,291 new healthcare vacancies** spread across its **20 health clusters**. The company runs public hospitals and clinics through these regional clusters around the Kingdom. The announcement was made on **19 October 2026**.

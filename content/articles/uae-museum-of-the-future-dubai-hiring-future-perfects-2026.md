@@ -24,6 +24,7 @@ faq:
     a: "Through the official auditions portal at futureperfects.museumofthefuture.ae before 8 November 2026."
   - q: "When do the jobs start?"
     a: "Full-time roles are expected to begin in November 2026, ahead of the museum's planned reopening in 2027."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dubai's **Museum of the Future** has launched a recruitment drive for its visitor team, and it is open to people with **no degree and no work experience**. The campaign, called **Future Perfects**, was reported on **21 October 2026**, and applications close on **8 November 2026**.

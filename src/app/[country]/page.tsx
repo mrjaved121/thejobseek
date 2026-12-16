@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { country } = await params;
   const c = COUNTRIES[country as CountryKey];
   if (!c) return {};
-  const empty = getByCountry(country).length === 0;
+  const empty = !getByCountry(country).some((a) => !a.noindex); // only hidden news: thin page
   return {
     robots: listRobots(!empty),
     title: { absolute: c.title },

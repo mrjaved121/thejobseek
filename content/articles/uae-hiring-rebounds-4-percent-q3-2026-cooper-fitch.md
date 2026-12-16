@@ -22,6 +22,7 @@ faq:
     a: "In Q3 2026, energy hiring rose 7%, senior finance and strategy 6% each, finance 5%, and real estate, software and cyber 4% each. Investment management and banking fell."
   - q: "How is hiring in the other Gulf countries?"
     a: "Saudi Arabia rose 1.5% and Oman 0.5% in Q3 2026, while Qatar fell 1%, and Kuwait and Bahrain fell 2% each."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Hiring in the UAE picked up again in the third quarter of 2026. The **Cooper Fitch Gulf Employment Index**, reported on **20 October 2026**, shows UAE hiring rose **4%** from July to September, the **strongest gain of the six GCC countries**.

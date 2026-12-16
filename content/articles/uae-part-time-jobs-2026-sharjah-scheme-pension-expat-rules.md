@@ -24,6 +24,7 @@ faq:
     a: "Your contract sets your hours, but total working hours across all jobs cannot exceed 48 a week."
   - q: "Do Emiratis working part-time get a pension?"
     a: "Yes. Under GPSSA rules announced in August 2026, Emiratis working 8 to 32 hours a week, or 1 to 4 days a week, in the public or private sector must be registered, and benefits are calculated in proportion to the hours worked."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Part-time work is growing in the UAE. In the last two months, **Sharjah** has opened part-time government jobs to retirees and senior citizens, and the federal pension authority has started covering **Emiratis who work part-time**. Here is what is new, who it applies to, and what the rules mean for **expat workers** looking for part-time jobs.

@@ -24,6 +24,7 @@ faq:
     a: "Salary is not published by the employer. The adverts only say pay is in UAE dirhams with leave, incentive programmes and other benefits."
   - q: "Can I walk in to the Dubai recruitment event?"
     a: "No. The adverts say you must apply first, and only selected candidates receive an invitation with an interview slot."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Wynn Al Marjan Island, the integrated resort opening in Ras Al Khaimah in 2027, had 265 open roles on its official careers site on 26 November 2026, and it is also running invitation-only recruitment events in Dubai and Abu Dhabi for restaurant, bar and kitchen staff.** No single closing date is published for the whole drive. You apply free of charge at [wynnalmarjanisland.com/careers/open-roles](https://wynnalmarjanisland.com/careers/open-roles).
