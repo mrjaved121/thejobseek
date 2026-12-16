@@ -23,7 +23,7 @@ Bulletin), and warn about "visa sponsorship job" scams and fake agents. Use the 
 Checked on 16 Dec 2026 with Google autocomplete (Pakistan) and Google page one in Pakistan. Page one
 shows mostly manpower agents, Facebook, YouTube, Reddit and small blogs, with few strong guides, so a
 complete official-sourced guide can compete. "Easy"/"Medium" is our judgement from page one, not a
-tool score. Write these before section 1. Link each to 2-3 related UAE guides.
+tool score. One a day (owner, 16 Dec 2026), at least 2,200 words each. Write these before section 1. Link each to 2-3 related UAE guides.
 - [ ] Dubai work visa age limit for Pakistanis: minimum and maximum age, over-60 rules [dubai work visa age limit for pakistani] (Easy)
 - [ ] Minimum salary in Dubai for Pakistani workers: the UAE rule, Pakistan's minimum wage for UAE jobs, salary by job [minimum salary in dubai for pakistani] (Easy)
 - [ ] UAE visa transfer for Pakistanis: changing employer inside the UAE, MOHRE steps, fees, bans [uae visa transfer for pakistani] (Easy)

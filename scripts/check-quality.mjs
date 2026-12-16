@@ -17,12 +17,13 @@ import matter from 'gray-matter';
 
 const DIR = path.join(process.cwd(), 'content', 'articles');
 const CUTOFF = new Date('2026-11-16T00:00:00+04:00');
-const MAX_PER_DAY = 5;
+const MAX_PER_DAY = 5; // all articles (older days had news)
+const MAX_GUIDES_FROM = new Date('2026-12-17T00:00:00+04:00'); // from 17 Dec 2026: one guide a day (owner)
 const MIN_WORDS = { guides: 1100, default: 700 };
-// From 16 Dec 2026 (midday) the site publishes full guides only, at least 2,000 words (owner's
+// From 16 Dec 2026 (midday) the site publishes full guides only, at least 2,200 words (owner's
 // instruction). Applies to new articles and to old ones rewritten (`updated`) since then.
 const LONG_FROM = new Date('2026-12-16T12:00:00+04:00');
-const MIN_WORDS_LONG = { guides: 2000, default: 2000 };
+const MIN_WORDS_LONG = { guides: 2200, default: 2200 };
 const isLong = (data) => [data.date, data.updated].some((d) => d && new Date(d) >= LONG_FROM);
 const reportAll = process.argv.includes('--all');
 
@@ -82,9 +83,10 @@ for (const name of fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort()) 
   }
 }
 for (const [day, files] of Object.entries(perDay)) {
-  if (files.length > MAX_PER_DAY) {
+  const max = new Date(`${day}T00:00:00+04:00`) >= MAX_GUIDES_FROM ? 1 : MAX_PER_DAY;
+  if (files.length > max) {
     failed += 1;
-    console.log(`✗ ${day}: ${files.length} articles published (maximum ${MAX_PER_DAY} a day). Hold the weakest ones as draft: true.`);
+    console.log(`✗ ${day}: ${files.length} articles published (maximum ${max} a day). Hold the weakest ones as draft: true.`);
   }
 }
 console.log(`\nQuality check: ${checked} article(s) checked, ${failed} problem(s) in articles dated from ${dubaiDay(CUTOFF)}.`);

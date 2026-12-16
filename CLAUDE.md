@@ -40,9 +40,9 @@ country. TheJobSeek now does the same for jobs.
   after checking demand, before writing.
 
 ## Pace
-- Morning run: ONE guide from `content-queue.md` (category `guides`).
-- Evening run: ONE more guide from the queue (category `guides`). No news.
-- So 2 guides a Dubai day, never more (`npm run check:quality` still fails at 5).
+- ONE run a day (owner, 16 Dec 2026): 06:40 Dubai / 07:40 Pakistan, ONE guide from
+  `content-queue.md` (category `guides`). No news.
+- So 1 guide a Dubai day, never more (`npm run check:quality` fails at 2).
 - Publishing nothing is better than publishing a weak article.
 
 ## Every article must pass `npm run check:quality` before pushing
@@ -57,8 +57,8 @@ country. TheJobSeek now does the same for jobs.
    Emigrants, beoe.gov.pk; India: eMigrate, ECR/ECNR, emigrate.gov.in), verified on the official
    site in the same run, plus a scam warning (never pay an agent for a job, visa or interview).
 7. At least two independent sources: the employer's or government's own page plus one more.
-8. Length (owner, 16 Dec 2026): every new or rewritten guide is at least 2,000 words, normally
-   2,000–2,800, not counting link addresses (`check:quality` enforces 2,000). Length must come from useful detail, not filler: a comparison or cost table,
+8. Length (owner, 16 Dec 2026): every new or rewritten guide is at least 2,200 words, normally
+   2,200–3,000, not counting link addresses (`check:quality` enforces 2,200). Length must come from useful detail, not filler: a comparison or cost table,
    every document with where to get it in Pakistan, fees in PKR and local currency, timelines,
    common refusal or rejection reasons, a checklist, 6–8 FAQs. No padding, no boilerplate
    blocks repeated from other guides, no visible keyword lines.
