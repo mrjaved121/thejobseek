@@ -22,6 +22,7 @@ faq:
     a: "No. It is a proposed rule filed on 13 October 2026, and the current rules still apply."
   - q: "What should H-1B or L-1 workers do now?"
     a: "If an extension is coming up, ask your employer to prepare a complete file rather than relying on the previous approval."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The US Department of Homeland Security (DHS) has proposed a rule that could make it harder to extend some US work visas. The proposal, titled **"Removing Deference to Prior Determinations of Eligibility,"** was filed for public inspection on **13 October 2026** and scheduled for publication in the Federal Register on 14 October.

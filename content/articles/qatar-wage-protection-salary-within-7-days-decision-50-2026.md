@@ -21,6 +21,7 @@ faq:
     a: "A Minister of Labour decision amending the 2015 Wage Protection System rules. It sets fixed due dates for wages and a 7-day transfer deadline."
   - q: "What can I do if my salary is late in Qatar?"
     a: "Keep your bank statements and payslips, raise the delay with your employer in writing, and if it is not fixed, complain to the Ministry of Labour."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Qatar has tightened the rules on when private-sector workers must be paid. **Minister of Labour Decision No. 50 of 2026** amends the Wage Protection System (WPS) rules from 2015. It was published in the Official Gazette (Issue No. 15 of 2026) on **8 September 2026** and took effect the day after publication.

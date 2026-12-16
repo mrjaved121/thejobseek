@@ -25,6 +25,7 @@ faq:
     a: "They fall into four groups: 53 agriculture, forestry and fish farming jobs; 179 craft and trade jobs; 218 factory, machine operator and assembly jobs; and 77 elementary occupations."
   - q: "Do office workers in Saudi Arabia have to live in shared housing?"
     a: "No. Qiwa says workers in non-targeted professions are not subject to the shared accommodation requirements."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia has made **licensed shared housing compulsory** for a large group of blue-collar workers. According to an announcement from the **Qiwa** labour platform, reported by Saudi Gazette on **8 October 2026**, any establishment with **more than 20 workers in the targeted professions** must house them in accommodation that is licensed and meets official technical and health standards.

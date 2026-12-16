@@ -25,6 +25,7 @@ faq:
     a: "AED 50 per day."
   - q: "Can I work on a UAE visa on arrival?"
     a: "No. You can meet employers and attend interviews, but you need a proper work permit and residence visa to start work."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UAE has extended its visa-on-arrival facility to nationals of **six more countries**, as long as they already live in certain countries. The Ministry of Foreign Affairs announced the decision on 25 June 2026, and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) set out the details.

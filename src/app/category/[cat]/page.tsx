@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${c.name} – UAE, Gulf & Global Job News`,
     description: c.description,
     alternates: { canonical: `/category/${cat}/` },
-    // Thin category pages (no articles yet) should not be indexed.
-    robots: listRobots(items.length > 0),
+    // Thin category pages (no articles Google may index) should not be indexed.
+    robots: listRobots(items.some((a) => !a.noindex)),
     openGraph: listOpenGraph(`${c.name} – UAE, Gulf & Global Job News`, c.description, `/category/${cat}/`),
   };
 }

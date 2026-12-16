@@ -25,6 +25,7 @@ faq:
     a: "Approved Secure English Language Tests (SELTs), including IELTS for UKVI, Pearson PTE Academic UKVI, LanguageCert SELTs, Trinity College London tests (UK only) and PSI Skills for English (outside the UK)."
   - q: "Who is exempt from the UK English requirement?"
     a: "Nationals of listed majority English-speaking countries, such as the USA, Canada, Australia and New Zealand, and doctors, dentists, nurses, midwives and vets who passed their UK regulator's English assessment."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK raised its English language bar for skilled workers on **8 January 2026**. New applicants for the **Skilled Worker** visa now have to prove English at **B2** level (upper intermediate) instead of **B1**. The change came in the **Statement of Changes HC 1333**, laid on 14 October 2025.

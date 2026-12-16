@@ -25,6 +25,7 @@ faq:
     a: "According to the Ministry of Interior, overstayers can be fined up to SAR 50,000, jailed for up to six months and deported."
   - q: "Has Saudi Arabia increased overstay penalties in 2026?"
     a: "No. The Ministry of Interior repeated its warning in July 2026, but the same maximum penalties were already announced in April 2025."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia is creating a **new visa for international trainees**. The **Council of Ministers** approved it at its session in Jeddah on **14 July 2026**, according to the official gazette **Umm Al-Qura**. The decision says the visa will be granted to international trainees "according to a number of arrangements", but those arrangements have **not been published yet**.

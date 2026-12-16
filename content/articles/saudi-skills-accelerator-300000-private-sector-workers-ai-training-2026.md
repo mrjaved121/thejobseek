@@ -22,6 +22,7 @@ faq:
     a: "The target is more than 300,000 beneficiaries."
   - q: "Does the Skills Accelerator include AI training?"
     a: "Yes. More than 44,000 trainees have enrolled in AI skills courses so far."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's **Ministry of Human Resources and Social Development (HRSD)** says its **Skills Accelerator** initiative is on course to train **more than 300,000** Saudi workers in the private sector. An update shared by the Saudi Press Agency on **19 October 2026** said the scheme has already run **more than 590 programmes**.

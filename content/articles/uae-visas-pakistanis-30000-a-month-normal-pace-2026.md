@@ -24,6 +24,7 @@ faq:
     a: "You can attend interviews, but you cannot legally work on a visit visa. Your employer must arrange a work permit and residence visa."
   - q: "How many Pakistanis live in the UAE?"
     a: "About 1.8 to 2.2 million, depending on the source, making them one of the largest expat groups."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The flow of UAE visas for **Pakistani nationals** has returned to its normal pace after months of slower processing, according to a report in Pakistan's **The News** on **22 October 2026**. Diplomatic sources quoted by the paper said the UAE is now issuing about **30,000 visas a month** to Pakistanis, with travel agents handling further applications on top of that.

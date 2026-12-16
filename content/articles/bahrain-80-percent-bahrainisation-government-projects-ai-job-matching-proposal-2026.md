@@ -22,6 +22,7 @@ faq:
     a: "Companies that win government projects. The proposal does not yet name specific sectors or project types."
   - q: "What is Bahrain's AI job matching proposal?"
     a: "A plan for an AI system that identifies vacancies, reviews employer needs and matches qualified Bahrainis to suitable jobs."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Members of Bahrain's **Council of Representatives** want companies that win **government projects** to fill at least **80%** of their jobs with **Bahrainis**. The proposed legislation, reported by the Gulf Daily News on **24 October 2026**, is due to be debated and voted on at parliament's Tuesday session.

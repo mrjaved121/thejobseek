@@ -25,6 +25,7 @@ faq:
     a: "USCIS generally recommends filing a renewal up to 180 days before the current EAD expires."
   - q: "Does the rule affect TPS holders?"
     a: "Extensions for TPS-related documents that are announced through Federal Register notices still apply, as do extensions provided by law."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The United States has **permanently ended** the automatic work permit extension that allowed many immigrants to keep working while their renewal was processed. A **final rule** from U.S. Citizenship and Immigration Services (USCIS), scheduled for publication in the Federal Register on **14 October 2026**, adopts an October 2025 interim rule **without any changes**.

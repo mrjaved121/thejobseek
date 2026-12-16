@@ -25,6 +25,7 @@ faq:
     a: "No, for eligible cases. Qiwa says overdue work permit levies for Yemeni professional workers reported absent before 16 June 2026 are cancelled on transfer, and new fees start from the transfer date."
   - q: "Is registration with the Yemeni embassy enough?"
     a: "No. The embassy said online registration is free and is only a first step. It does not approve the case or finish the correction process."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia has opened a **status correction window for Yemeni nationals** who are living or working in the kingdom without valid papers. The programme started on **Sunday, 11 October 2026**, follows a royal directive, and is planned to last **about two months**.

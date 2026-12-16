@@ -25,6 +25,7 @@ faq:
     a: "Real estate grew 29.3% and ICT 28.4% year on year in Q2 2026, while health and social work grew only 0.3%."
   - q: "Why do Saudis earn more than expats on average?"
     a: "Most expats work in lower-paid manual and elementary jobs, while Saudization is strongest in high-skill, clerical and managerial roles. Saudis hold 92% of clerical jobs and 64% of managerial jobs."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi Arabia's private sector kept growing in the year to June 2026, but the pay gap between Saudi and foreign workers remains very wide. The **National Labor Observatory's** report for the **second quarter of 2026**, reported by EnterpriseAM on **14 October 2026**, shows non-Saudis earn **about SAR 2,700 a month** on average, against **about SAR 9,500** for Saudis.

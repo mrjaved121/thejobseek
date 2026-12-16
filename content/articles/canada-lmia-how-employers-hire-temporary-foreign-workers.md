@@ -24,6 +24,7 @@ faq:
     a: "No. Charging a worker for the LMIA fee is not allowed. Offers that ask you to pay for an LMIA are a common scam."
   - q: "What is the difference between high-wage and low-wage LMIA?"
     a: "It depends on whether the wage is at or above the provincial or territorial wage threshold. Low-wage jobs have extra rules: a 10% cap on low-wage foreign workers per workplace, paid transport, affordable housing and no processing in high-unemployment cities."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Many Gulf-based workers are offered "LMIA jobs" in Canada. To understand those offers, and to spot fake ones, it helps to know how the **Temporary Foreign Worker Program** works from the employer's side.

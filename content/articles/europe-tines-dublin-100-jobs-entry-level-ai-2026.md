@@ -23,6 +23,7 @@ faq:
     a: "Yes. More than half of the 100 new Dublin roles are entry-level, aimed at graduates and early-career professionals."
   - q: "What does Tines do?"
     a: "Tines makes software that lets companies build and run automated workflows and AI tools securely. Customers include SAP, Reddit and Canva."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dublin-born AI company **Tines** will create **100 new jobs** in the Irish capital over the next **two years**, and **more than half** of them will be **entry-level**. The plan was reported on **12 October 2026**, during the International AI Summit held in Dublin.

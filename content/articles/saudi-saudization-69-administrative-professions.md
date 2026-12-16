@@ -22,6 +22,7 @@ faq:
     a: "On 5 April 2026. Nineteen applied immediately and the other 50 followed on 4 October 2026 after a six-month grace period."
   - q: "Can expats still get office jobs in Saudi Arabia?"
     a: "Not in the 69 Saudized administrative professions. Many skilled, technical and specialist roles remain open to foreign workers."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are looking for an office or administrative job in Saudi Arabia, check the latest Saudization rules first. The Ministry of Human Resources and Social Development (HRSD) has added **69 administrative support professions** to the list of jobs that must be done **only by Saudi nationals** in the private sector.

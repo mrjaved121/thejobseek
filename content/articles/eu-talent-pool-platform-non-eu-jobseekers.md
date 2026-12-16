@@ -24,6 +24,7 @@ faq:
     a: "No. If an employer hires you, you still need to apply for a work permit or visa in that country under its normal rules."
   - q: "Do I have to pay to register in the EU Talent Pool?"
     a: "Register only on official EU and government websites. Anyone charging a fee to register you is likely a scam."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The European Union is building an online platform to help people from outside the EU find jobs in Europe. Called the **EU Talent Pool**, it was created by **Regulation (EU) 2026/1047**, which entered into force on **1 June 2026**.

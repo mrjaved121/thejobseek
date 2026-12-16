@@ -22,6 +22,7 @@ faq:
     a: "Around 200,000 over ten years, or about 20,000 a year, including apprenticeships."
   - q: "What is TechFirst?"
     a: "A UK programme to give young people AI and technology learning, aiming to reach one million young people by 2028."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK has published a **Digital and Technologies Jobs Plan** that aims to open about **200,000 entry-level tech jobs** over the next ten years. The plan, released on **21 October 2026**, is the third of the government's sector Jobs Plans for young people.

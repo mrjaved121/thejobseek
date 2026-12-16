@@ -23,6 +23,7 @@ faq:
     a: "Mostly frontline roles such as pilots, technicians and engineers, as well as cabin crew and other departments."
   - q: "How does Etihad screen job applications?"
     a: "Etihad uses AI for virtual interviews and screening. Its system can sort and rank over 50,000 CVs within three days, before recruiters interview anyone."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Etihad Airways**, the UAE's national airline, plans to add about **7,000 employees by 2035**, taking its total workforce to **22,000**. The plan was outlined by **Dr Nadia Bastaki**, Etihad's chief people, government and corporate affairs officer, as reported by Khaleej Times.

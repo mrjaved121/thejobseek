@@ -22,6 +22,7 @@ faq:
     a: "No. They apply only to employer nominations lodged on or after 1 July 2026. Existing visa holders and earlier nominations are not affected."
   - q: "How often do Australia's visa salary thresholds change?"
     a: "They are updated every year, usually on 1 July, so an offer made earlier may need a higher salary if the nomination is lodged after the change."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are hoping to move to Australia on an employer-sponsored visa, your job offer must meet a minimum salary. These minimums are updated every year, and the current figures have applied since **1 July 2026**.

@@ -23,6 +23,7 @@ faq:
     a: "Technical roles in the Applied AI Lab, such as forward deployed, solutions and privacy engineers, plus sales and user operations roles."
   - q: "Where is OpenAI's Dublin office?"
     a: "OpenAI's EU headquarters is in Dublin and will move to the Tropical Fruit Warehouse from December 2026."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **OpenAI** will create **200 more jobs** in Ireland, the company and **IDA Ireland** announced on **12 October 2026**. The new roles add to **250 jobs** announced in July, meaning OpenAI plans **at least 450 new roles** in the country. It currently employs **over 120 people** there.

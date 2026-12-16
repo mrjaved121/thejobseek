@@ -23,6 +23,7 @@ faq:
     a: "The main project is a $300 million expansion of its Grand Prairie, Texas, site. More than 20 US facilities will be upgraded or expanded by 2030."
   - q: "Can foreign nationals apply for Lockheed Martin jobs?"
     a: "Many defence roles require US citizenship and a security clearance, so most of these jobs are realistically open only to US citizens."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US defence giant **Lockheed Martin** says a big push to make more missiles and munitions will create **6,000 jobs across the United States**, including about **2,000 in Texas**. The company announced the plan on **14 October 2026**.

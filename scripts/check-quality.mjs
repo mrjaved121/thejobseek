@@ -19,19 +19,21 @@ const DIR = path.join(process.cwd(), 'content', 'articles');
 const CUTOFF = new Date('2026-11-16T00:00:00+04:00');
 const MAX_PER_DAY = 5;
 const MIN_WORDS = { guides: 1100, default: 700 };
-// From 17 Dec 2026 the site publishes full guides only (owner's instruction): longer minimum.
-const LONG_FROM = new Date('2026-12-17T00:00:00+04:00');
-const MIN_WORDS_LONG = { guides: 1500, default: 1500 };
+// From 16 Dec 2026 (midday) the site publishes full guides only, at least 2,000 words (owner's
+// instruction). Applies to new articles and to old ones rewritten (`updated`) since then.
+const LONG_FROM = new Date('2026-12-16T12:00:00+04:00');
+const MIN_WORDS_LONG = { guides: 2000, default: 2000 };
+const isLong = (data) => [data.date, data.updated].some((d) => d && new Date(d) >= LONG_FROM);
 const reportAll = process.argv.includes('--all');
 
 const dubaiDay = (d) => new Date(d.getTime() + 4 * 3600e3).toISOString().slice(0, 10);
-const words = (s) => (s.replace(/```[\s\S]*?```/g, ' ').replace(/[#>*_`|\-\[\]()]/g, ' ').match(/\b[\w'’]+\b/g) || []).length;
+// Link addresses are not counted as words.
+const words = (s) => (s.replace(/\]\([^)]*\)/g, '] ').replace(/https?:\/\/\S+/g, ' ').replace(/```[\s\S]*?```/g, ' ').replace(/[#>*_`|\-\[\]()]/g, ' ').match(/\b[\w'’]+\b/g) || []).length;
 
 function checkArticle(file, data, body) {
   const problems = [];
   const headings = body.split('\n').filter((l) => /^#{2,4}\s/.test(l)).join('\n');
-  const long = data.date && new Date(data.date) >= LONG_FROM;
-  const table = long ? MIN_WORDS_LONG : MIN_WORDS;
+  const table = isLong(data) ? MIN_WORDS_LONG : MIN_WORDS;
   const min = table[data.category] || table.default;
   const count = words(body);
   if (count < min) problems.push(`only ${count} words (minimum ${min} for ${data.category || 'news'})`);
@@ -52,9 +54,9 @@ for (const name of fs.readdirSync(DIR).filter((f) => f.endsWith('.md')).sort()) 
   const { data, content } = matter(fs.readFileSync(path.join(DIR, name), 'utf8'));
   if (data.draft || data.noindex || !data.date) continue;
   const date = new Date(data.date);
-  const isNew = date >= CUTOFF;
+  const isNew = date >= CUTOFF || isLong(data);
   if (!isNew && !reportAll) continue;
-  if (isNew) (perDay[dubaiDay(date)] ||= []).push(name);
+  if (date >= CUTOFF) (perDay[dubaiDay(date)] ||= []).push(name);
   checked += 1;
   const problems = checkArticle(name, data, content);
   if (problems.length) {

@@ -25,6 +25,7 @@ faq:
     a: "No. Applicants must be Australian citizens."
   - q: "How long are Antarctic contracts?"
     a: "Contracts run from about six months to more than 12 months, depending on the role."
+noindex: true # short news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Want a job unlike any other? The **Australian Antarctic Program** is recruiting for **more than 200 contracts** for the **2027/28 season**. The campaign opened on **1 October 2026**, and applications close on **31 October 2026**, so there is only one week left to apply.
