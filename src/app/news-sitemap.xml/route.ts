@@ -11,7 +11,8 @@ const esc = (s: string) =>
 export function GET() {
   const cutoff = Date.now() - 48 * 3600 * 1000;
   const recent = getIndexable()
-    .filter((a) => new Date(a.date).getTime() >= cutoff)
+    // Evergreen guides are not news: keep them out of the Google News sitemap.
+    .filter((a) => a.category !== "guides" && new Date(a.date).getTime() >= cutoff)
     .slice(0, 1000);
 
   const body = recent
