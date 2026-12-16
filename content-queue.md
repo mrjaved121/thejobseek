@@ -19,8 +19,24 @@ ncsbn.org / cgfns.org for nurses). Explain plainly that most US work visas need 
 to sponsor the worker, give realistic odds (lotteries, waiting times from the official Visa
 Bulletin), and warn about "visa sponsorship job" scams and fake agents. Use the `usa` country key.
 
+## 0. UAE quick wins (owner, 16 Dec 2026: target the UAE first)
+Checked on 16 Dec 2026 with Google autocomplete (Pakistan) and Google page one in Pakistan. Page one
+shows mostly manpower agents, Facebook, YouTube, Reddit and small blogs, with few strong guides, so a
+complete official-sourced guide can compete. "Easy"/"Medium" is our judgement from page one, not a
+tool score. Write these before section 1. Link each to 2-3 related UAE guides.
+- [ ] Dubai work visa age limit for Pakistanis: minimum and maximum age, over-60 rules [dubai work visa age limit for pakistani] (Easy)
+- [ ] Minimum salary in Dubai for Pakistani workers: the UAE rule, Pakistan's minimum wage for UAE jobs, salary by job [minimum salary in dubai for pakistani] (Easy)
+- [ ] UAE visa transfer for Pakistanis: changing employer inside the UAE, MOHRE steps, fees, bans [uae visa transfer for pakistani] (Easy)
+- [ ] Police clearance certificate for UAE visa from Pakistan: when it is needed, how to get it, attestation [police clearance certificate for uae visa from pakistan] (Easy)
+- [ ] UAE freelance visa for Pakistanis: who qualifies, cost, green visa option, steps [uae freelance visa for pakistani] (Easy-Medium)
+- [ ] UAE visa cancellation for Pakistanis: how it works, grace period, cancellation paper, travel [uae visa cancellation for pakistani] (Medium)
+- [ ] House driver visa in the UAE for Pakistanis: domestic worker visa, cost, salary, rights [house driver visa uae] (Medium)
+- [ ] Dubai driving licence for Pakistanis: can you convert a Pakistani licence, RTA steps, cost [dubai driving license for pakistani] (Medium)
+- [ ] Improve: uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules → UAE part-time work permit: who can get one and how [part time work permit uae] (Medium)
+- [ ] UAE family visa minimum salary for Pakistani workers: salary rule, documents, cost [uae family visa minimum salary] (Medium)
+
 ## 1. UAE and USA, alternating
-- [ ] Dubai / UAE work visa from Pakistan 2026: process, cost, documents [dubai work visa from pakistan]
+- [ ] Dubai / UAE work visa from Pakistan 2026: process, cost, documents [dubai work visa from pakistan] (also answer "is UAE work visa open for Pakistan" and the processing time: same searchers)
 - [ ] US work visa from Pakistan 2026: types, fees and how sponsorship works [us work visa from pakistan]
 - [ ] Improve: uae-jobseeker-visit-visa-requirements → Dubai job seeker visa from Pakistan: fees, requirements [dubai job seeker visa from pakistan]
 - [ ] H-1B visa for Pakistanis 2026: requirements, fees, lottery and steps [h1b visa for pakistani]
@@ -41,7 +57,7 @@ Bulletin), and warn about "visa sponsorship job" scams and fake agents. Use the 
 ## 2. Paperwork every Pakistani worker needs (all countries)
 - [ ] Protector fees in Pakistan 2026 by country, and the BE&OE protector process [protector fees in pakistan]
 - [ ] BE&OE emigrant registration online: step by step [beoe online registration]
-- [ ] Police character certificate for overseas Pakistanis (Punjab, Sindh, KP, Islamabad) [police character certificate for abroad]
+- [ ] Police character certificate for overseas Pakistanis (Punjab, Sindh, KP, Islamabad) [police character certificate for abroad] (link the UAE police clearance guide; do not repeat its UAE detail)
 
 ## 3. Later: other Gulf countries
 - [ ] Qatar work visa from Pakistan 2026: process, fee, requirements [qatar work visa from pakistan]
