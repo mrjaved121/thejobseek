@@ -24,6 +24,7 @@ faq:
     a: "Slightly. The share of occupations in shortage fell from 29% in 2025 to 27% in 2026, but many key jobs are still hard to fill."
   - q: "Where can I search for jobs in Australia?"
     a: "On Workforce Australia, the government's free jobs website, and on the official careers pages of employers and state health and education departments."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Australia jobs for foreigners** remain plentiful in key fields. New analysis from **Jobs and Skills Australia** shows **279 occupations** are still in **national shortage** in 2026. Employers continue to struggle to find nurses, teachers, tradespeople and childcare workers, even though overall shortages have eased a little.

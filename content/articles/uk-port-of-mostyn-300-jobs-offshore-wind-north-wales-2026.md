@@ -23,6 +23,7 @@ faq:
     a: "Mainly jobs with businesses in the renewable energy supply chain, such as offshore wind component handling, engineering and logistics."
   - q: "When will the new jobs arrive?"
     a: "The plan is to refurbish 172,000 sq ft of buildings by 2030, so jobs should come in stages as tenants move in."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **A £14.7 million project at the Port of Mostyn in Flintshire is expected to support 300 jobs as an old industrial site is brought back into use for the offshore wind industry.** Site clearance at **Marsh Row** is finished, and the next steps are reconnecting services and refurbishing buildings for new business tenants. Ambition North Wales, which runs the North Wales Growth Deal, says the jobs will be split between **213 direct** and **87 indirect** full-time equivalent posts.

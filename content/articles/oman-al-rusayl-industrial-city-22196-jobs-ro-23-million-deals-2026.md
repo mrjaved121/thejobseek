@@ -23,6 +23,7 @@ faq:
     a: "About 38.8%, according to the industrial city's acting director-general."
   - q: "Who runs Al Rusayl Industrial City?"
     a: "It is part of the Public Establishment for Industrial Estates, known as Madayn."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Factory investment is adding to **Muscat jobs**. Between January and June 2026, **Al Rusayl Industrial City** agreed **seven new investment contracts** together worth over **RO23 million**, and employment across the city and its logistics zone is expected to reach **22,196 people** this year, with Omanis making up about **38.8%** of the workforce.

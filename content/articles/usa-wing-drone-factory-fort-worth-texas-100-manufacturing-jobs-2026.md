@@ -24,6 +24,7 @@ faq:
     a: "Wing's next-generation delivery drones, with capacity for tens of thousands a year."
   - q: "How do I apply for Wing jobs?"
     a: "Through Wing's official careers page, which lists current openings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Drone delivery is bringing new **Fort Worth jobs**. **Wing Aviation**, the delivery-drone firm that flies for Walmart, will invest **$125 million** over two years in a factory in **Fort Worth, Texas**, creating **up to 100 manufacturing jobs**, the company announced on 6 November 2026. Openings are posted on Wing's official careers page.

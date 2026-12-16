@@ -25,6 +25,7 @@ faq:
     a: "USAJOBS lists $15.54 to $31.43 an hour for grades GS-3 to GS-7. That figure does not include locality pay."
   - q: "Is housing provided for seasonal staff at Yosemite?"
     a: "The announcement says government housing may be available but is not guaranteed, so ask the park about it before you accept an offer."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Yosemite jobs for summer 2027 are open now: the National Park Service is hiring seasonal recreation fee clerks and technicians, and the only place to apply is the official USAJOBS announcement, which closes on 16 November 2026 or as soon as 1,000 people have applied.** Pay runs from $15.54 to $31.43 an hour depending on grade, and start dates are expected between March and July 2027.

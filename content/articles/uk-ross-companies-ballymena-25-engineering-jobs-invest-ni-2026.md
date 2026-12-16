@@ -23,6 +23,7 @@ faq:
     a: "Engineering, manufacturing and management roles."
   - q: "Does Ross Companies offer visa sponsorship?"
     a: "The announcement does not say. Overseas applicants should check the UK register of licensed sponsors and ask the employer directly."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Industrial engineering firm **Ross Companies** is creating **25 new jobs** near **Ballymena, Northern Ireland**, as part of a **£3.6 million** expansion announced by Invest NI on 29 October 2026. The roles are in **engineering, manufacturing and management**. For people searching for **jobs in UK with visa sponsorship**, skilled engineering posts like these are worth watching, though the company has not said whether it sponsors workers.

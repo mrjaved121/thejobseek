@@ -24,6 +24,7 @@ faq:
     a: "Anyone with the right to work in the UK can apply; the company has not said whether it offers visa sponsorship."
   - q: "How do I apply to Aviramp?"
     a: "The new vacancies are listed on Aviramp's own careers page at aviramp.com/career."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Telford aviation equipment maker **Aviramp** is hiring **50 new staff** in its biggest recruitment drive to date, Shropshire Live reported on 27 October 2026. The roles are in **installation and assembly**, and some involve travelling to airports overseas, making this a strong lead for anyone searching for **UK jobs for foreigners** and locals with hands-on skills.

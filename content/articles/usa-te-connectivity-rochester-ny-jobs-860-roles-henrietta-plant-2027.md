@@ -24,6 +24,7 @@ faq:
     a: "Yes. Its careers site carries a Software Engineer advert that says the firm is hiring several engineers for its Rochester, NY location."
   - q: "Where do I apply for TE Connectivity Rochester jobs?"
     a: "On the company's official site, careers.te.com. Search for Rochester, open a posting and use the Apply now button."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **TE Connectivity Rochester NY jobs are coming in large numbers: the connector and sensor maker will open an advanced manufacturing and research plant in Henrietta, Monroe County, that is expected to create more than 860 jobs.** The site should open in spring 2027 and build up production through 2031. Engineering roles for the Rochester operation are already on TE's official careers site, which is where every application has to be made.

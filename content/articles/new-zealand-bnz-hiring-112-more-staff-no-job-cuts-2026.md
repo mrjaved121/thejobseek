@@ -24,6 +24,7 @@ faq:
     a: "No. Its CEO says BNZ is not planning the kind of cuts or offshoring NAB announced for Australia."
   - q: "How do I apply for BNZ jobs?"
     a: "Through BNZ's official careers page, where current vacancies across New Zealand are listed."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for **New Zealand jobs** in banking. **Bank of New Zealand (BNZ)** chief executive **Dan Huggins** says the bank intends to keep expanding and expects to **add staff in New Zealand** as its customer base grows. BNZ added **112 full-time-equivalent (FTE) staff** in the year to September, taking its New Zealand workforce to **5,476**.

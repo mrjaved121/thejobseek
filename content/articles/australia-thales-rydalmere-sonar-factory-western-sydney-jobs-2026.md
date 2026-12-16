@@ -23,6 +23,7 @@ faq:
     a: "Towed array sonars for Hunter Class frigates, Collins Class submarine sonar systems, BlueSentry autonomous systems and thin-line arrays for uncrewed vessels."
   - q: "Do Thales defence jobs need security clearance?"
     a: "Many Australian defence roles require citizenship and a security clearance; check each job advert."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Defence technology group **Thales Australia** has opened a new **sonar manufacturing facility** in **Rydalmere, Western Sydney**, and expects it to create **dozens of engineering and advanced manufacturing jobs** over the coming years. The site was opened on 26 October 2026 by Defence Industry Minister **Pat Conroy**, and is a notable **Australia hiring 2026** story for engineers and technicians in New South Wales.

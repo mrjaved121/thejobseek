@@ -25,6 +25,7 @@ faq:
     a: "Apply online through the careers page at dha.go.ke/careers, attaching your CV, application letter, ID, certificates, testimonials and Chapter Six clearance documents."
   - q: "Who can apply for DHA jobs?"
     a: "The advert invites qualified Kenyans. The agency encourages people with disabilities and those from marginalised and minority communities to apply."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Digital Health Agency Kenya jobs are open: the state agency has advertised 63 vacancies across 50 positions, and applications close at 5pm on Tuesday 1 December 2026.** The posts run from director level down to drivers and office assistants. Candidates apply online through the [DHA careers page](https://dha.go.ke/careers).

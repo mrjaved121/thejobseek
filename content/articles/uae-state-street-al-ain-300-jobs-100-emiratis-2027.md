@@ -25,6 +25,7 @@ faq:
     a: "Yes. About 100 of the roles are expected to go to UAE nationals, and the bank is working with UAE universities on graduate hiring."
   - q: "What jobs will the Al Ain centre have?"
     a: "Technology, AI, operations and client services roles."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US financial giant **State Street** is moving faster on its new operations centre in **Al Ain**, with an opening now targeted for **1 July 2027**. The hub is planned to grow to around **300 employees by 2030**, and roughly **100 of those jobs** are expected to go to **Emiratis**, The National reported on **14 October 2026**.

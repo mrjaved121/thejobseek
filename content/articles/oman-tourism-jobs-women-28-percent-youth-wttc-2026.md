@@ -23,6 +23,7 @@ faq:
     a: "Yes. The WTTC singled out Oman as a regional example for women working in tourism, which makes it one of the most welcoming sectors for women."
   - q: "What is the WTTC 'Power, Efficiency and Opportunity' framework?"
     a: "It measures tourism's economic size (Power), environmental performance (Efficiency) and employment of women and young people (Opportunity)."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Tourism is one of the most open sectors for **Oman jobs** seekers, especially women and young people. A **World Travel & Tourism Council (WTTC)** briefing paper shows women hold **28% of travel and tourism jobs** in Oman, far above the **18% Middle East average**, while young people hold **13%** of tourism jobs.

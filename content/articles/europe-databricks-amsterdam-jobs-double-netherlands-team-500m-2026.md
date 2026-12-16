@@ -24,6 +24,7 @@ faq:
     a: "Databricks has moved into The Rock tower in Amsterdam, taking 13,000 square metres across 11 floors."
   - q: "What kind of roles does Databricks have in Amsterdam?"
     a: "Amsterdam is mainly an engineering site, so software engineering and product roles are typical, alongside customer-facing jobs for the Benelux market. Check the careers page for confirmed vacancies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Databricks Amsterdam jobs are about to grow in number: the US data and AI company announced on 10 November 2026 that it will invest more than $500 million in the Netherlands over the next three years and plans to double its Dutch team.** Most of the growth is tied to its Amsterdam research and development (R&D) hub, the biggest the company has in Europe. Vacancies are posted on the [Databricks careers page](https://www.databricks.com/company/careers/open-positions).

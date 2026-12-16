@@ -24,6 +24,7 @@ faq:
     a: "A post-secondary degree specialising in accounting or eligibility for a recognised accounting designation, audit or tax experience, and a valid driver's licence."
   - q: "When is the CRA auditor application deadline?"
     a: "Thursday 5 November 2026 at 11:59pm Eastern Time, through the Government of Canada jobs website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Accountants looking for **Ontario jobs** in the public sector should move fast. The **Canada Revenue Agency (CRA)** is hiring auditors at various locations across Ontario, with salaries of **$73,100 to $95,710 a year**. The posting closes on **Thursday 5 November 2026 at 11:59pm ET**.

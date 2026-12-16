@@ -23,6 +23,7 @@ faq:
     a: "Siemens is investing up to £240 million in Goole, Yorkshire, and £100 million in a new Rail Technology Centre in Chippenham."
   - q: "Why does UK rail need young people?"
     a: "Only 6.8% of Britain's rail workforce is aged 25 or under, according to the National Skills Academy for Rail."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Teenagers thinking about engineering careers have a new route in. **Siemens Mobility** has launched **Tech Experience Launchpad**, a **UK work experience** programme that will create **more than 3,300 placements a year** for **14 to 16-year-olds**, reaching **10,000 young people over three years**. Schools and families should watch Siemens' UK channels for how places are offered.

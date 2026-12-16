@@ -23,6 +23,7 @@ faq:
     a: "In Kuantan, Pahang, on Malaysia's east coast, where Lynas already processes rare earths."
   - q: "How big is the Lynas JS Link investment?"
     a: "The long-term agreement is worth about RM1 billion, plus an A$50 million equity stake that Lynas is taking in JS Link."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Malaysia jobs** are on the way in Pahang. A **RM1 billion** partnership between Australia's **Lynas Rare Earths** and South Korea's **JS Link** will build a **permanent magnet manufacturing plant in Kuantan**, expected to create **up to 700 jobs**. Malaysia's Natural Resources and Environmental Sustainability Ministry (NRES) shared the details on 2 November 2026.

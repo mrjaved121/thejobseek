@@ -24,6 +24,7 @@ faq:
     a: "Amazon's hiring site says you can skip the interview for these roles. You complete an application, attend a pre-hire appointment and pass a background check and drug test."
   - q: "Are the Amazon Daytona Beach jobs permanent?"
     a: "The 100-plus roles at the new facility are described as full-time. The wider holiday hiring includes seasonal and part-time work, some of which can lead to full-time jobs."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Amazon Daytona Beach jobs just grew: the company has launched a Same-Day Delivery site there with more than 100 full-time roles starting at $20 an hour or more.** It arrives during Amazon's holiday hiring drive, which includes over 2,000 positions in Central Florida. You apply on Amazon's own website, hiring.amazon.com, and it is free.

@@ -25,6 +25,7 @@ faq:
     a: "It runs core US payment systems that clear and settle more than $2 trillion each business day."
   - q: "How do I apply for The Clearing House jobs?"
     a: "Through the official careers page on theclearinghouse.org, which links to the company's current job openings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Charlotte's banking scene is growing again, with well-paid **USA jobs for foreigners** and local finance professionals on the way. On **27 October 2026**, North Carolina Governor **Josh Stein** announced that **The Clearing House Payments Company** will open a new office in **Charlotte** and create **200 jobs**. The state says the roles will pay an **average of $162,322 a year**.

@@ -24,6 +24,7 @@ faq:
     a: "Most job adverts are in German, so German skills are a big advantage, especially for production roles."
   - q: "Where can I apply?"
     a: "On TSA's official careers page at tsa.at/career."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Skilled workers searching for **EU jobs with visa sponsorship** may want to look at Austria's rail industry. **Traktionssysteme Austria (TSA)**, which builds electric traction motors for trains, trams and buses, has opened a new **€9.5 million** plant in **Wiener Neudorf**, just south of Vienna, and plans to add **about 100 jobs** by 2030, electrive.net reported on 27 October 2026.

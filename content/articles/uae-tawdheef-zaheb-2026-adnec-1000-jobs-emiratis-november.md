@@ -25,6 +25,7 @@ faq:
     a: "The organisers list more than 1,000 job openings from over 100 employers hiring Emiratis."
   - q: "How do I register for Tawdheef 2026?"
     a: "Register through the official Tawdheef x Zaheb website, which links to the visitor registration form."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for **Abu Dhabi jobs** as a UAE national? One of the country's biggest Emirati careers events, **Tawdheef x Zaheb 2026**, returns next month. It runs from **17 to 19 November 2026** at the **ADNEC Centre in Abu Dhabi**, and the organisers say **more than 100 companies** will be there to hire Emiratis, with **over 1,000 job openings** on the table.

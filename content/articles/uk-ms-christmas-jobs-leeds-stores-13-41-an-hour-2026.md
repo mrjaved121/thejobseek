@@ -25,6 +25,7 @@ faq:
     a: "Full-time availability in the two weeks before Christmas, including 22, 23 and 24 December."
   - q: "How do I apply for M&S Christmas jobs?"
     a: "Apply online at jobs.marksandspencer.com/christmas, complete an online assessment, then book an in-store interview."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Marks & Spencer** has opened Christmas recruitment for its stores in **Leeds**, with seasonal roles paying **£13.41 an hour**. The drive, reported by The Hoot Leeds on **21 October 2026**, is part of M&S's wider UK-wide festive hiring.

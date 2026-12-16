@@ -23,6 +23,7 @@ faq:
     a: "14 new stores, plus redevelopment of 10 existing stores."
   - q: "What jobs will Lidl offer?"
     a: "Store roles such as customer assistants and managers, and warehouse, transport and logistics roles at the new distribution centre."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Supermarket chain **Lidl** is planning a big jobs boost in the south of Ireland. On **23 October 2026**, the company announced it will spend **€420 million across Munster**, creating **more than 500 permanent jobs** through new stores, store upgrades and a large new distribution centre in Cork.

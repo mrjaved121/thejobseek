@@ -24,6 +24,7 @@ faq:
     a: "Manufacturing, engineering and technical roles, plus support jobs in quality, warehousing and administration."
   - q: "Can foreigners apply for Bracco jobs in the US?"
     a: "Anyone can apply, but you need the right to work in the US. The announcement does not mention visa sponsorship."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Italian diagnostic imaging company **Bracco** is building its **first manufacturing plant in the United States**, and it will need **200 workers**. For people searching for **USA jobs for foreigners** with a global employer, as well as local job seekers, this is a project to watch. North Carolina Governor **Josh Stein** announced on **27 October 2026** that Bracco will invest **$230 million** in a new plant in **Sanford, Lee County**.

@@ -22,6 +22,7 @@ faq:
     a: "Mainly in Sohar, Sohar Free Zone, Duqm, Salalah and Khazaen Economic City, among other zones."
   - q: "How many jobs will the OPAZ deals create?"
     a: "OPAZ said the projects aim to create jobs but did not publish a total number."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 There is encouraging news for anyone hunting **Oman jobs** in industry. Oman's **Public Authority for Special Economic Zones and Free Zones (OPAZ)** has signed **28 investment agreements worth more than RO304 million** (about $790 million) for new plants across the country's industrial cities, free zones and special economic zones. The deals were reported on 28–29 October and are aimed at expanding manufacturing and creating jobs.

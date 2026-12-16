@@ -23,6 +23,7 @@ faq:
     a: "Savannah Machinery Works, 1000 Pine Meadow Drive, near Pooler in Chatham County."
   - q: "When will the expansion be finished?"
     a: "Construction will follow a future groundbreaking; local reports say the company hopes to be operating by early 2029."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Japanese engineering group **Mitsubishi Heavy Industries** is expanding its US gas turbine factory in Georgia. Governor **Brian Kemp** announced on **23 October 2026** that **Mitsubishi Power Americas** will invest **$490 million** at its **Savannah Machinery Works** plant near Pooler, creating **more than 220 new jobs** in Chatham County.

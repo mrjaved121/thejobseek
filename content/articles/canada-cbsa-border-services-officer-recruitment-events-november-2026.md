@@ -24,6 +24,7 @@ faq:
     a: "Register through the link on the CBSA recruitment events page. Sessions are capped at 300 people and registration closes 24 hours before each one."
   - q: "What are the main requirements?"
     a: "You must be willing to relocate anywhere in Canada, work shifts and overtime, hold a valid driver's licence and carry defensive equipment."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Job seekers following **Canada hiring 2026** have a well-paid public service career to look at this month. The **Canada Border Services Agency (CBSA)** has published a list of **nine recruitment events** for **border services officers (BSOs)**, running from **3 November to 2 December 2026**. The agency updated its recruitment events page on 30 October.

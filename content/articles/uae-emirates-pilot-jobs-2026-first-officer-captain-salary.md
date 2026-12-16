@@ -26,6 +26,7 @@ faq:
     a: "For First Officer roles, yes. Emirates says pilots holding a frozen ATPL (CPL plus passed ATPL theory exams) can be invited to assessment if they accept its frozen-ATPL terms."
   - q: "Is there a deadline for Emirates pilot jobs?"
     a: "No closing date is shown on the pilot adverts. Check the advert on emiratesgroupcareers.com before you apply, because roles can be removed without notice."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Emirates is hiring pilots in Dubai: the airline's careers site is advertising First Officer, Accelerated Command and Direct Entry Captain jobs, with tax-free packages worth AED 900,000 to AED 1,185,000 a year.** The adverts state no closing date. You apply online, for free, at [emiratesgroupcareers.com/pilots](https://www.emiratesgroupcareers.com/pilots/).

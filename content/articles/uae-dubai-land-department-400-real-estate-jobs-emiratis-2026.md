@@ -23,6 +23,7 @@ faq:
     a: "Developers, brokerages and property managers, including Emaar, Danube and Dirham Real Estate."
   - q: "Are there more chances if I missed the event?"
     a: "Yes. DLD runs Emirati hiring through its Tamkeen Real Estate Programme with Nafis, and this was already the fourth such day."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Emirati job seekers looking for **Dubai jobs** in property have a strong new route in. The **Dubai Land Department (DLD)** brought together more than **80 real estate companies** offering around **400 jobs** for UAE nationals at its fourth **Real Estate Day for Emirati Employment**, held on **Thursday 29 October 2026** at the Address Sky View hotel, Khaleej Times reported on 30 October.

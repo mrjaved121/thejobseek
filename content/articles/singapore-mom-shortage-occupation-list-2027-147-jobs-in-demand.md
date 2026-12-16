@@ -23,6 +23,7 @@ faq:
     a: "Employment Pass applicants in shortage occupations receive bonus points under Singapore's COMPASS framework, which can make approval easier."
   - q: "Is it a good list for locals too?"
     a: "Yes. Jobs on the list are hard to fill, so they can be strong career choices or targets for reskilling."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Searching for **Singapore jobs** where employers are struggling to hire? Singapore's **Ministry of Manpower (MOM)** has published its **2027 Shortage Occupation List**, listing **147 job titles** grouped into **30 occupational categories** in **seven industries** where workers are in short supply.

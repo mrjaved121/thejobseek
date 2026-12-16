@@ -25,6 +25,7 @@ faq:
     a: "Anyone can apply, but many aerospace and energy manufacturing roles require existing US work authorisation, so check each listing."
   - q: "Where can I see Boom's manufacturing vacancies?"
     a: "On Boom's official careers site at boomsupersonic.com/careers/manufacturing."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking at **USA jobs for foreigners** and skilled locals in advanced manufacturing? **Boom Supersonic**, the Denver-area company best known for its supersonic jet plans, announced on 22 October 2026 a **$150 million manufacturing campus in Centennial, Colorado** that will create **up to 500 jobs**. Colorado Governor Jared Polis took part in the announcement, and US Energy Secretary Chris Wright attended.

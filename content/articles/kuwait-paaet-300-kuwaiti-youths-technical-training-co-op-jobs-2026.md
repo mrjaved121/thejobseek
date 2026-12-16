@@ -23,6 +23,7 @@ faq:
     a: "No guarantee has been announced. The aim is to prepare young Kuwaitis for technical roles in the co-op sector."
   - q: "How can I register?"
     a: "Registration details have not been released yet. Watch official announcements from the Ministry of Social Affairs and PAAET."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young citizens searching for **Kuwait jobs** with a technical edge have a new training route on the way. Kuwait's **Ministry of Social Affairs**, working with the **Public Authority for Applied Education and Training (PAAET)**, plans to train **300 young Kuwaitis** in three technical fields to prepare them for work in the country's **co-operative societies**. Minister **Dr Amthal Al-Huwailah** announced the plan on Saturday, Kuwait Times reported on 31 October 2026, citing KUNA.

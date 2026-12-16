@@ -24,6 +24,7 @@ faq:
     a: "The listing asks for an EASA Part 66 or GCAA CAR 66 B2 licence with Airbus A320 approvals, plus the ability to obtain an unrestricted GCAA B2 licence."
   - q: "Does Air Arabia publish salaries for these engineering jobs?"
     a: "No. The listings we read on 12 November 2026 do not state pay, so ask the recruiter for the full package in writing."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Air Arabia engineering jobs in Sharjah are open now, and the airline is reported to be interviewing engineers in Colombo, by invitation only, from 17 to 19 November 2026.** The way in is the same for everyone: apply for a listed role on Air Arabia's official careers site, and attend the event only if the airline shortlists you and sends an invitation. Applying costs nothing and no agent is involved.

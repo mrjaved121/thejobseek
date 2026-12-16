@@ -23,6 +23,7 @@ faq:
     a: "It targets young people in the UAE first, including school and university students and graduates. Detailed eligibility has not yet been published."
   - q: "Who runs IMI Media Academy?"
     a: "It is part of International Media Investments (IMI), the Abu Dhabi media group chaired by Dr Sultan Ahmed Al Jaber."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young people in the UAE who want a career in journalism, content or broadcasting are getting a new training route. **IMI Media Academy**, part of Abu Dhabi's **International Media Investments (IMI)**, and the **Abdulla Al Ghurair Foundation (AGF)** have signed a **five-year partnership** to prepare **29,000 young people** for work in media, Sharjah24 reported on **22 October 2026**.

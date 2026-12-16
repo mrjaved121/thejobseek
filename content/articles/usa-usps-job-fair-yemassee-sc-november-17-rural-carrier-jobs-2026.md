@@ -24,6 +24,7 @@ faq:
     a: "Both roles pay $21.89 per hour, paid biweekly, according to the USPS release quoted by WTOC."
   - q: "Can I apply if I miss the job fair?"
     a: "Yes. Search and apply on the official USPS careers pages at about.usps.com/careers. There is no application fee."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The USPS job fair in Yemassee, South Carolina, is on Tuesday 17 November 2026 at the Yemassee Community Center, and the Postal Service wants to fill rural carrier associate and assistant rural carrier jobs straight away at $21.89 an hour.** You can go in person or apply online through the official USPS careers site. Either way, it is free.

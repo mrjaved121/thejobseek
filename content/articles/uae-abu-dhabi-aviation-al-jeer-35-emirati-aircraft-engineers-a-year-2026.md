@@ -24,6 +24,7 @@ faq:
     a: "Supervised practice counts towards GCAA B1, B1.3 or B2 aircraft maintenance licences."
   - q: "Is the Al Jeer programme open to expats?"
     a: "No. It is designed for UAE nationals."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young Emiratis interested in **airline jobs in the UAE** can earn a salary while they train. **Abu Dhabi Aviation Group** says its **Al Jeer** aircraft engineering programme will enrol **35 new Emirati students every year**, and each one is **employed by the group from day one of their studies**. The programme recently marked its first anniversary, Gulf News reported.

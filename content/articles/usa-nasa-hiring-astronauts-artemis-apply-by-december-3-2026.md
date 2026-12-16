@@ -25,6 +25,7 @@ faq:
     a: "NASA expects to make its final selection by late 2027, with candidates starting training by early 2028."
   - q: "How long is NASA astronaut training?"
     a: "About two years of mandatory training, and it can take several more years before a first flight."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dreaming of the Moon? **NASA** is recruiting a new class of **astronauts** to support its **Artemis** lunar missions, and applications close on **3 December 2026**. Applicants must be **US citizens** with a college degree and professional experience; apply through NASA's official astronaut pages and USAJOBS.

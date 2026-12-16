@@ -25,6 +25,7 @@ faq:
     a: "On the current vacancies page of the official Western Sydney International website, and on the careers pages of airlines and service companies operating there."
   - q: "Where is Western Sydney International Airport?"
     a: "At Badgerys Creek, about 45km from Sydney's CBD and 18km from Penrith."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Sydney's second airport is finally open, and it is set to become one of the biggest new employers in Western Sydney. For anyone exploring **Australia jobs for foreigners** with the right to work, or local job seekers, the airport's growth is worth tracking. **Western Sydney International Airport (WSI)** welcomed its first passenger flight on **Sunday 25 October 2026**, and chief executive **Simon Hickey** says **up to 8,500 jobs** will be needed across the airport precinct as it grows.

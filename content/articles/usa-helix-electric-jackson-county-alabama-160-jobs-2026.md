@@ -23,6 +23,7 @@ faq:
     a: "Prefabricated electrical components such as duct banks, risers, hangers and modular electrical skids for construction and industrial projects."
   - q: "Has Helix Electric posted the Alabama jobs?"
     a: "The announcement did not include a careers link or job list, so watch Helix Electric's own website for postings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New factory work is coming to north Alabama, a useful lead for anyone searching for **jobs in USA with visa sponsorship** in skilled trades or for local workers wanting a steady career. On **27 October 2026**, Governor **Kay Ivey** announced that California-based contractor **Helix Electric** has broken ground on a **$45.3 million** campus in **Jackson County** that will create **160 jobs**.

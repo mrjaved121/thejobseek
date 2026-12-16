@@ -24,6 +24,7 @@ faq:
     a: "On 15 November 2026 the site showed Senior Fullstack Engineer, Senior Social Media Manager (Global) and Senior Product Manager, Internal Operations Experience."
   - q: "Where is Sokin's Dubai office?"
     a: "Gulf News says the new UAE office is at One Za'abeel. The firm is regulated through its DIFC office."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Sokin Dubai careers are expanding: the global payments fintech plans to grow its UAE team from about 65 people to 100 after winning a Dubai Financial Services Authority (DFSA) licence.** Three Dubai roles were live on the company's careers site on 15 November 2026, and you apply there directly.

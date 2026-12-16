@@ -24,6 +24,7 @@ faq:
     a: "Online registration for the 2,094 nurse and health technician places is open until 19 November 2026, with exams on 29 November."
   - q: "Where are Morocco public jobs officially listed?"
     a: "The government's public employment portal, emploi-public.ma, lists civil service competitions and links to each ministry's registration page."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Morocco has more than 22,500 public sector jobs open in November 2026, with teaching and health making up most of them.** The Ministry of National Education is filling **19,712 places** through the regional teacher training centres (CRMEF), and the Ministry of Health and Social Protection is recruiting **2,094 nurses and health technicians**, according to a round-up by FesNews Media on 9 November. Most competitions close between **10 and 30 November**, and official notices are gathered on the government's [public employment portal](https://www.emploi-public.ma/fr/).

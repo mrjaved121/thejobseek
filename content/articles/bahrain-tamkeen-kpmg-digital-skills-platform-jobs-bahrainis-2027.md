@@ -23,6 +23,7 @@ faq:
     a: "It is designed for students, job seekers and workers, as well as employers, colleges and training providers, and government planners."
   - q: "How does it help Bahrainis find jobs?"
     a: "It links skills to labour market needs, so job seekers can see which skills employers want and which training will help them get hired."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for anyone searching for **Tamkeen jobs** support. Bahrain's Labour Fund, **Tamkeen**, has signed an agreement with **KPMG** to build the Kingdom's first **digital skills platform**, an AI-powered system that will connect Bahraini talent with jobs in the labour market. The deal was signed at Gateway Gulf 2026 and announced on 1 November 2026.

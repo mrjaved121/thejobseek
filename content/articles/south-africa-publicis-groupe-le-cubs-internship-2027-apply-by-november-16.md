@@ -25,6 +25,7 @@ faq:
     a: "South African citizens who are unemployed graduates with a relevant degree or diploma, have not done an internship programme before and can start in March 2027."
   - q: "Which documents are needed for Le Cubs?"
     a: "A CV of no more than two pages, a short motivation, certified copies of your South African ID, qualification and academic transcript, and a portfolio link for creative roles."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Publicis Groupe Le Cubs internship 2027 is open: Publicis Groupe Africa is taking applications from unemployed South African graduates for a 12-month workplace internship starting in March 2027 in Johannesburg, Cape Town and Durban.** Applications close on **16 November 2026**, and you apply directly on the company's own Le Cubs page by picking a role and clicking Apply. That leaves only a few days, so start now.

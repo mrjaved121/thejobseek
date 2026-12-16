@@ -23,6 +23,7 @@ faq:
     a: "New Albany (Bayer, 606), Urbana (Rittal, 182), Valley View and Seven Hills (Avtron, 150) and Beavercreek (142 across two firms)."
   - q: "When will Bayer's Ohio plant open?"
     a: "Bayer has said the first drug-substance module is expected to be running in 2031."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Ohio has approved a fresh wave of job-creating projects. Governor **Mike DeWine** announced on **26 October 2026** that the **Ohio Tax Credit Authority** backed **10 projects** expected to create **1,359 new jobs**, add more than **$142.3 million in new annual payroll** and bring in over **$2.2 billion** of investment. The projects will also keep **1,824 existing jobs** in the state.

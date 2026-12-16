@@ -24,6 +24,7 @@ faq:
     a: "Medcare Royal Hills Hospital, a 144-bed multi-specialty hospital with radiation therapy, expected to open by 2029."
   - q: "How do I apply for Aster jobs?"
     a: "Through Aster DM Healthcare's official careers page, which lists openings across its hospitals, clinics and pharmacies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Doctors and nurses looking for **nursing jobs in the UAE** have a big employer to target. **Aster DM Healthcare** plans to hire **up to about 2,500 staff a year** as it opens new hospitals, clinics and pharmacies, group CEO **Alisha Moopen** told Khaleej Times on 9 November 2026. Openings are listed on Aster's official careers page.

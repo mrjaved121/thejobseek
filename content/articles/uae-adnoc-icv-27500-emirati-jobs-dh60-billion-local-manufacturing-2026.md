@@ -24,6 +24,7 @@ faq:
     a: "Most new roles will be at UAE manufacturers and suppliers that win ADNOC work, so watch those companies' careers pages as well as ADNOC's own vacancies."
   - q: "What skills will be in demand?"
     a: "Mechanical, electrical and automation engineering, machining and fabrication, quality control, chemicals, procurement and supply chain skills."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **ADNOC** has opened a pipeline of more than **Dh60 billion** in local manufacturing opportunities running to 2030, and says its supplier programme has already created jobs for **more than 27,500 Emiratis** in the private sector. The news came at the second **Make it with ADNOC Forum** in Abu Dhabi on **25 October 2026**.

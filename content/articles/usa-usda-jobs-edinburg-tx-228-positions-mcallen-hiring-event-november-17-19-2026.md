@@ -24,6 +24,7 @@ faq:
     a: "No. According to KRGV, USDA says registration is not required, but you should take a resume with you."
   - q: "What kind of jobs are available at the Moore Air Base facility?"
     a: "The roles cover scientific and technical work, skilled trades, safety, administrative support and information technology."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **USDA jobs in Edinburg, TX are open now: the U.S. Department of Agriculture is hiring for 228 positions at its new sterile fly production facility at Moore Air Base, and it will hold a three-day hiring event in McAllen from 17 to 19 November 2026.** People can apply online through USAJOBS, where postings went live on 10 November, or walk in to the event with a resume and meet hiring managers face to face.

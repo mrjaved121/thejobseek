@@ -25,6 +25,7 @@ faq:
     a: "Between 6 and 16 weeks in a row, with an average of about 8 weeks, at 30 to 40 hours a week."
   - q: "What is the employer deadline for Canada Summer Jobs 2027?"
     a: "Employers must apply by 11:59 pm Pacific Time on 3 December 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The Government of Canada has opened **Canada Summer Jobs (CSJ) 2027**, the yearly programme that pays employers to hire young people over the summer. Employers have until **11:59 pm Pacific Time on 3 December 2026** to apply, Employment and Social Development Canada (ESDC) announced on **27 October 2026**.

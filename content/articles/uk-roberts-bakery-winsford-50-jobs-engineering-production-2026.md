@@ -23,6 +23,7 @@ faq:
     a: "Chocolate clusters and high-protein clusters, adding to the site's biscuit production."
   - q: "Are the jobs suitable for graduates?"
     a: "The engineering and operations roles could suit engineering or food science graduates, while production jobs often need no degree."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Bakery group **Roberts Bakery** is hiring around **50 people** at its **Little Treats Bakery** site in **Winsford, Cheshire**, trade publication Just Food reported on 28 October 2026. The jobs span **engineering, operations and production**, and include openings that could suit people looking for **UK graduate jobs** in food manufacturing as well as experienced factory staff.

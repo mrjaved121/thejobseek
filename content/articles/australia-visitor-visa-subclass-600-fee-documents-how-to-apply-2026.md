@@ -32,6 +32,7 @@ faq:
     a: "Processing times change often. Use the official visa processing time guide on the Home Affairs website, which shows times for recently decided applications. Do not book travel until your visa is granted in writing."
   - q: "Why are Australian visitor visas refused?"
     a: "Common reasons include not showing that you are a genuine visitor, not having enough money for the trip, not meeting the health or character requirements, owing money to the Australian Government, or giving incomplete or inaccurate information."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **Australia visitor visa (subclass 600)** is the main visa for people who want to visit Australia for a holiday, a cruise or to see family and friends. You apply for it online, and once it is granted it is linked digitally to your passport, so many people call it the Australia "e-visa". This guide explains the fee, how long you can stay, the documents you need and how to apply, based on the **Department of Home Affairs**' official information.

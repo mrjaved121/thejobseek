@@ -23,6 +23,7 @@ faq:
     a: "Robert Half's guide suggests a starting salary of €84,500 to €99,000, depending on experience and skills."
   - q: "Do AI skills increase salaries in Ireland?"
     a: "The survey found 36% of employers offer more pay to staff who can use AI to improve efficiency and productivity."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Want to know which **jobs in Ireland** will be most sought after in 2027? Recruitment firm **Robert Half's 2027 Ireland Salary Guide** names **15 jobs** it expects employers to chase hardest, led by **AI engineers, data scientists and senior finance staff**, and finds many employers are paying **above their original salary budgets** to secure them.

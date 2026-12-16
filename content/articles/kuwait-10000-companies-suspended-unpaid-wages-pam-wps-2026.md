@@ -23,6 +23,7 @@ faq:
     a: "No. PAM says cash salary payments are not allowed, apart from a two-month exception for new companies."
   - q: "What happens to a company that does not pay salaries in Kuwait?"
     a: "Its file can be suspended, blocking new work permits, government contract registration, labour needs assessments, certificates and vehicle registration."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Kuwait has suspended about **10,000 company files** for failing to pay staff properly, First Deputy Prime Minister and Interior Minister **Sheikh Fahad Al-Yousef** told employers at a meeting on **22 October 2026**. The Public Authority for Manpower (**PAM**) has also switched on a direct electronic link to the **Wage Protection System (WPS)** to catch late payers faster.

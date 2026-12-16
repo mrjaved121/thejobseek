@@ -24,6 +24,7 @@ faq:
     a: "About 5,800, with roughly 4,800 at the Villach site in Carinthia."
   - q: "How do I apply for Infineon jobs?"
     a: "Through Infineon's official careers website, where you can filter vacancies by country and location such as Villach."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 High-tech **Europe jobs for foreigners** are getting a long-term boost in Austria. Chipmaker **Infineon Technologies** will invest about **€1.1 billion** in its **Villach** site in Carinthia by 2034, building the world's first high-volume factory for **gallium nitride (GaN) power semiconductors on 300mm wafers**. Production is planned to start at the **end of 2027**.

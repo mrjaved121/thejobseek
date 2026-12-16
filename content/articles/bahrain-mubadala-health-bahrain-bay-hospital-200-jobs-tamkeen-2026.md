@@ -23,6 +23,7 @@ faq:
     a: "Tamkeen signed an agreement with Mubadala Health Bahrain to support jobs for Bahraini nationals, usually through wage and training support for employers."
   - q: "How can I apply?"
     a: "No application route has been published yet. Watch official M42 and Mubadala Health channels and Tamkeen announcements for the launch of recruitment."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for anyone looking for **Bahrain jobs** in healthcare. **Mubadala Health Bahrain** is planning a new multispecialty hospital at **Bahrain Bay** that is expected to employ **more than 200 people**, News of Bahrain reported on 2 November 2026. On the same day, the Labour Fund **Tamkeen** signed a cooperation agreement with the hospital operator to support the hiring of Bahraini nationals.

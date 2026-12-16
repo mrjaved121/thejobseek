@@ -23,6 +23,7 @@ faq:
     a: "It develops patient monitoring and diagnostic cardiology technology and is part of Nasdaq-listed OSI Systems."
   - q: "Is Spacelabs getting government support?"
     a: "Yes. Scottish Enterprise has provided a £3.1 million grant towards the investment."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Tech talent looking for **Edinburgh jobs** has a new opportunity in medical technology. US firm **Spacelabs Healthcare** is creating **30 jobs**, mostly in **software engineering and cybersecurity**, after investing **£8.7 million** in a new base at **Edinburgh Park**. The move more than doubles its Scottish team, from **22 to 52** people.

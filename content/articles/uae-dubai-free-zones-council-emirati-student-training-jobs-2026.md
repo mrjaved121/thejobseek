@@ -23,6 +23,7 @@ faq:
     a: "The council said the scheme lets companies identify and hire Emirati talent they need, creating pathways from training to employment."
   - q: "How can Emirati students prepare?"
     a: "Speak to your university careers office, keep your CV ready and register on the Nafis platform for private-sector job support."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Emirati university students will get practical training at leading companies in Dubai's free zones under a new initiative approved by the Dubai Free Zones Council.** The programme will link training to priority sectors and future skills, and it is designed so that companies can recruit the trainees they want, creating a route from a placement to a full-time job. The decision was taken at the council's 36th meeting on 9 November 2026, chaired by **Sheikh Ahmed bin Saeed Al Maktoum**.

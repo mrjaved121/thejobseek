@@ -24,6 +24,7 @@ faq:
     a: "Work will cover manufacturing, engineering, R&D, training, remote service, purchasing and logistics."
   - q: "How can I apply to Fain?"
     a: "Through the official 'Work with us' page on fain.es, which lists current vacancies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Engineers and technicians looking for **Europe jobs for foreigners** can add Madrid to their list. Family-owned Spanish lift maker **Fain Ascensores** will put **€106 million** into a new industrial, logistics and technology complex in **Rivas-Vaciamadrid**, just east of Madrid, creating **more than 100 skilled jobs**, Spanish media reported on 27 October 2026.

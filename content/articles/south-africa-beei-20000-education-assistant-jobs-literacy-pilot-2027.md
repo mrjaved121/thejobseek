@@ -23,6 +23,7 @@ faq:
     a: "It runs for three months, from January to March 2027."
   - q: "What checks are required?"
     a: "Successful candidates are vetted against the child protection and sex offenders registers and need a police clearance under three months old."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 South Africa's **Department of Basic Education (DBE)** will hire **more than 20,000 young people** as **literacy and numeracy education assistants** in public primary schools. The posts form a new pilot of the **Basic Education Employment Initiative (BEEI)** running from **January to March 2027** in all nine provinces. Applications are expected to open **later in November 2026** on the **SA Mobi App**.

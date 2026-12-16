@@ -24,6 +24,7 @@ faq:
     a: "At the plant, 800 Gateway Global Drive, Byhalia, Mississippi."
   - q: "Can I apply online instead?"
     a: "Yes. You can view the openings and apply through the Jabil Careers website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Jabil wants to fill over 300 full-time vacancies at the new factory it is opening in Byhalia, Mississippi, and is holding walk-in interviews there until the end of November 2026 or until every post is filled.** You can also apply online through [Jabil Careers](https://careers.jabil.com/). The plant makes equipment for AI data centers and should open officially early next year.

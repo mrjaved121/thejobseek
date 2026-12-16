@@ -24,6 +24,7 @@ faq:
     a: "Yes. Participation is free for job seekers, students, graduates and anyone interested in working in Europe."
   - q: "What is EURES?"
     a: "EURES is the European Employment Services network, which helps people find jobs in other EU and EEA countries."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Want to work in another European country? Today brings a free chance to meet recruiters face to face. The **EURES International Job Fair** takes place on **Wednesday 28 October 2026** in **Lublin, Poland**, giving people interested in **Europe jobs for foreigners** and cross-border careers direct contact with employers from several countries.

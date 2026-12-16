@@ -23,6 +23,7 @@ faq:
     a: "Not yet. Yeovil College's proposed funding still needs approval from the Department for Education and the Ministry of Defence."
   - q: "Where is Dorset Innovation Park?"
     a: "At Winfrith, a former nuclear site in Dorset owned by Dorset Council and run by Dorset Innovation Park Ltd."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Defence and engineering are growing **Dorset jobs**. **Dorset Innovation Park** at the former nuclear site in **Winfrith** has added **125 full-time equivalent jobs**, and it plans an **Advanced Engineering and Defence Skills Centre** that would offer apprenticeships and technical training, the Dorset Echo reported on 7 November 2026.

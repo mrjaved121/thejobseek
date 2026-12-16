@@ -25,6 +25,7 @@ faq:
     a: "You must be at least 16 by your first day, eligible to work in the US, pass a background check and be available on all event dates."
   - q: "When is the Masters job expo?"
     a: "Thursday 12 November 2026, 3–6pm, at the HUB for Community Innovation, 631 Chafee Ave., Augusta."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 One of the most famous **seasonal jobs USA** opportunities is open again. The **Masters Tournament** is accepting applications for paid roles at the **2027 Masters** in Augusta, Georgia, in **concessions, hospitality and merchandise**. Apply at **jobs.masters.com** by **1 December 2026**, or meet the team at a public **job expo on 12 November**.

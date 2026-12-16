@@ -21,6 +21,7 @@ faq:
     a: "Sources told Arab Times the list of successful applicants has been approved and will be published in the coming days."
   - q: "Can expats get jobs at KNPC or KPC?"
     a: "Openings for expats are now very limited, as the oil companies are filling most roles with Kuwaitis. Some specialist roles may still go through contractors."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Kuwait's oil sector is filling more of its jobs with citizens. According to a report published by **Arab Times** on **19 October 2026**, Kuwaitis now make up **93.58%** of the workforce at the **Kuwait National Petroleum Company (KNPC)**, the refining arm of the state-owned **Kuwait Petroleum Corporation (KPC)**.

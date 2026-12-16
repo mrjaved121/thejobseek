@@ -23,6 +23,7 @@ faq:
     a: "The biggest numbers are in Andalusia, Catalonia, Madrid, Valencia, Castilla-La Mancha and the Canaries, though every region has some."
   - q: "Do I need experience for Adecco's seasonal jobs?"
     a: "Experience is valued, but Adecco says some positions include training for people looking for their first job of this kind."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Seasonal **jobs in Spain** are booming ahead of the holidays. Recruitment company **Adecco** has opened **more than 11,200 vacancies** across Spain for the **Christmas and Black Friday** season, in logistics, delivery, hospitality, industry and retail, it announced on 5 November 2026.

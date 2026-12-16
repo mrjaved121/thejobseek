@@ -24,6 +24,7 @@ faq:
     a: "Email your CV to careers@hadfabltd.co.uk, the address shown on hadfab.co.uk, or use the website's contact form and choose Recruitment as the department."
   - q: "Which roles will Had-Fab need at Rosyth?"
     a: "The company has not published a list. Reports describe the site as logistics and laydown space supporting its pylon and steel structure work."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Had Fab jobs in Rosyth are on the way: the East Lothian engineering firm is expanding onto roughly 10 acres at Queensferry One and says the move will create more than 50 direct jobs.** It is the first business to invest at a Forth Green Freeport tax site. Had-Fab has not yet published individual vacancies, so the practical step today is to contact its recruitment team through the careers email and contact form on its own website.

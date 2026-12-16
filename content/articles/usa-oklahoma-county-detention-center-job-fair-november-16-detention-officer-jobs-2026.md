@@ -24,6 +24,7 @@ faq:
     a: "The careers page lists a high school diploma or GED, a passed drug test and background check, a valid driver's license and U.S. citizenship."
   - q: "Can I apply without going to the job fair?"
     a: "Yes. The detention center has an online application at okcountydc.net/apply where you pick the position you want."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Oklahoma County Detention Center job fair takes place on Monday 16 November 2026, from 3 to 6 p.m., at the jail, 201 North Shartel Avenue, Oklahoma City.** The center wants detention officers for an academy that begins on 20 November, plus licensed nurses. You can also apply on its official website today, with no agent and no fee.

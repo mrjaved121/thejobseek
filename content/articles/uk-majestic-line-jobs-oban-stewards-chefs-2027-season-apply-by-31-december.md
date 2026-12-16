@@ -25,6 +25,7 @@ faq:
     a: "Stewards serve food and drink, prepare cabins, keep the vessel clean, help with the tender when guests go ashore and assist the chef and engineer with ordering provisions."
   - q: "How much do Majestic Line stewards earn?"
     a: "No figure is published. The advert says only 'competitive salary plus great benefits' for a full-time, temporary or seasonal contract, so ask about pay and rota at interview."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Majestic Line jobs are open now for the 2027 season: the Oban-based small-ship cruise company is hiring stewards, and its official careers site also lists chef, engineer and skipper roles.** Every advert closes on 31 December 2026. You apply online, free of charge, through the careers site of Craig of Campbeltown, the family-owned group that runs The Majestic Line.

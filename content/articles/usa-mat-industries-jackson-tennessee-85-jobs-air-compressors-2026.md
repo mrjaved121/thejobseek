@@ -23,6 +23,7 @@ faq:
     a: "At 213 Industrial Drive, Jackson, in Madison County, West Tennessee."
   - q: "Has the company expanded there before?"
     a: "Yes. In June 2025 it announced 30 jobs and a $9 million investment at the same site."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring 2026** is getting a boost in West Tennessee. **MAT Industries** will create **85 new jobs** at its factory in **Jackson**, Madison County, Tennessee Governor **Bill Lee** and the state's economic development department announced on **29 October 2026**.

@@ -24,6 +24,7 @@ faq:
     a: "Tourism and hospitality, logistics and maritime transport including ports, fisheries, services and large investment projects."
   - q: "How are jobseekers matched to jobs in Oman?"
     a: "Through the Ministry of Labour's electronic nomination system, along with training and part-time work programmes."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The number of Omanis looking for work in **Musandam** is falling fast. The Ministry of Labour's office in the governorate says **741 jobseekers** were placed in jobs between **January and the end of September 2026**, the Times of Oman reported on **24 October 2026**.

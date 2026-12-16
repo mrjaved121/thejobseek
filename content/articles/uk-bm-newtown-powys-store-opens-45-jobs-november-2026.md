@@ -24,6 +24,7 @@ faq:
     a: "Through B&M's official careers website, where you can search by store location."
   - q: "What jobs does a B&M store offer?"
     a: "Typical roles include customer service assistants, stock and warehouse staff, supervisors and store managers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Shoppers in mid-Wales have a new store and local people have new **Wales jobs**. Discount retailer **B&M** has opened in **Newtown, Powys**, creating **45 jobs**. Future vacancies at the store will appear on B&M's official careers site.

@@ -24,6 +24,7 @@ faq:
     a: "Applications are open through October and November 2026. Check the UN careers portal for the exact closing date."
   - q: "What happens after applying to the YPP?"
     a: "Selection takes several months and includes screening, a written exam and interviews."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young Qataris looking beyond **Qatar government jobs** to an international career have a chance to join the United Nations. The **Civil Service and Government Development Bureau (CGB)**, working with the **Ministry of Foreign Affairs**, has invited Qatari nationals to apply for the **UN Young Professionals Programme (YPP) 2026**, The Peninsula reported. Applications are open through **October and November 2026**.

@@ -22,6 +22,7 @@ faq:
     a: "Contact the government entity they were assigned to and complete the required procedures within the deadlines."
   - q: "How do I get nominated for a Kuwait government job?"
     a: "Kuwaiti job seekers register on the CSC's Central Employment System. Nominations are matched to each entity's needs and the candidate's qualifications."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Kuwait's **Civil Service Commission (CSC)** has nominated **5,201 Kuwaiti citizens** for jobs in the public sector. The latest batch of men and women will be placed at **33 government entities**, according to a CSC statement carried by the state news agency **KUNA** and published by Kuwait Times on **8 October 2026**.

@@ -23,6 +23,7 @@ faq:
     a: "Electrical switches and advanced mechatronic components for the automotive industry, plus research and development work."
   - q: "How big is Tunisia's automotive components industry?"
     a: "Close to 300 companies employing an estimated 90,000 people directly, with exports of about TND 10 billion in 2025."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Tunisia jobs** are coming in car-parts manufacturing. German supplier **Marquardt Group** is expanding its operations around **Tunis**, a move expected to create **more than 400 jobs** over the coming years. The World Bank Group's private-investment arm, **IFC**, is providing up to **€52 million** to back the plan, announced on 3 November 2026.

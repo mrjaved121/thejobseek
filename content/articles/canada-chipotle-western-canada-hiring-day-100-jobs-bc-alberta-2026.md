@@ -26,6 +26,7 @@ faq:
     a: "Chipotle aims to fill up to 100 full-time and part-time positions."
   - q: "How do I apply for Chipotle jobs in Canada?"
     a: "Apply online at jobs.chipotle.ca or visit a participating restaurant during the hiring day."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you want a job in Western Canada quickly, today is the day to act. In a fresh sign of **Canada hiring 2026**, **Chipotle Mexican Grill** is holding a **Western Canada Hiring Day** on **Wednesday 28 October 2026**. Managers at **39 restaurants** across **British Columbia and Alberta** will run in-person interviews from **10am to 8pm local time**, with the goal of filling **up to 100 jobs**.

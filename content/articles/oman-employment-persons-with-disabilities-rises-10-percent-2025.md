@@ -21,6 +21,7 @@ faq:
     a: "Yes. 47% of employed Omanis with disabilities work in the private sector."
   - q: "How many Omanis have disabilities?"
     a: "75,432 in 2025, about 2.5% of the Omani population."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The number of **Omanis with disabilities** in work rose by **10%** in 2025 to **18,437**, according to figures from the **National Centre for Statistics and Information (NCSI)** published on **19 October 2026**. Almost half of them, **47%**, work in the **private sector**.

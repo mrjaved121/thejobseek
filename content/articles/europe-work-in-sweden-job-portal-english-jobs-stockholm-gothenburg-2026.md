@@ -24,6 +24,7 @@ faq:
     a: "The portal only includes adverts with no stated Swedish requirement. Always read the full advert, because the employer sets the final conditions."
   - q: "Is the Work in Sweden job portal free to use?"
     a: "Yes. Searching is free and you apply on each employer's own website. Nobody should charge you to use it."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Work in Sweden job portal is a new official website that gathers jobs in Sweden advertised in English and needing no Swedish; it showed 1,294 adverts when we checked on 14 November 2026.** It is run by the Swedish Institute, a government agency, and every advert sends you to the employer's own application page. You do not need an agent, and searching costs nothing.

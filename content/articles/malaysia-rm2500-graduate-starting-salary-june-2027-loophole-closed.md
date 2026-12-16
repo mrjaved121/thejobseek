@@ -23,6 +23,7 @@ faq:
     a: "When workers hold jobs below their qualification level. It stood at 32.2% in 2024, and Malaysia wants it down to 30% by 2030."
   - q: "When will the new wage rules start?"
     a: "Revised starting salary guidelines are expected alongside a new minimum wage order in June 2027."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Fresh graduates looking at **Malaysia jobs** are set for a pay floor. Malaysia plans a **RM2,500 monthly starting salary** for graduates and semi-skilled workers from **June 2027**, and the government says employers will **not be able to avoid it** by quietly lowering the qualifications a job asks for.

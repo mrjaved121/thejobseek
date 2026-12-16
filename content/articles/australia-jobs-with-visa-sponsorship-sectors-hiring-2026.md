@@ -26,6 +26,7 @@ faq:
     a: "It depends on the job. Median full-time pay before tax is about $2,156 a week for registered nurses, $2,204 for electricians, $2,217 for civil engineering professionals and $1,761 for aged and disabled carers, according to Jobs and Skills Australia occupation profiles."
   - q: "Where can I find genuine jobs in Australia with visa sponsorship?"
     a: "On the Australian Government's official job board, Workforce Australia (workforceaustralia.gov.au), and on employers' own careers pages, such as state health department job boards. Never pay an agent for a job or apply through WhatsApp or Telegram links."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Jobs in Australia with visa sponsorship** are still available in 2026, but they are concentrated in a clear group of occupations: health care, construction and electrical trades, engineering, IT and early childhood education. These are the jobs Australian employers struggle to fill locally, so they are the ones most likely to sponsor a worker from overseas. Here is where the demand is, what the jobs pay, and where to find genuine openings.

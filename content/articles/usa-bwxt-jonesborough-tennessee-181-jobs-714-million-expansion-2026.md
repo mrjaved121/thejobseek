@@ -24,6 +24,7 @@ faq:
     a: "$714.5 million in Jonesborough, on top of earlier projects in Oak Ridge and Erwin."
   - q: "How do I apply for BWXT jobs?"
     a: "Through BWXT's official careers website, where current openings are listed by location."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Northeast Tennessee is getting a major jobs boost. Nuclear firm **BWXT** will create **181 new jobs** and invest **$714.5 million** at its site in **Jonesborough, Washington County**, more than doubling its local workforce, Tennessee Governor **Bill Lee** announced on 6 November 2026. Openings will be listed on BWXT's official careers site.

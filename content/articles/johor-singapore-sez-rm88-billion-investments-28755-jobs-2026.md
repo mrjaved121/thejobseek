@@ -23,6 +23,7 @@ faq:
     a: "A cross-border economic zone in Johor, Malaysia, run jointly with Singapore to attract investment and create jobs on both sides."
   - q: "What happens next for the JS-SEZ?"
     a: "The prime ministers of Malaysia and Singapore are due to launch a JS-SEZ blueprint next month, and a joint investment forum is planned for the first quarter of 2027."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Johor jobs** are set to grow as investment pours into the **Johor-Singapore Special Economic Zone (JS-SEZ)**. Malaysia's Economy Minister **Akmal Nasrullah Mohd Nasir** said **RM88.83 billion** of investment was approved for the zone from January 2025 to the end of June 2026, enough to support as many as **28,755 jobs**.

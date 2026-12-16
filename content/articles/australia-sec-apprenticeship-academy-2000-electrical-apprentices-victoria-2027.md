@@ -24,6 +24,7 @@ faq:
     a: "Expressions of interest are due to open in the coming weeks through secapprenticeshipacademy.necaeducation.com.au, according to the government release."
   - q: "Who runs the SEC Apprenticeship Academy?"
     a: "The State Electricity Commission, working with NECA Education & Careers and the Electrical Trades Union."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Thinking about becoming an electrician? Victoria is about to open one of the biggest training pipelines in the country, a notable piece of **Australia hiring 2026** news for school leavers and career changers. The state government said on **22 October 2026** that the **SEC Apprenticeship Academy** will open its doors in the **first quarter of 2027**, starting with a pilot group of **40 electrical apprentices**.

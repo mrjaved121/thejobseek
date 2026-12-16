@@ -21,6 +21,7 @@ faq:
     a: "32.9% in 2025 for women aged 15 and over, up from 32.4% in 2024."
   - q: "How many Omani women got new jobs in 2025?"
     a: "31,808 Omani women were newly appointed during the year."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 More Omani women are working than ever before. Figures from Oman's **National Centre for Statistics and Information (NCSI)**, published by the Oman News Agency on **17 October 2026**, show **270,696** Omani women in employment in **2025**, a rise of **9%** on the year before.

@@ -24,6 +24,7 @@ faq:
     a: "The campaign targets more than 50,000 Year 12 school leavers, police officers living interstate or overseas, and people thinking about a career change."
   - q: "How do I apply to join Queensland Police?"
     a: "Applications are made online through the official recruiting website, policerecruit.qld.gov.au."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Queensland Police Accelerated Entry is a new, faster way into the force for Australian Defence Force members and people with justice, legal studies or law qualifications, announced on 10 November 2026 as part of a statewide Recruitment Week of Action.** The next Police Academy intake is on 11 January 2027, and applications are made through the official [Police Recruit website](https://www.policerecruit.qld.gov.au/).

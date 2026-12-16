@@ -24,6 +24,7 @@ faq:
     a: "Early site work has started, and the main build should get going towards the end of 2026."
   - q: "How do I apply for U.S. Steel jobs?"
     a: "Through the official U.S. Steel careers website, which links to its job search."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Workers following **US hiring 2026** news have a major steel project to watch in the South. **U.S. Steel** broke ground on **Friday 30 October 2026** on a **$1.9 billion direct reduced iron (DRI) plant** at its **Big River Steel Works** in **Osceola, Arkansas**, the company announced. The plant is expected to bring about **200 full-time jobs** and around **2,000 construction jobs** at the busiest point of the build.

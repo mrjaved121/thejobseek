@@ -23,6 +23,7 @@ faq:
     a: "Full seating systems for Scout Motors' Traveler SUV and Terra pickup truck."
   - q: "Can foreigners apply for these jobs?"
     a: "Applicants need US work authorisation; the company has not said whether it will sponsor visas."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Car seat maker **Brose Sitech** is building its **first plant in the United States**, creating about **330 jobs** in **Blythewood, South Carolina**, South Carolina Public Radio reported on 28 October 2026. The $29.5 million factory will supply seats to electric vehicle start-up Scout Motors, and is one of the newest **USA jobs for foreigners** and local workers in the fast-growing South Carolina car industry.

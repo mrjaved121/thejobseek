@@ -25,6 +25,7 @@ faq:
     a: "Through Jadarat, the Saudi national jobs platform."
   - q: "When is the closing date?"
     a: "Sunday 21 Jumada Al-Awwal 1448 AH, which falls around 1 November 2026, so apply immediately."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Jazan University** has opened **13 contract jobs** in its health sector for **Saudi nationals**, Ajel reported on 28 October 2026. These **Saudi government jobs** cover doctors, nurses and technical staff, and applications are taken through the national **Jadarat** platform. The deadline is very close, so anyone interested should apply straight away.

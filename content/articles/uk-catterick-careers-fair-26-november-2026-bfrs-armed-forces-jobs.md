@@ -24,6 +24,7 @@ faq:
     a: "Serving regulars and reservists, service leavers, veterans, military spouses, partners and dependants, and MOD civilian staff."
   - q: "Is the Catterick Careers Fair free?"
     a: "Yes. The organiser says registration is free, and you can pre-register on the BFRS event page, by text or by phone."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Catterick Careers Fair returns on Thursday 26 November 2026, from 09:30 to 13:00 at Catterick Leisure Centre in North Yorkshire, and it is free for the Armed Forces community.** British Forces Resettlement Services (BFRS) is the organiser, and you register on its own event page. No agent is needed and nobody should charge you to attend.

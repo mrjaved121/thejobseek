@@ -24,6 +24,7 @@ faq:
     a: "It is at 7000 W. Bert Kouns Industrial Loop, Shreveport, Louisiana. The factory was built by General Electric and has made transformers since 1970."
   - q: "How do I apply for a job at GE Vernova in Shreveport?"
     a: "Vacancies are posted on the GE Vernova careers website, where you can search by the location Shreveport."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **GE Vernova Shreveport jobs are set to rise by 175 after the energy company announced a $34.5 million expansion of its transformer factory in Louisiana on 10 November 2026.** The new roles will be added to more than 630 existing positions at the plant on West Bert Kouns Industrial Loop, and full production is expected in 2028. Openings are posted on the [GE Vernova careers site](https://careers.gevernova.com/).

@@ -23,6 +23,7 @@ faq:
     a: "Building work should end in 2028; first missiles are planned for late 2029, with full output from 2030."
   - q: "Who owns Hanwha WB Advanced Systems?"
     a: "Hanwha Aerospace holds 51% and WB Group's subsidiary WB Electronics holds 49%."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Europe jobs for foreigners** and locals are coming to western Poland. South Korea's **Hanwha Aerospace** has broken ground on a **guided missile plant in Gorzów Wielkopolski**, which is expected to create **more than 200 jobs**. **Hanwha WB Advanced Systems**, a joint venture between Hanwha and Poland's **WB Group**, will operate it.

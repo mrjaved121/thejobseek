@@ -23,6 +23,7 @@ faq:
     a: "About 1,768km, linking all six Gulf Cooperation Council states."
   - q: "How fast will Gulf trains run?"
     a: "Passenger trains up to 200km/h, and freight trains between 80 and 120km/h."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 A rail line across the Gulf could open new **Bahrain jobs** for young people. Bahraini lawmakers say the **1,768km Gulf railway**, now more than **55% complete** and due to run from **December 2030**, will need **engineers, train drivers, maintenance teams and station workers**, News of Bahrain reported on 8 November 2026.

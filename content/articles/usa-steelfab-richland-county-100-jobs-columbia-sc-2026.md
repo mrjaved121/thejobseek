@@ -25,6 +25,7 @@ faq:
     a: "Operations are expected to start in late 2026."
   - q: "How do I apply for SteelFab jobs?"
     a: "Use the careers page at steelfab-inc.com/careers, which lists openings and an application form."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **SteelFab**, one of the largest structural steel fabricators in the US, is bringing **100 new manufacturing jobs** to **Richland County, South Carolina**. The company is investing **$30 million** in a new facility in the Columbia area, WIS News 10 reported on **27 October 2026**.

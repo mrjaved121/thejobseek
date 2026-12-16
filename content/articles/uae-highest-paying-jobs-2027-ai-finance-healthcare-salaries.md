@@ -23,6 +23,7 @@ faq:
     a: "The guide puts agentic AI engineers at up to Dh70,000 a month and agentic AI architects at up to Dh75,000; chief data officers can earn up to Dh120,000."
   - q: "Which banking jobs are in demand in the UAE?"
     a: "Private banking and wealth managers, private equity and corporate development leaders, fundraising and institutional sales staff, compliance and anti-money-laundering officers, and corporate relationship managers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Want to know which **UAE jobs** pay the most in 2027? Recruiter **Michael Page's UAE Salary Guide 2027** identifies **18 sectors** hiring specialist and managerial talent, with the strongest demand in **AI, banking, finance and healthcare**. The most senior roles can pay up to **Dh200,000 a month**, according to figures reported on 4 November 2026.

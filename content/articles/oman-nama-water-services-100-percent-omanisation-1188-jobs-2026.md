@@ -23,6 +23,7 @@ faq:
     a: "A Nama Water Services scheme that gives Omani graduates one year of practical workplace training with a financial allowance."
   - q: "Can students train at Nama Water Services?"
     a: "Yes. Its Bridges programme hosts more than 300 college and university students a year; 355 took part between June and August 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young Omanis looking for **Omanisation jobs** have a strong employer to watch in the water sector. **Nama Water Services** says its own workforce is now **100% Omani**, and its training-linked hiring with contractor firms has produced **1,188 permanent jobs for Omani nationals**. Selection for the latest batch of **303 jobs** is under way now.

@@ -24,6 +24,7 @@ faq:
     a: "Cohere's careers page lists offices in Toronto and Montreal."
   - q: "How do I apply to Cohere?"
     a: "Through the official careers page at cohere.com/careers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Canada's best-known AI company is set to become a major employer. **Cohere**, founded in Toronto, said on **30 October 2026** that it expects to employ **more than 1,500 people in Canada by 2031**, a strong signal for **Canada hiring in 2026** and beyond for tech graduates and engineers.

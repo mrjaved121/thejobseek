@@ -23,6 +23,7 @@ faq:
     a: "Yes. About 80 to 100 people are being hired in 2026, and the first round of recruitment went better than expected."
   - q: "Can foreigners work at Jelcz?"
     a: "Defence work may involve security checks and Polish language skills; foreign applicants should confirm requirements with the company."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Polish military truck maker **Jelcz** is creating at least **200 jobs** at a new production site in **Racibórz**, southern Poland, Defence24 reported on 28 October 2026. The company is putting about **PLN 470 million** into the plant, and its chief executive expects the workforce to reach around **500 people in 2027**. It is one of the bigger factory hiring stories in Central Europe this month for anyone tracking **Europe jobs for foreigners** and skilled trades.

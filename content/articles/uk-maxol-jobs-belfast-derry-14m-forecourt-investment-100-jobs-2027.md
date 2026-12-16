@@ -24,6 +24,7 @@ faq:
     a: "Not yet for these roles. The projects still need planning approval, and Maxol's careers page listed no current vacancies on 11 November 2026."
   - q: "What kind of jobs do Maxol service stations offer?"
     a: "Typical forecourt roles are sales assistants, deli and food counter staff, baristas, supervisors and store managers. Maxol has not yet confirmed job titles for the new sites."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Maxol jobs in Belfast and Derry are on the way: the Irish forecourt retailer has earmarked £14 million for its Northern Ireland sites in 2027/28 and says the plan could create 100 jobs.** The roles are not open yet, because the main projects still need planning approval. When hiring begins, head-office posts are listed on the [Maxol careers page](https://www.maxol.ie/careers).

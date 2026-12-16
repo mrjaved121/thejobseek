@@ -23,6 +23,7 @@ faq:
     a: "Amazon's Canadian average base wage is C$26.27 an hour, and pay at the Dartmouth site is expected to start at around C$26."
   - q: "Where do I apply for Amazon warehouse jobs in Canada?"
     a: "Use Amazon's official hiring site for Canadian operations roles; Dartmouth openings should appear there closer to launch."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Amazon will need **more than 1,000 full-time workers** for a new robotics fulfilment centre in **Dartmouth, Nova Scotia**. Construction of the site, called **YHZ2**, began with a groundbreaking on 4 November, and Amazon says it should open in **2029**. Recruitment will run through Amazon's official Canadian hiring website as the opening date gets closer.

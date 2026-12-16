@@ -27,6 +27,7 @@ faq:
     a: "The NEA reports an average starting salary of $48,112 and an average teacher salary of $74,495 for 2024–25. Pay varies by state: average salaries range from about $55,000 in Mississippi to over $103,000 in California."
   - q: "Where do I apply for US teaching jobs?"
     a: "On each school district's official careers website, on state education job boards, and on education job boards such as EDJOIN. You create a profile, upload your documents and apply for the posts you want."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Schools across the United States are hiring teachers, and in many places they cannot find enough of them. A national study published in July 2026 found that **at least 425,412 teaching jobs**, about **1 in 8**, were either **empty** or filled by a teacher who was **not fully certified** for that job.

@@ -23,6 +23,7 @@ faq:
     a: "Run tendering, evaluate bids, appoint building inspection consultants and monitor repair work for property owners."
   - q: "Why is Hong Kong creating this council?"
     a: "It is part of a reform package after the Wang Fuk Court fire, aimed at protecting owners during major building repairs."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Building professionals have a new employer to watch for **Hong Kong jobs**. The **Building Maintenance Support and Services Council**, due to be set up by the end of 2026, plans to recruit **more than 90 staff** by **mid-2027**, Secretary for Development **Bernadette Linn** said on 8 November 2026.

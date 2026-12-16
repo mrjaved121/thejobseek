@@ -24,6 +24,7 @@ faq:
     a: "Engineered buildings, including prefabricated electrical houses (e-houses) used by power utilities, data centres and industrial customers."
   - q: "How can I apply for nVent jobs in Arizona?"
     a: "Watch the careers section of nVent's official website for Goodyear and Phoenix-area postings as hiring builds towards the 2027 start."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Electrical products maker **nVent** has picked the Phoenix area for its next big factory, a fresh boost for **US hiring 2026**. The company said on **27 October 2026** that it has leased a **400,000 square foot** manufacturing site in **Goodyear, Arizona**, which will employ **more than 200 people** once fully operational.

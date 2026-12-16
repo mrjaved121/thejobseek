@@ -23,6 +23,7 @@ faq:
     a: "Registration is encouraged but not required. Walk-ins are welcome on the day."
   - q: "Are the Uline Reno jobs seasonal?"
     a: "No. Uline says the warehouse associate jobs are full-time and year-round, not temporary holiday work."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **The Uline Reno hiring event takes place on Thursday 12 November 2026, from 4 p.m. to 6 p.m., at the company's branch at 8800 Military Road in Reno, Nevada.** Uline is looking for full-time warehouse associates for day and night shifts, with starting pay between $27 and $34 an hour. You can register ahead or walk in, and you can also apply online at [uline.jobs](https://www.uline.jobs/).

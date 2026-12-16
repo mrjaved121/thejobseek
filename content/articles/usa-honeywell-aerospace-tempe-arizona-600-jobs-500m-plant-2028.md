@@ -23,6 +23,7 @@ faq:
     a: "Aerospace systems for commercial and defence customers, including products linked to a supplier agreement with the US Department of Defense."
   - q: "Where is the new Honeywell facility?"
     a: "In Tempe, Arizona, close to Honeywell Aerospace's headquarters in the Phoenix area."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for **US hiring 2026** in the aerospace sector. On **28 October 2026**, **Honeywell Aerospace** said it will build a **$500 million** advanced manufacturing plant in **Tempe, Arizona**. The company expects the site to bring about **600 permanent jobs**, with more than **1,000 construction jobs** while it is being built. The facility is due to open in **late 2028**.

@@ -22,6 +22,7 @@ faq:
     a: "In Wichita (Kansas), Texas (including a new Dallas project), Fort Wayne (Indiana) and Connecticut."
   - q: "How do I apply for Bombardier jobs?"
     a: "Through Bombardier's official careers site at jobs.bombardier.com."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Business jet maker **Bombardier** says it is recruiting for **500 jobs in the United States right now** and plans **300 more** as it opens and expands sites. The company announced the plan on **23 October 2026**, taking total US hiring to about **800 roles**.

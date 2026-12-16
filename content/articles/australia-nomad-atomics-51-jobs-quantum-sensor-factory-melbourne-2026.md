@@ -23,6 +23,7 @@ faq:
     a: "Quantum sensors combined with software, used for things like detecting what lies below the ground."
   - q: "When will the jobs be created?"
     a: "Over the next three years as the company sets up its manufacturing facility."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 A young Australian quantum technology company is bringing its manufacturing home. The Victorian Government announced on **21 October 2026** that **Nomad Atomics** will create **up to 51 new jobs** as it builds a **Sovereign Manufacturing Facility** in Melbourne.

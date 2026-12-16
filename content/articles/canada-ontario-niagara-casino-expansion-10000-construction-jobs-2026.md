@@ -23,6 +23,7 @@ faq:
     a: "Up to three new operators at first, each required to invest at least $1.5 billion and pay a $100 million entrance fee."
   - q: "Can I apply for Niagara casino jobs now?"
     a: "Not for the new casinos yet. Construction and operating jobs will come after operators are selected and projects are approved."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Big **Ontario jobs** plans are taking shape in Niagara. Ontario and its gaming agency, the **Ontario Lottery and Gaming Corporation (OLG)**, are inviting casino operators to invest in the Niagara Region through a new **Call for Investment**. Officials expect **more than $3 billion** in casino spending, and say building it will support **upwards of 10,000 construction jobs**.

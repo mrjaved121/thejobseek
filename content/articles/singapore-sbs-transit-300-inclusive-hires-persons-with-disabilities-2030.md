@@ -24,6 +24,7 @@ faq:
     a: "To raise the employment rate of resident persons with disabilities to 40% by 2030, from 31.4% in 2022 and 34.7% in 2025."
   - q: "How do I apply for SBS Transit jobs?"
     a: "Through the official SBS Transit careers page, which lists current vacancies such as bus captains, train officers and technicians."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Singapore jobs** are opening up for persons with disabilities (PwDs). Public transport operator **SBS Transit** has pledged **300 inclusive hires by 2030**, counting both its own staff and people hired by the companies that provide services to it. The pledge was announced at a partnership signing with **SG Enable** on **29 October 2026**.

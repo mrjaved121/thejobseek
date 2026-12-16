@@ -25,6 +25,7 @@ faq:
     a: "The job pack lists two years of employment support experience as essential, but RCS says it also wants to hear from people in care, teaching and community work and is exploring introductory training."
   - q: "When is the RCS Wales recruitment event?"
     a: "It is a free online session on Monday 16 November 2026 at 12.30pm. The sign-up link is on the RCS Wales vacancies page."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **RCS Wales jobs are open now: the North Wales not-for-profit is hiring six Connect to Work job coaches, plus team leader staff, for a new employment service in Wrexham and Flintshire, and applications close on 24 November 2026.** You apply directly to RCS by downloading its form from the vacancies page and emailing it back. The job coach post is permanent and pays from £29,511.67 a year.

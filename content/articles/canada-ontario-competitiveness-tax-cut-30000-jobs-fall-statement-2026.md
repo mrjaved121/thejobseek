@@ -23,6 +23,7 @@ faq:
     a: "It is a proposal linked to the federal Productivity Mega Deduction and needs federal legislation to pass."
   - q: "Which sectors could benefit?"
     a: "Firms that invest in equipment and technology, such as manufacturing, logistics, telecoms and tech, are most likely to benefit."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Ontario wants to give **Canada hiring 2026** a lift. The provincial government has proposed a new **Ontario Competitiveness Tax Cut** that it says will support about **30,000 jobs**. Finance Minister **Peter Bethlenfalvy** announced the plan on **28 October 2026**, ahead of the province's Fall Economic Statement the next day.

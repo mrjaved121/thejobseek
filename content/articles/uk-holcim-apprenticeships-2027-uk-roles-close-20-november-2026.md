@@ -25,6 +25,7 @@ faq:
     a: "Holcim does not print a figure. The GOV.UK listing describes a competitive salary plus bonus and 25 days of holiday on top of bank holidays."
   - q: "When do the 2027 apprenticeships start?"
     a: "The two GOV.UK listings we opened give a start date of Thursday 9 September 2027 and a length of three years and six months."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Holcim apprenticeships 2027 are open now: the building materials company is hiring apprentices at quarries, cement works and asphalt plants in England and Scotland, and two of the listings we read close on Friday 20 November 2026.** You apply on Holcim UK's own early careers board, the programmes we checked begin in September 2027, and you are paid from the first day.

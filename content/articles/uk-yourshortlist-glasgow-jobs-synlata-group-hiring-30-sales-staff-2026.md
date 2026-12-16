@@ -24,6 +24,7 @@ faq:
     a: "Use the Apply Now button on pursuitmarketing.co.uk/current-roles to email your CV, or complete the form on yourshortlist.com/careers."
   - q: "What is the salary for the Synlata sales roles?"
     a: "No figure has been published. A current employee told Deadline News the package includes a salary plus uncapped bonuses."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **YourShortlist Glasgow jobs are open to newcomers: parent company Synlata Group has launched a drive to hire up to 30 extra staff before Christmas 2026, and it says you do not need a technology background.** The roles are in outbound sales and lead generation for tech clients. You can apply straight to the company by sending a CV through Pursuit Marketing's Current Roles page or by registering on the YourShortlist careers page.

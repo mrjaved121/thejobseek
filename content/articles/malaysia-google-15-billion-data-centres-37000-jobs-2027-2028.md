@@ -24,6 +24,7 @@ faq:
     a: "Technicians, mechanical and electrical engineers, logistics managers and security managers, among others."
   - q: "Is Google also investing in local skills?"
     a: "Yes. The plan includes training for Malaysian residents, plus investment in water security and power generation."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Big tech investment means more **Malaysia jobs**. **Google** will spend **$15 billion** on data centres and cloud operations in Malaysia during **2027 and 2028**, and says the construction phase will support **more than 37,000 local jobs a year**. Once running, the finished data centres should keep **over 9,000 people in work each year**.

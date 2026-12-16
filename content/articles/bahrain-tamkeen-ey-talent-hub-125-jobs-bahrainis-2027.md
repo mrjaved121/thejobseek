@@ -24,6 +24,7 @@ faq:
     a: "Audit, consulting, tax, strategy and transactions roles, with skills training in AI, digital transformation, cybersecurity and sustainability."
   - q: "How do I apply for EY jobs in Bahrain?"
     a: "Through EY's official Bahrain careers page, where graduate and experienced vacancies are posted."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Fresh graduates looking for **Bahrain jobs** in professional services have a new opportunity. The Labour Fund (**Tamkeen**) has signed a memorandum of understanding with **EY MENA** to set up an **EY Talent Hub in Bahrain**, which aims to create **125 jobs for Bahrainis** over three years from **2027 to 2029**. The deal was announced at Gateway Gulf 2026 on 2 November.

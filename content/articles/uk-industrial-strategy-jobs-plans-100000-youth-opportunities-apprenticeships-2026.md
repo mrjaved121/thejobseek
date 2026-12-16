@@ -24,6 +24,7 @@ faq:
     a: "Search and apply on the official GOV.UK Find an apprenticeship service."
   - q: "Who are the UK Jobs Plans for?"
     a: "Mainly young people under 25, including those not in education, employment or training."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK government has published new **Jobs Plans** for two of its biggest growth sectors, setting out **more than 100,000 job and training openings a year** for young people. The plans for **professional and business services** and **construction** came out on **19 October 2026**, with digital and defence plans following the same week.

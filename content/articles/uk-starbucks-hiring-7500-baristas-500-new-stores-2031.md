@@ -24,6 +24,7 @@ faq:
     a: "Starbucks UK says it wants to make entry-level roles as accessible as possible, especially for young people."
   - q: "How do I apply for Starbucks jobs?"
     a: "Through Starbucks' official careers site, where UK store roles are listed by location."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Young people looking for a first job have a big new opening. **Starbucks** plans to hire **7,500 new baristas** across the **UK** over the next **five years** to staff **500 new coffee shops** by 2031, with most of the growth **outside London**. Roles will appear on Starbucks' official careers site.

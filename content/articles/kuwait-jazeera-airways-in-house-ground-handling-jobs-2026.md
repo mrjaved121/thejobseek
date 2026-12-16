@@ -24,6 +24,7 @@ faq:
     a: "26 Airbus aircraft: 18 A320neo and 8 A321neo. One more A320neo is due before the end of 2026."
   - q: "Where does Jazeera Airways operate from?"
     a: "Its own Jazeera Terminal 5 at Kuwait International Airport."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Aviation is opening new **Kuwait jobs**. Low-cost airline **Jazeera Airways** has started doing its **own ground handling** at **Terminal 5, Kuwait International Airport**, replacing an outsourced service, and says the move will **create new jobs** and build local aviation skills. Vacancies are posted on the airline's official careers site.

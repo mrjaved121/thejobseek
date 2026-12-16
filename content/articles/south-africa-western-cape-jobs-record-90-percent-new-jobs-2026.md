@@ -23,6 +23,7 @@ faq:
     a: "R23.13 billion in investment commitments in 2025/26, through Wesgro and the Atlantis Special Economic Zone."
   - q: "Where can I find jobs in the Western Cape?"
     a: "On employers' official careers pages, the Western Cape Government's vacancies page and South Africa's national job portals."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are searching for **South Africa jobs**, the Western Cape is the province to watch. Premier **Alan Winde** told the Tygerberg Business Chamber's annual dinner in Durbanville that **nearly 90% of all net new jobs** added across South Africa in the last five years were in the **Western Cape**.

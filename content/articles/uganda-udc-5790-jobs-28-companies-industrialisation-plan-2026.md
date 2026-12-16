@@ -23,6 +23,7 @@ faq:
     a: "They buy more than 35,000 tonnes of agricultural produce a year, paying about Shs138 billion to farmers and local suppliers."
   - q: "What are UDC's future plans?"
     a: "Faster industrial growth, more manufacturing inside Uganda and a bigger export base."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 State investment is creating real **Uganda jobs**. The **Uganda Development Corporation (UDC)** says the **28 companies** it has backed in the last ten years now employ **over 5,790 people directly**, and it has set out plans for **faster industrial growth**, more local factories and higher exports. UDC shared the update in Kampala on **4 November 2026**.

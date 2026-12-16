@@ -24,6 +24,7 @@ faq:
     a: "Excelsior's official coach driver advert gives a rate of £15.17 per hour, plus benefits such as free travel and retailer discounts."
   - q: "How do I apply for coach driver jobs with Excelsior?"
     a: "Open the Coach Drivers vacancy on excelsior-coaches.com and use the 'Apply here' button, which leads to the company's online application form."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Coach driver jobs in Southampton, Poole and Bournemouth are opening up: Excelsior, the Dorset operator that runs FlixBus services on the South Coast, is recruiting around 25 drivers as nine new coaches join its network in 2027.** You do not need a coach licence to apply, because the company trains new drivers, and its official advert gives pay of £15.17 an hour. Applications go through Excelsior's own website.

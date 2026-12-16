@@ -23,6 +23,7 @@ faq:
     a: "Canadian citizens and permanent residents get preference for these federal civilian jobs."
   - q: "Where do I apply for DND civilian jobs?"
     a: "Through the official DND civilian job opportunities page on canada.ca, which links to the federal job search."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Here is solid **Canada hiring 2026** news from the public sector. Canada's **Department of National Defence (DND)** is recruiting **dozens of civilian workers** for **5th Canadian Support Base Gagetown** in New Brunswick. Its recent job fair at The Cultural Centre in downtown **Fredericton** drew so many people that the line of applicants reached the parking lot, CBC News reported on 28 October.

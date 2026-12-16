@@ -23,6 +23,7 @@ faq:
     a: "Geotechnical, rail, structural, transport and water engineering are among more than 20 civil specialities in demand."
   - q: "Is there a long-term engineer shortage in Australia?"
     a: "Engineers Australia says nearly 70,000 engineers are expected to retire nationwide over the next 15 years."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are a civil engineer thinking about a move, Queensland is where the work is. The state advertised **674 civil engineering vacancies in August 2026**, almost **30% more** than a year earlier and the **highest in Australia**, according to the federal **Internet Vacancy Index**. The surge is driven by building work for the **Brisbane 2032 Olympic and Paralympic Games** and a wider infrastructure boom; most jobs are advertised by contractors, consultancies and government agencies.

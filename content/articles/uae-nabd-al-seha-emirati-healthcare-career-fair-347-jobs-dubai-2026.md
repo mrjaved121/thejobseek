@@ -23,6 +23,7 @@ faq:
     a: "No. The fair is part of Emiratisation efforts and is aimed at UAE nationals."
   - q: "What if I missed the Nabd Al Seha fair?"
     a: "Emiratis can still contact participating hospitals directly and register on the Nafis platform for private-sector jobs."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 UAE nationals looking for a healthcare career were offered **347 job opportunities** at **Nabd Al Seha 2026**, the Emirati healthcare career fair held at **Dubai Healthcare City (DHCC)**. The event was organised by Dubai's **Emirati Human Resources Development Council (EHRDC)** together with the **Dubai Healthcare City Authority (DHCA)**. Emiratis who missed it can follow up directly with the participating hospitals and clinics.

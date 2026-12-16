@@ -23,6 +23,7 @@ faq:
     a: "Swords opens on 3 November 2026, and the other three are due to open before the end of 2026."
   - q: "How do I apply for Taco Bell jobs at Applegreen?"
     a: "Through Applegreen's official careers channels; roles are usually advertised for each new site ahead of opening."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **jobs in Ireland** are coming in fast food. Fuel and forecourt retailer **Applegreen** announced on **2 November 2026** plans for **four more Taco Bell restaurants** in Ireland by year-end, bringing **80 new jobs**.

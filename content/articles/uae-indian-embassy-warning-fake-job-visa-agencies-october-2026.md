@@ -25,6 +25,7 @@ faq:
     a: "No. Dubai Police have warned that legitimate employers do not ask candidates to pay fees or transfer money during recruitment."
   - q: "Where can I report a job scam in Dubai?"
     a: "Dubai Police accept reports through their eCrime platform, and the non-emergency number is 901."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 India's diplomatic missions in the UAE, its embassy in Abu Dhabi and its consulate in Dubai, have warned UAE residents to be careful with **private visa and migration agencies** that sell jobs and residency abroad. The advisory, reported by The National on **16 October 2026**, follows what the consulate called "a large number of complaints".

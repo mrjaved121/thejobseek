@@ -24,6 +24,7 @@ faq:
     a: "Production is planned for 2029 and construction still needs government approvals, so most plant hiring is likely to ramp up closer to opening."
   - q: "Where can I apply for Honda jobs in Ohio?"
     a: "Honda posts its US vacancies on its official careers site, careers.honda.com, where you can search by location."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Honda is building a new auto plant in Central Ohio, a roughly $3 billion project expected to create more than 2,000 jobs.** Combined with new work at two existing Ohio sites, Honda's commitment adds up to **2,390 new jobs** and **$3.38 billion** of investment, announced on 9 November 2026 by Governor Mike DeWine. Vehicle production is planned to start in **2029**, and Honda lists its US openings on its [official careers site](https://careers.honda.com/us/en).

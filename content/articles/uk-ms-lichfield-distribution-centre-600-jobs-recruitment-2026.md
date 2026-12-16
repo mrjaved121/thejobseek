@@ -24,6 +24,7 @@ faq:
     a: "The first wave covers management, operational and specialist roles such as planners, team managers and technicians."
   - q: "Where can I apply?"
     a: "On the official M&S careers job search site, jobs.marksandspencer.com."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 People looking for **UK jobs for foreigners** and local warehouse work in the Midlands have a big new employer to watch. **Marks & Spencer** has launched the first recruitment drive for its new **fashion distribution centre in Lichfield, Staffordshire**, with **more than 70 vacancies** already live, trade news site Retail Technology Innovation Hub reported on 29 October 2026. Logistics Manager also confirmed the plans.

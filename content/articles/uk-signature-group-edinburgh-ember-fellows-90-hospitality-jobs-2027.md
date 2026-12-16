@@ -24,6 +24,7 @@ faq:
     a: "Send a CV to recruitment@signaturepubs.co.uk or search live vacancies on the Signature Pubs careers site."
   - q: "What kind of venues are Ember and Fellows?"
     a: "Ember is a premium Scottish pub with charcoal cooking and seasonal food; Fellows is a sports bar and entertainment space."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Scottish hospitality operator **Signature Group** is recruiting **more than 90 staff** for two new venues in **Edinburgh's Old Town**. Named **Ember & Fellows**, the bars will share a historic building on **Forrest Road** and are due to open in **early 2027**. Applications are open now through the group's careers website or by emailing a CV.

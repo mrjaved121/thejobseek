@@ -24,6 +24,7 @@ faq:
     a: "Google reported a headcount of 204,757 at the end of September 2026."
   - q: "How do I apply for a job at Google?"
     a: "Through the official Google Careers site, where you can search roles by location, team and experience level."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for **Google jobs**? The company is still growing. Between April and September 2026 Google's staff count rose by roughly **10,000**, reaching **204,757**, according to its third-quarter results. That puts Google on a different path from several tech giants that are trimming staff.

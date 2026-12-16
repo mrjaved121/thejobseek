@@ -24,6 +24,7 @@ faq:
     a: "Engineering, research and advanced manufacturing roles, including work on new materials, electronics, robotics and AI."
   - q: "Is the funding confirmed?"
     a: "The partnership is agreed, but no grants have been awarded yet. Payments depend on government checks and final terms."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are hunting for **UK graduate jobs** in engineering, the aerospace sector just got a major boost. Announced alongside the Budget on **28 October 2026**, the UK government and **Rolls-Royce** have agreed a joint **£2.5 billion, 10-year programme** to design and build the next generation of jet engines in Britain. The government says the work could support around **3,300 existing jobs** in the next few years and open the door to many new ones over the long term.

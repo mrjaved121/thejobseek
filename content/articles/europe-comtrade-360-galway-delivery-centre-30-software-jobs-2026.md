@@ -22,6 +22,7 @@ faq:
     a: "Mainly software engineering roles. Specific job titles and salaries have not been published."
   - q: "How do I apply for COMTRADE 360 jobs in Ireland?"
     a: "Check the careers section of the company's official website and its official LinkedIn page for Galway openings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 There are new **jobs in Ireland** for software engineers in the west of the country. **COMTRADE 360**, a global software engineering and AI company, has opened a **new delivery centre in Galway**, with the announcement on 28 October pointing to **30 new jobs**. The company says it has already hired almost 20 people in Galway this year and expects the centre to support **about 50 highly skilled roles** over time.

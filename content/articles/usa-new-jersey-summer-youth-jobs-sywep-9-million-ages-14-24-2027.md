@@ -24,6 +24,7 @@ faq:
     a: "$9 million, including a $1 million increase in Governor Mikie Sherrill's first state budget."
   - q: "How do I sign up for SYWEP?"
     a: "Places are offered through local workforce development boards and partner community groups funded by the New Jersey Department of Labor."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Teenagers and young adults looking for **New Jersey youth jobs** have a bigger chance next summer. The state is putting **$9 million** into its paid **Summer Youth Work Experience Program (SYWEP)** and has opened it to residents aged **14 to 24**, the New Jersey Department of Labor and Workforce Development said on 5 November 2026.

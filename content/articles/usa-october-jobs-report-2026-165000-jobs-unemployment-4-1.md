@@ -23,6 +23,7 @@ faq:
     a: "Professional and business services (70,000 jobs) and health care (55,000) led October's gains, followed by transport, warehousing, manufacturing and government."
   - q: "Which sectors lost jobs in October 2026?"
     a: "Information, construction, and leisure and hospitality, which had the biggest losses."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The latest **US jobs report** is good news for job seekers. American employers added **165,000 jobs in October 2026**, more than double what forecasters expected, and the **unemployment rate dipped to 4.1%** from 4.2%, according to the **Bureau of Labor Statistics** report published on 6 November.

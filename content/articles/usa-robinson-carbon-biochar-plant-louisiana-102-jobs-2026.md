@@ -23,6 +23,7 @@ faq:
     a: "Output is planned to start in the second quarter (April–June) of 2027."
   - q: "What is biochar used for?"
     a: "Biochar is a charcoal-like material used in agriculture, horticulture and pollution clean-up; this plant will make it from pine mill residues."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring 2026** is reaching central Louisiana's green industry. Family-owned **Robinson Carbon** will invest **$16.3 million** in a **biochar plant** at **England Airpark** in Alexandria, creating **42 direct jobs** and an estimated **60 indirect jobs**, about **102** in total, Louisiana Economic Development (LED) announced on 4 November 2026.

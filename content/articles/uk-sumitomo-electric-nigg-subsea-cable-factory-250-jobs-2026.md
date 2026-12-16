@@ -25,6 +25,7 @@ faq:
     a: "Through Sumitomo Electric UK Power Cables' official careers page, which lists current vacancies and an engineering register of interest."
   - q: "Do I need cable-making experience?"
     a: "Not always. The company and UHI Inverness provide training, and production operator roles are a common entry point."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UK's first factory for **high-voltage subsea power cables** is now open in the Scottish Highlands. Japan's **Sumitomo Electric** opened the **£350 million** plant at the **Port of Nigg** on **19 October 2026**, and says it will create **up to 250 direct jobs**, with **more than 400** more supported across the UK supply chain.

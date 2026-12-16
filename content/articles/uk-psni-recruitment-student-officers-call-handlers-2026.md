@@ -26,6 +26,7 @@ faq:
     a: "You must be 17 to 57 on 30 November 2026, have 5 GCSEs at A* to C including English Language, and be eligible to work permanently in the UK."
   - q: "Is the PSNI hiring civilian staff?"
     a: "Yes. Call handler roles opened on 19 October and administrative support officer recruitment opens on 9 November 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **Police Service of Northern Ireland (PSNI)** is recruiting **student officers**, **call handlers** and **administrative staff** in a campaign launched to mark its **25th anniversary**. New officers start on around **£35,000**, and the student officer application window closes at **3pm on Monday 30 November 2026**.

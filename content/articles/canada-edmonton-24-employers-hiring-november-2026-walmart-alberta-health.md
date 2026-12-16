@@ -23,6 +23,7 @@ faq:
     a: "Yes. The Government of Canada lists over 110 roles in the area and the Government of Alberta more than 90."
   - q: "Can newcomers apply for these Edmonton jobs?"
     a: "Many private-sector roles are open to anyone legally allowed to work in Canada. Government jobs may give preference to citizens, so check each posting."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 If you are looking for **Canada jobs for foreigners** or local roles in Alberta, Edmonton has a lot on offer this autumn. A round-up published on **28 October 2026** found **24 employers** in and around the city with **hundreds of open jobs**, from retail and coffee shops to engineering, healthcare and government.

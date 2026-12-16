@@ -24,6 +24,7 @@ faq:
     a: "Vacancies are listed on the Woolworths Group careers website, where you can search for supply chain and Primary Connect roles."
   - q: "What kind of work is it?"
     a: "The company has not listed every role in its announcement, but refrigerated distribution centres usually need pickers, forklift drivers, team leaders and technicians."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Woolworths has started hiring 800 people for its new chilled and fresh food distribution centre in Eastern Creek, Western Sydney, which is due to open in early 2027.** The A$900 million building will be the largest refrigerated distribution centre in the Southern Hemisphere, the company says. Jobs are advertised on the [Woolworths Group careers site](https://careers.woolworthsgroup.com.au/).

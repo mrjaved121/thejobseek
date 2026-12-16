@@ -24,6 +24,7 @@ faq:
     a: "The new rates take effect in April 2027."
   - q: "How much is the 18–20 minimum wage in 2027?"
     a: "£11.27 an hour, up 42p."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Good news for anyone starting out in **UK apprenticeships** or working in entry-level jobs. The UK government has accepted the Low Pay Commission's advice in full, so every legal minimum pay rate will rise by **3.9% from April 2027**. The headline **National Living Wage** for workers aged 21 and over goes up by 50p to **£13.21 an hour**, and the **apprentice rate rises to £8.31**. The new rates were confirmed on 28 October alongside the Autumn Budget.

@@ -23,6 +23,7 @@ faq:
     a: "Aluminium billets cast from recycled aluminium, used by extrusion makers."
   - q: "Where is the plant?"
     a: "In a new building at Shelton Lane Industrial Park, Russellville, Logan County, Kentucky."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Well-paid factory work is coming to western Kentucky. **ClearFlow Metalworks** will invest **$28 million** to open its first US plant in **Russellville, Logan County**, creating **50 full-time jobs** at an average of about **$30 an hour** including benefits. Governor **Andy Beshear's** administration announced the project on **30 October 2026**, adding to **US hiring in 2026** across the manufacturing belt.

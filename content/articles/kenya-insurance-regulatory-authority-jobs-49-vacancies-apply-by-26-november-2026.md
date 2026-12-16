@@ -25,6 +25,7 @@ faq:
     a: "Complete the online biodata form linked from the IRA website, then send or deliver a signed hard-copy application with your CV, certificates and ID copy to Zep-Re Place, Upper Hill, Nairobi."
   - q: "Is the online form enough for an IRA job application?"
     a: "No. The IRA says filling in the online biodata does not replace the compulsory hard-copy application."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Insurance Regulatory Authority jobs for 2026 are now open in Kenya: the IRA has advertised 49 vacancies across 31 positions at its Nairobi headquarters, and applications close at 5pm on Thursday 26 November 2026.** Candidates must do two things: complete an online biodata form on the [IRA website](https://www.ira.go.ke/) and deliver a signed paper application to the authority's offices in Upper Hill.

@@ -22,6 +22,7 @@ faq:
     a: "Higher-income economies have more jobs in cognitive occupations that generative AI handles well, so a larger share of their work is exposed."
   - q: "Which countries are least exposed to AI job loss in the region?"
     a: "According to the report, Afghanistan and Pakistan have the smallest share of jobs at risk of substitution by AI."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **World Bank** says the **UAE and Jordan** have the largest share of jobs at risk of being replaced by artificial intelligence in the region. The finding comes from its **October 2026 Economic Update** for the Middle East, North Africa, Afghanistan and Pakistan (MENAAP), as reported by Khaleej Times on 11 October.

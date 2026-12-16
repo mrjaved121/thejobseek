@@ -23,6 +23,7 @@ faq:
     a: "26,789 first-time jobs out of a target of 33,000, plus 10,131 on-the-job training places out of a 15,000 target."
   - q: "Did the government sector meet its hiring target?"
     a: "Yes. It created 14,235 jobs against a target of 10,000 and 2,370 training places against a target of 2,000."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Omanisation jobs** are growing steadily. Oman's **Ministry of Labour** says it delivered **53,525 job and on-the-job training opportunities** for Omanis by the end of September 2026, reaching **89%** of its target of **60,000** for the year under the **National Employment Plan**.

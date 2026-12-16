@@ -24,6 +24,7 @@ faq:
     a: "It makes pet food brands such as Whiskas and Pedigree. About 95% goes to UK homes and 5% is exported to Europe."
   - q: "Where can I apply for Mars jobs in the UK?"
     a: "Mars lists UK vacancies and apprenticeship openings on its official careers website, careers.mars.com."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Mars is investing £161 million in its pet food factory in Melton Mowbray, Leicestershire, and says the first year will create more than 30 skilled engineering and technical jobs and raise its apprenticeship group to 33 places.** The plan was announced on 10 November 2026 and runs to 2031. Vacancies are posted on the [Mars UK careers site](https://careers.mars.com/uk/en).

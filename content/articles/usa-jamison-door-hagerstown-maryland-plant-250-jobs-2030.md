@@ -24,6 +24,7 @@ faq:
     a: "The building covers 355,000 sq ft and is phase one of a 58-acre campus."
   - q: "How do I apply for Jamison Door jobs?"
     a: "Through Jamison Door Company's official careers page."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **US hiring 2026** is under way in western Maryland. Building work has begun in **Hagerstown** on a **355,000 sq ft factory** for **Jamison Door Company**, owned by **BMP Group**, and the project is expected to bring **250 new jobs by 2030**.

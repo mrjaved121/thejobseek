@@ -23,6 +23,7 @@ faq:
     a: "Pedigree livestock, processed and packaged meat, and seeds and seedlings, all in one integrated production system."
   - q: "How big is the DOST Agropark investment?"
     a: "$100 million (AZN 170 million) across 6,000 hectares."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Farming investment is creating new **Azerbaijan jobs**. The **DOST Agropark**, a **$100 million** smart agricultural complex in **Zangilan district**, is expected to create **500 jobs** in livestock breeding, meat processing and seed production, AzerNews reported on 9 November 2026.

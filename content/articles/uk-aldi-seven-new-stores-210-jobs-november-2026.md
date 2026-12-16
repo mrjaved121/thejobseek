@@ -23,6 +23,7 @@ faq:
     a: "Basildon in Essex opens first, on 12 November 2026."
   - q: "What jobs does Aldi hire for at new stores?"
     a: "Mainly store assistants, plus team leaders, assistant managers and store managers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Supermarket **Aldi UK** is opening **seven new stores in England in November 2026**, creating **up to 30 jobs at each site** and up to **210 jobs in total**, Retail Times reported on **26 October 2026**. Two of the stores are in London.

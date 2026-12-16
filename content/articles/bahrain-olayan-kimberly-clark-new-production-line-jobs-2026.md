@@ -23,6 +23,7 @@ faq:
     a: "Products sold under globally known Kimberly-Clark brands, for customers in Bahrain and the wider region."
   - q: "Why did Olayan Kimberly-Clark expand in Bahrain?"
     a: "To raise production capacity, improve flexibility and strengthen its supply chain for domestic and regional demand."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Manama jobs** in manufacturing are growing. **Olayan Kimberly-Clark** has added a **new production line** at its Bahrain plant, and says the expansion has helped grow its workforce by **more than 10% in 2026**, with **73%** of staff being Bahraini. The news was published on 3 November 2026.
