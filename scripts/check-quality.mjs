@@ -19,6 +19,9 @@ const DIR = path.join(process.cwd(), 'content', 'articles');
 const CUTOFF = new Date('2026-11-16T00:00:00+04:00');
 const MAX_PER_DAY = 5;
 const MIN_WORDS = { guides: 1100, default: 700 };
+// From 17 Dec 2026 the site publishes full guides only (owner's instruction): longer minimum.
+const LONG_FROM = new Date('2026-12-17T00:00:00+04:00');
+const MIN_WORDS_LONG = { guides: 1500, default: 1500 };
 const reportAll = process.argv.includes('--all');
 
 const dubaiDay = (d) => new Date(d.getTime() + 4 * 3600e3).toISOString().slice(0, 10);
@@ -27,7 +30,9 @@ const words = (s) => (s.replace(/```[\s\S]*?```/g, ' ').replace(/[#>*_`|\-\[\]()
 function checkArticle(file, data, body) {
   const problems = [];
   const headings = body.split('\n').filter((l) => /^#{2,4}\s/.test(l)).join('\n');
-  const min = MIN_WORDS[data.category] || MIN_WORDS.default;
+  const long = data.date && new Date(data.date) >= LONG_FROM;
+  const table = long ? MIN_WORDS_LONG : MIN_WORDS;
+  const min = table[data.category] || table.default;
   const count = words(body);
   if (count < min) problems.push(`only ${count} words (minimum ${min} for ${data.category || 'news'})`);
   if (!/^\|.*\|\s*$/m.test(body) || !/^\|\s*:?-{3,}/m.test(body)) problems.push('no table (salary, roles, locations, requirements or dates)');
