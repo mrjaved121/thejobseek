@@ -34,7 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     // Keep the brand suffix only when it still fits in ~60 characters (avoids truncated titles in Google).
     title: (() => {
-      const t = a.seoTitle || a.title;
+      // seoTitle only when it fits Google's ~60 characters; otherwise the (shorter) title.
+      const t = a.seoTitle && a.seoTitle.length <= 60 ? a.seoTitle : a.title;
       return t.length + ` | ${SITE.name}`.length <= 60 ? t : { absolute: t };
     })(),
     description: metaDescription(a.description),

@@ -79,8 +79,9 @@ using it to mass-produce pages that add nothing is not ("scaled content abuse").
   update, never just to look fresh.
 - No duplicate or near-duplicate pages: one story or topic, one URL. Improve the old page instead.
 - Don't add JobPosting structured data to news or guides (Google allows it only for a single,
-  real job advert that people can apply to on the page). The site's NewsArticle, FAQ and
-  breadcrumb markup is generated automatically; don't add other markup by hand.
+  real job advert that people can apply to on the page). The site's Article (guides) /
+  NewsArticle, FAQ and breadcrumb markup is generated automatically; don't add other markup by
+  hand, and never add ratings or reviews markup.
 - No hidden text, keyword lists, stuffed tags or links to unrelated sites.
 - For AI search (Google AI Overviews, ChatGPT, Perplexity): open with a 2–3 sentence direct
   answer; use clear question-style headings ("Who can apply?", "How do I apply?", "What is the
@@ -88,6 +89,34 @@ using it to mass-produce pages that add nothing is not ("scaled content abuse").
   table, so they can be quoted accurately; keep the FAQ answers short and factual.
 - Name the source for each key fact in the text ("according to the Emirates Group careers page"),
   and link it. Never cite a source you did not open in this run.
+
+## SEO + GEO checklist for every post (owner, 16 Dec 2026, from the seo-geo-optimizer skill)
+Check each item before pushing any new or improved guide. The template already handles one H1,
+canonical, Open Graph/Twitter tags, image alt text, breadcrumbs and Article markup for guides.
+- One keyword, one URL: before writing, grep titles, slugs and first tags for the main keyword.
+  If another indexable page already targets it, improve that page instead (no cannibalisation).
+- Title (the `title` field) 50–60 characters with the main keyword near the start. Leave
+  `seoTitle` out unless it is also 60 characters or fewer (the template ignores longer ones).
+- Description 140–158 characters: the answer plus a reason to click, main keyword included.
+- Slug: short, lowercase, keyword-based, country key first; never change the slug or `date` of
+  an existing page.
+- Main keyword in the first 100 words and in at least one H2; secondary keywords in other H2s,
+  used naturally. Headings in order (H2, then H3), written as the questions people search.
+- Answer first: the first 2–3 sentences answer the search directly (cost, time, steps), so AI
+  answers and Google can quote them.
+- Citable specifics: fees, documents, office names, timelines and steps as exact figures with an
+  "as of <Month Year>" note and a link to the official page; a comparison or cost table.
+- Internal links: 2–3 links with descriptive anchor text ("Protector fees in Pakistan", never
+  "click here") to related guides, AND add a link to the new guide from 1–2 older related guides
+  in the same commit, so every guide in a series links to the others.
+- E-E-A-T (jobs and visas are "your money or your life" topics): author mr-jay, real published
+  and `updated` dates, official sources named and linked, no claims the site can't back up
+  (no "verified by our team" unless true, no "guaranteed", "100%", "no risk").
+- FAQs are for readers and AI answers: 6–8 real questions people ask (use Google autocomplete /
+  People Also Ask), short factual answers. Don't expect or promise FAQ boxes in Google.
+- Images, if you add one: descriptive file name and alt text; never a stock photo pretending to
+  be a real office, person or document.
+- Off-page: never buy links, swap links or post spam comments to promote a guide.
 
 ## Always
 - Facts only from sources opened in the same run; never invent job counts, salaries or links.

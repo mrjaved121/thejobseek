@@ -52,7 +52,8 @@ export function articleSchema(a: Article) {
   const url = abs(articlePath(a));
   return {
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
+    // Evergreen guides are Articles; only time-sensitive news is NewsArticle.
+    "@type": a.category === "guides" ? "Article" : "NewsArticle",
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     headline: a.title.slice(0, 110),
     description: a.description,
