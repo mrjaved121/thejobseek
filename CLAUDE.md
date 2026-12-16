@@ -17,8 +17,15 @@ country. TheJobSeek now does the same for jobs.
   a named Gulf employer recruiting from Pakistan with an official apply page) is not written as
   news: turn it into a full guide on that employer or job ("<employer> jobs from Pakistan: how
   to apply"), or use it as a fresh example inside a queue guide.
+- FOCUS: the UAE and the USA (owner, 16 Dec 2026), for readers in Pakistan, India and the Gulf
+  who want to work there. Other Gulf countries come after them in the queue.
 - Work through `content-queue.md` in order: take the first unchecked topic, write the guide (or
-  improve the existing page it names), and tick it (`- [x]`) in the same commit.
+  improve the existing page it names), and tick it (`- [x]`) in the same commit. When the page
+  you improve has `noindex: true` (old news hidden on 16 Dec 2026), remove that line so the
+  improved guide goes back into Google.
+- USA guides: the "Pakistan and India" section must only state emigration steps that apply to
+  the US route, checked on the official site (BE&OE / Protector of Emigrants for Pakistanis,
+  eMigrate for Indians); never assume a Gulf step applies to the USA.
 - Pakistan first: write for a reader in Pakistan (India second). Use the queue's main keyword,
   which says "from Pakistan" / "for Pakistani", in the title, description, first sentence and
   first tag. Give costs in PKR as well as the local currency when an official source states them.

@@ -1,5 +1,9 @@
 # TheJobSeek content queue (Pakistan-first evergreen guides)
 
+FOCUS (owner, 16 Dec 2026): UAE and USA first. Readers are people in Pakistan, India and the Gulf
+who want to work in the UAE or the USA. Sections 1 and 2 alternate UAE and USA; the other Gulf
+countries come after them.
+
 The daily routine takes the FIRST unchecked topic, writes or improves the guide, and ticks it
 (`- [x]`) in the same commit. Demand for every topic was confirmed with Google autocomplete
 (Pakistan) on 16 Dec 2026. Each guide must still pass every rule in CLAUDE.md.
@@ -9,30 +13,45 @@ URL and original `date`, and add `updated:`. Never create a second page on the s
 
 Main keyword in brackets. Use it in the title, description, first sentence and first tag.
 
-## 1. Work visa from Pakistan (one per Gulf country)
+USA guides: facts only from official US pages (travel.state.gov, uscis.gov, dol.gov, the US
+Embassy in Pakistan pk.usembassy.gov, ustraveldocs/visa appointment pages, j1visa.state.gov,
+ncsbn.org / cgfns.org for nurses). Explain plainly that most US work visas need a US employer
+to sponsor the worker, give realistic odds (lotteries, waiting times from the official Visa
+Bulletin), and warn about "visa sponsorship job" scams and fake agents. Use the `usa` country key.
+
+## 1. UAE and USA, alternating
 - [ ] Dubai / UAE work visa from Pakistan 2026: process, cost, documents [dubai work visa from pakistan]
+- [ ] US work visa from Pakistan 2026: types, fees and how sponsorship works [us work visa from pakistan]
+- [ ] Improve: uae-jobseeker-visit-visa-requirements → Dubai job seeker visa from Pakistan: fees, requirements [dubai job seeker visa from pakistan]
+- [ ] H-1B visa for Pakistanis 2026: requirements, fees, lottery and steps [h1b visa for pakistani]
+- [ ] MOHRE job offer letter check: how to verify a UAE job offer from Pakistan [mohre job offer letter check]
+- [ ] EB-3 visa for Pakistanis: process, processing time and the Visa Bulletin [eb3 visa for pakistani]
+- [ ] UAE employment visa rejection for Pakistanis: common reasons and what to do [uae employment visa rejection for pakistani]
+- [ ] Visa sponsorship jobs in USA for Pakistanis: how to find real ones and avoid scams [visa sponsorship jobs in usa for pakistani]
+- [ ] UAE visa medical test in Pakistan: centres, fees, tests and results [uae visa medical in pakistan] (the Wafid guide exists: link it, don't repeat it)
+- [ ] How to get a job in the USA from Pakistan, including remote jobs [how to get job in usa from pakistan]
+- [ ] Improve: how-to-find-a-job-in-uae-guide → how to get a job in Dubai from Pakistan [how to get job in dubai from pakistan]
+- [ ] Nursing jobs in USA for Pakistani nurses: NCLEX, CGFNS, VisaScreen, EB-3 [nursing jobs in usa for pakistani nurses]
+- [ ] Degree attestation for UAE in Pakistan: HEC, MOFA and UAE embassy steps [degree attestation for uae in pakistan]
+- [ ] Improve: usa-teacher-jobs-for-foreigners-shortage-how-to-apply-j1-2026 → J-1 visa for Pakistanis: teacher, intern and trainee routes, fees and steps [j1 visa for pakistani]
+- [ ] "Free visa" jobs in Dubai for Pakistanis: what it really means and the risks [jobs in dubai for pakistani with free visa]
+- [ ] Improve: usajobs-can-non-citizens-apply-federal-jobs (top page in Search Console: 215 impressions, 0 clicks) [can non citizens apply for federal jobs]
+- [ ] Teaching jobs in Dubai for Pakistani teachers: licence, schools, how to apply [teaching jobs in dubai for pakistani]
+
+## 2. Paperwork every Pakistani worker needs (all countries)
+- [ ] Protector fees in Pakistan 2026 by country, and the BE&OE protector process [protector fees in pakistan]
+- [ ] BE&OE emigrant registration online: step by step [beoe online registration]
+- [ ] Police character certificate for overseas Pakistanis (Punjab, Sindh, KP, Islamabad) [police character certificate for abroad]
+
+## 3. Later: other Gulf countries
 - [ ] Qatar work visa from Pakistan 2026: process, fee, requirements [qatar work visa from pakistan]
+- [ ] Improve: saudi-arabia-saudi-work-visa-for-pakistani-workers-2026-steps-fees-protector [saudi work visa from pakistan]
 - [ ] Kuwait work visa from Pakistan 2026: process, fee, requirements [kuwait work visa from pakistan]
 - [ ] Oman work visa from Pakistan 2026: process, fee, requirements [oman work visa from pakistan]
 - [ ] Bahrain work visa from Pakistan 2026: process, cost, requirements [bahrain work visa from pakistan]
-- [ ] Improve: saudi-arabia-saudi-work-visa-for-pakistani-workers-2026-steps-fees-protector [saudi work visa from pakistan]
-
-## 2. Paperwork every Pakistani worker needs
-- [ ] Protector fees in Pakistan 2026 by country, and the BE&OE protector process [protector fees in pakistan]
-- [ ] BE&OE emigrant registration online: step by step [beoe online registration]
-- [ ] Degree attestation for UAE in Pakistan: HEC, MOFA and UAE embassy steps [degree attestation for uae in pakistan]
 - [ ] Degree attestation for Saudi Arabia in Pakistan: HEC, MOFA and Saudi embassy steps [degree attestation for saudi arabia in pakistan]
-- [ ] Police character certificate for overseas Pakistanis (Punjab, Sindh, KP, Islamabad) [police character certificate for abroad]
-- [ ] GAMCA / Wafid medical report check online and what "unfit" means [gamca medical report check online] (the Wafid appointment guide exists: if it fits, improve it instead)
-
-## 3. How to get a job in a Gulf country from Pakistan
-- [ ] Improve: how-to-find-a-job-in-uae-guide → how to get a job in Dubai from Pakistan [how to get job in dubai from pakistan]
 - [ ] How to get a job in Saudi Arabia from Pakistan [how to get job in saudi arabia from pakistan]
 - [ ] How to get a job in Qatar from Pakistan [how to get job in qatar from pakistan]
-- [ ] "Free visa" jobs in Dubai for Pakistanis: what it really means and the risks [jobs in dubai for pakistani with free visa]
-
-## 4. Jobs by profession for Pakistanis
-- [ ] Teaching jobs in Dubai for Pakistani teachers: licence, schools, how to apply [teaching jobs in dubai for pakistani]
 - [ ] Improve: saudi-scfhs-classification-registration-mumaris-plus-guide → nursing jobs in Saudi Arabia for Pakistani nurses [nursing jobs in saudi arabia for pakistani]
 - [ ] Pharmacist jobs in Saudi Arabia for Pakistanis: SCFHS, exam, salary [pharmacist jobs in saudi arabia for pakistani]
 - [ ] Driver jobs in Saudi Arabia for Pakistanis: licence, salary, visa [driving jobs in saudi arabia for pakistani]
@@ -41,7 +60,8 @@ Main keyword in brackets. Use it in the title, description, first sentence and f
 - [ ] Electrician jobs in Saudi Arabia for Pakistanis: SVP, salary, how to apply [electrician jobs in saudi arabia for pakistani]
 
 ## Ideas waiting for a demand check
-Check autocomplete before adding: plumber / mason / welder jobs in Saudi for Pakistanis, security
-guard jobs in Dubai for Pakistanis, UAE driving licence for Pakistanis, Kuwait engineer NOC,
-OEC (Overseas Employment Corporation) job portal registration, Qatar visa centre Islamabad/Karachi
-appointment and medical.
+Check autocomplete before adding: Dubai labour card / work permit status check (a MOHRE work
+permit guide exists: improve it instead), US B1/B2 vs work visa for Pakistanis, US green card
+lottery (DV) for Pakistanis (check eligibility on travel.state.gov first), H-2B seasonal jobs,
+security guard jobs in Dubai for Pakistanis, UAE driving licence for Pakistanis, OEC job portal
+registration.
