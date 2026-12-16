@@ -24,6 +24,7 @@ faq:
     a: "Twelve fields including cybersecurity, AI, data analytics, digital forensics, GIS, engineering, environmental science, geology, food safety and nutrition."
   - q: "When is the deadline?"
     a: "Emarat Al Youm reported 6 November 2026, so apply as soon as possible on the official form."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Emirati students hoping for **UAE government jobs** can now apply for **Dubai Municipality's "Future Talents" programme**. The scheme, reopened for 2026 according to Emarat Al Youm on **29 October**, sponsors university students in key technical subjects and gives them a path to a job at the municipality once they graduate.

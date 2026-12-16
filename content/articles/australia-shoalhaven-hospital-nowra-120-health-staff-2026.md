@@ -23,6 +23,7 @@ faq:
     a: "In Nowra on the NSW South Coast, run by the Illawarra Shoalhaven Local Health District."
   - q: "How do I apply for jobs at Shoalhaven Hospital?"
     a: "Through the Illawarra Shoalhaven Local Health District careers pages, which link to the NSW Health job portal."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Health workers looking at **Australia hiring 2026** have a new option on the NSW South Coast. The NSW Government officially opened the **$440 million Shoalhaven Memorial Hospital** acute services building in **Nowra** on 29 October 2026, and Health Minister Ryan Park said **120 additional health staff** are starting work this week. The new, bigger emergency department took its first patients at 8am on 28 October.

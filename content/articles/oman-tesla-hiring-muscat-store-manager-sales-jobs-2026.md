@@ -23,6 +23,7 @@ faq:
     a: "The store manager vacancy points to a physical retail outlet, but Tesla has not yet announced the location."
   - q: "Where else does Tesla operate in the Gulf?"
     a: "It has been in the UAE since 2017, took online orders in Qatar from December 2023 and arrived in Saudi Arabia in April 2025."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Electric car fans looking for **Muscat jobs** have a new employer to watch. **Tesla** is building its **first team in Oman**, with **three full-time vacancies** posted in Muscat before the brand launches there. The news was reported on 5 November 2026.

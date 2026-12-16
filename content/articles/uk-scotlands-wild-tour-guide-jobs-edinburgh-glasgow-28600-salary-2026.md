@@ -24,6 +24,7 @@ faq:
     a: "Email gfm@scotlandswild.com with 'Scotland Tour Guide Application' as the subject, explaining your background and your reasons for applying. The address is on the official careers page."
   - q: "Do I need tour guiding experience?"
     a: "No. The company says it helps but is not essential, and that communication, customer care, safe driving and enthusiasm for Scotland matter most. Training is provided."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Scotland's Wild tour guide jobs are open now: the tour operator Experience Scotland's Wild is hiring guides based in Edinburgh and Glasgow on a full-time salary of £28,600, with tips on top.** Part-time posts are available too. You need category D1 or D on a UK driving licence, and you apply directly to the company by email. No closing date has been published.

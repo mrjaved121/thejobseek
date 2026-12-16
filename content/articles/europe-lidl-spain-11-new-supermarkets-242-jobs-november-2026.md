@@ -24,6 +24,7 @@ faq:
     a: "More than €66 million in these 11 stores, and over €440 million in its financial year running from March 2026 to February 2027."
   - q: "How do I apply for Lidl jobs in Spain?"
     a: "Through Lidl Spain's official jobs site, empleo.lidl.es, where store and logistics vacancies are posted."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Supermarket chain **Lidl** is adding **242 jobs in Spain** this month. It is opening **11 new stores** across **five regions** in November 2026, backed by more than **€66 million** of investment. Vacancies are posted on Lidl Spain's official jobs site.

@@ -24,6 +24,7 @@ faq:
     a: "Commercial chillers and other cooling systems for data centres, hospitals, schools and industry."
   - q: "Where can I apply for Carrier jobs?"
     a: "On Carrier's official careers site, jobs.carrier.com, where you can search openings by location."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 US heating and cooling giant **Carrier Global** has announced a new **advanced manufacturing and engineering centre in Fort Worth, Texas**, that will bring **1,500 jobs**. The company said on **22 October 2026** that it will put **more than $600 million** into the project over the next three years.

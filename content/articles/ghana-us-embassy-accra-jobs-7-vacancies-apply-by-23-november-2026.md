@@ -25,6 +25,7 @@ faq:
     a: "The portal lists USD 26,520 to USD 41,112 a year for the full-time, 40-hour post."
   - q: "Does the US Embassy charge a fee to apply for jobs?"
     a: "No. Applying through ERA is free, and nobody can sell you an embassy job."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US Embassy Accra jobs are open now: seven vacancies are listed on the embassy's official recruitment portal, and three roles open to all applicants are still taking applications until 18, 19 and 23 November 2026.** You apply online yourself through the US State Department's ERA system. There is no fee, no paper form and no agent.

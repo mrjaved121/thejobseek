@@ -24,6 +24,7 @@ faq:
     a: "Go to travelodge.co.uk/careers, open Vacancies or Hotel Jobs, search for Watford and apply online. There is no fee and no agency is needed."
   - q: "What benefits do Travelodge staff get?"
     a: "The careers site lists 50% off UK hotel rooms and Bar Café food and soft drinks, a £50 anniversary eVoucher, retail discounts, life assurance and a pension."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Travelodge Watford jobs are being filled now: the chain's new 131-room hotel at Watford Riverwell opens on 25 January 2027, and it is recruiting staff ahead of that date, including housekeepers and front desk receptionists.** It will be the company's second hotel in the town. You apply directly on Travelodge's official careers site, where the Vacancies section lets you search by location.

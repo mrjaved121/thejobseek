@@ -24,6 +24,7 @@ faq:
     a: "The first six months are based at the Chiltern Training Academy in Banbury. After that, practical training continues at the depot you are appointed to."
   - q: "Do I need qualifications or experience to become a train driver?"
     a: "The industry's Train Drivers Academy says formal qualifications are usually not needed and experience is not required, although some operators ask for Level 2 English and maths."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Chiltern Railways apprentice train driver jobs are now open to 18-year-olds for the first time, starting with vacancies at Aylesbury and a salary of £33,857 a year.** The operator confirmed the change on 13 November 2026, and you apply on its own recruitment site. No agent is involved and there is nothing to pay.

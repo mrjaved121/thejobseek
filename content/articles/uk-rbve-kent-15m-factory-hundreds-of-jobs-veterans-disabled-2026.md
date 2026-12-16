@@ -23,6 +23,7 @@ faq:
     a: "Signs for roads, railways and businesses: over 250,000 a year, and by its own estimate about one in five UK road signs."
   - q: "Who launched the RBVE factory build?"
     a: "Falklands veteran Simon Weston joined RBVE at the start of construction in November 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **veterans jobs** are coming to Kent. Veterans' charity **Royal British Veterans Enterprise (RBVE)** has started building a **£15 million factory** that will create **hundreds of jobs, placements and training places** for veterans and disabled people. Falklands veteran **Simon Weston** joined the launch, announced on 5 November 2026.

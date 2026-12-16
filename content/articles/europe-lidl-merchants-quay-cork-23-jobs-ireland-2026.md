@@ -23,6 +23,7 @@ faq:
     a: "Lidl says planning permission was recently granted for new stores at Mahon Point and Carrigtwohill."
   - q: "How do I apply for Lidl jobs in Ireland?"
     a: "Through the careers section of Lidl Ireland's official website, lidl.ie."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Retail **jobs in Ireland** are growing in Cork city centre. **Lidl Ireland** opened a new store at **Merchants Quay Shopping Centre** on Patrick's Street on **29 October 2026**, creating **23 new permanent jobs**, TheCork.ie reported.

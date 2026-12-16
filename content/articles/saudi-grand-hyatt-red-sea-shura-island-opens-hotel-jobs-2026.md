@@ -24,6 +24,7 @@ faq:
     a: "Seven of its nine dining venues are due to open in later phases, which usually means further hiring in food and beverage."
   - q: "How do I apply for Hyatt jobs in Saudi Arabia?"
     a: "Through Hyatt's official careers website, where you can search vacancies by hotel and country."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Saudi jobs** in luxury hospitality are opening on the Red Sea coast. **Hyatt** has welcomed its first guests at **Grand Hyatt The Red Sea**, a **430-room** resort on **Shura Island**, its second resort at the Red Sea destination and its **eighth hotel in Saudi Arabia**. More restaurants will open in later phases, pointing to continued hiring.

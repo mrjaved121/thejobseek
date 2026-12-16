@@ -23,6 +23,7 @@ faq:
     a: "For the Volta Region, the President named textiles, garments, commercial agriculture, hospitality and tourism. Earlier remarks also mentioned pharmaceuticals and agribusiness."
   - q: "Will the plan create jobs immediately?"
     a: "Spending is planned from 2027 to 2030, so new jobs depend on how and when the budget allocates the money."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 A major investment plan could create **Ghana jobs** over the next four years. President **John Dramani Mahama** says the government will put **more than $9 billion** into **job-rich sectors** between **2027 and 2030** under a policy called the **New Economy**, with full details due in the **2027 budget on 12 November 2026**.

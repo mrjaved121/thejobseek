@@ -24,6 +24,7 @@ faq:
     a: "Go to the Canadian and International Jobs page on careers.bwxt.com, open the posting you want and apply online. You can also join the company's Talent Community for alerts."
   - q: "What does the BWXT Cambridge plant make?"
     a: "It builds large nuclear reactor components, including 48 steam generators for the Pickering refurbishment and the pressure vessel for the Darlington small modular reactor."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **BWXT Cambridge jobs are growing: BWX Technologies has finished enlarging its nuclear components factory in Cambridge, Ontario, at a cost of about C$80 million, and says it wants to hire another 200 workers there over the next year.** Several Cambridge roles, mostly in welding, fitting, inspection and supervision, are already posted on the company's official careers site, and you apply online directly with BWXT.

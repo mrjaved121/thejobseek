@@ -23,6 +23,7 @@ faq:
     a: "Housekeepers, porters, EMTs, security officers, VIP drivers, cage cashiers, table games dealers, cooks, servers, food court attendants, front desk and call centre agents, among others."
   - q: "What are the requirements to work at Thunder Valley?"
     a: "You must be at least 18 (21 for some roles), pass a drug and background check, and be free to work on weekends and public holidays."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring 2026** in hospitality is strong in Northern California. **Thunder Valley Casino Resort** is holding job fairs every Tuesday and Thursday through November, to fill **over 100 full- and part-time positions** and **on-the-spot interviews**.

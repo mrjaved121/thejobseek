@@ -24,6 +24,7 @@ faq:
     a: "Secondary school, a diploma or higher study in a technical, engineering, financial or administrative field."
   - q: "What is the last date to apply for Kidana Hajj 2027 jobs?"
     a: "Kidana has not published a closing date on the listing. Seasonal listings can be withdrawn without notice, so apply as early as possible."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Kidana Hajj jobs for the 1448 AH (2027) season are open: Kidana Development Company, which develops the holy sites in Makkah, has posted a seasonal hiring listing on its own careers website, and that site is the only place to apply.** The listing is for temporary seasonal staff based in Makkah and asks for at least a high school certificate. No deadline is given, so earlier is better.

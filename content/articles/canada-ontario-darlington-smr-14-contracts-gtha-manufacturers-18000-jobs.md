@@ -23,6 +23,7 @@ faq:
     a: "At the Darlington nuclear generating station in Clarington, Durham Region, east of Toronto."
   - q: "When will the first Darlington SMR start up?"
     a: "The first reactor is under construction and is expected to produce electricity by the end of 2030."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Nuclear power is creating new **Ontario jobs** in local factories. The province has awarded **14 contracts** to manufacturers across the **Greater Toronto and Hamilton Area (GTHA)** to supply the **Darlington small modular reactor (SMR)** project, and it expects building the four reactors to support about **18,000 jobs a year**. Energy and Mines Minister **Stephen Lecce** announced the contracts in Scarborough on 6 November 2026.

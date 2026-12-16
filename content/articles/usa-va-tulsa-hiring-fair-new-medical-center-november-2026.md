@@ -25,6 +25,7 @@ faq:
     a: "Nurses, physicians, pharmacists, lab and radiology techs, medical support assistants, housekeeping, food service, police and more."
   - q: "Do I need to apply online for VA jobs?"
     a: "Yes. VA jobs are posted on USAJOBS; follow each vacancy's instructions and bring the required documents."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The **Eastern Oklahoma VA Health Care System** is holding a **hiring fair in Tulsa on Friday 6 November 2026**, with **on-the-spot interviews for every open job type**. The event supports staffing at the new **James Mountain Inhofe VA Medical Center** in downtown Tulsa, Tulsa Today reported on **21 October 2026**.

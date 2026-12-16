@@ -23,6 +23,7 @@ faq:
     a: "More than 300 jobs across 18 manufacturers, plus training for over 550 workers."
   - q: "When was it announced?"
     a: "The Queensland Government announced the grants on 30 October 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Australia hiring in 2026** is getting a boost from Queensland's factories. Gold Coast natural skincare brand **MooGoo** will create **25 new jobs** after receiving **$1.3 million** from the state's **Transforming Queensland Manufacturing Grants Program**, the Queensland Government announced on **30 October 2026**. Across the program's first round, funded projects are expected to add **more than 300 jobs**.

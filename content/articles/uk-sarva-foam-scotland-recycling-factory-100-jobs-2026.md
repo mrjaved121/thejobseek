@@ -23,6 +23,7 @@ faq:
     a: "It will turn waste foam that would otherwise go to landfill into carpet underlay and flooring products."
   - q: "How can I apply for Sarva Foam jobs in Scotland?"
     a: "No vacancies or application page have been published yet. Watch for announcements once a site is confirmed."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **UK jobs for foreigners** and local workers could soon open in Scotland. On **27 October 2026**, First Minister **John Swinney** welcomed plans by Indian company **Sarva Foam** to build a foam recycling factory in Scotland. The project starts with a **£6 million** investment and could create **up to 100 jobs**, including skilled manufacturing roles.

@@ -23,6 +23,7 @@ faq:
     a: "Hubs like this usually need warehouse operatives, forklift and reach-truck drivers, inventory controllers, truck dispatchers, supervisors and supply-chain coordinators."
   - q: "How can I apply for Al Sharqi Shipping jobs?"
     a: "The company has not published a dedicated recruitment page for the hub yet. Watch Al Sharqi Shipping's official website and LinkedIn page for openings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Logistics jobs in Dubai** are getting a boost. UAE logistics company **Al Sharqi Shipping** has opened a new multi-temperature logistics and distribution hub at **Dubai Industrial City**, and says the site is expected to create **around 500 new jobs**. The opening was announced on 31 October 2026.

@@ -24,6 +24,7 @@ faq:
     a: "OPmobility makes vehicle exterior and lighting systems, complex modules, energy storage systems and battery and hydrogen electrification products for car makers."
   - q: "How do I apply for OPmobility jobs in Riverside?"
     a: "Vacancies will be listed on the OPmobility careers website. No Riverside hiring date has been published so far."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **OPmobility Riverside Missouri jobs are on the way: the French automotive supplier said on 10 November 2026 that it will create more than 100 jobs at a new facility in Riverside, in the Kansas City region.** The company is leasing a 213,000-square-foot building for the operation. Hiring dates are not out yet, but vacancies will go on the [OPmobility careers site](https://careers.opmobility.com/?locale=en_US).

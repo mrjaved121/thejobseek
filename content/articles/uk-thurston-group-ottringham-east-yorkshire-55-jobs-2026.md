@@ -23,6 +23,7 @@ faq:
     a: "It should be up and running by mid-2027."
   - q: "Who owns Thurston Group now?"
     a: "Industrial group GCH Corporation, which bought the business in a pre-pack deal in December after it entered administration."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **UK jobs** are coming to the Humber. Engineering manufacturer **Thurston Group** is investing millions in a new purpose-built facility at its **Ottringham** site in **East Yorkshire**, which is expected to create **around 55 jobs**. The plant is due to open in the **first half of 2027**.

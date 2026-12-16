@@ -23,6 +23,7 @@ faq:
     a: "Yes. The minister said attracting and keeping international talent remains a priority, alongside raising Emirati participation in private companies."
   - q: "How many UAE private sector workers have unemployment insurance?"
     a: "Unemployment insurance now covers 93% of private sector workers, and workers' protection insurance covers 99%, the minister said."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Nafis Emirati workforce growth has reached 404% since the programme started in 2021, the UAE's Minister of Human Resources and Emiratisation said on 10 November 2026.** Speaking at the UAE Government Annual Meetings in Abu Dhabi, Dr Abdulrahman Al Awar also named the ten sectors the country will back for new jobs up to 2031. The figures matter for both Emirati and expat job seekers, because they show where hiring is heading.

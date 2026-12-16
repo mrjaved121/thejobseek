@@ -23,6 +23,7 @@ faq:
     a: "Legal work for Xiaomi's Australian car business, including vehicle sales, after-sales, contracts and regulatory engagement, with possible progression to team leadership."
   - q: "What does the Xiaomi finance role cover?"
     a: "Instalment-finance products across Asia-Pacific, working with banks and leasing firms on pricing, residual values and business performance."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Electric vehicle fans watching **Australia hiring 2026** have a new name to follow. Chinese tech giant **Xiaomi** has started recruiting **automotive staff in Sydney** as it prepares to sell right-hand-drive (RHD) cars, with an RHD expansion planned for the **first half of 2028**.

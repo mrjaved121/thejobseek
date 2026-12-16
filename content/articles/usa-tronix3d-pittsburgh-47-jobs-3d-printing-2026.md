@@ -23,6 +23,7 @@ faq:
     a: "At 6901 Lynn Way in Pittsburgh, Allegheny County, Pennsylvania."
   - q: "Who announced the jobs?"
     a: "Pennsylvania Governor Josh Shapiro's office announced the investment on 30 October 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **US hiring in 2026** is getting a boost in advanced manufacturing. Pittsburgh 3D printing company **Tronix3D** will spend nearly **$4 million** to expand its plant and create **47 new full-time jobs** over three years, Pennsylvania Governor **Josh Shapiro's** office announced on **30 October 2026**.

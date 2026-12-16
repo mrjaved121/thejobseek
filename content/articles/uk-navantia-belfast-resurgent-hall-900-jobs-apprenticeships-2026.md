@@ -23,6 +23,7 @@ faq:
     a: "An extended fabrication hall at the former Harland & Wolff yard, adding 5,000 square metres plus new cranes and robotic cutting equipment."
   - q: "What ships are being built?"
     a: "Three Fleet Solid Support ships for the Royal Fleet Auxiliary: Resurgent, Reliant and Resourceful."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Shipbuilding is hiring again in Northern Ireland, and that is good news for anyone looking at **UK apprenticeships** in skilled trades. **Navantia UK** opened a new fabrication hall at its Belfast yard on **2 November 2026**. The Ministry of Defence says the site now supports **more than 900 skilled jobs and apprenticeships**.

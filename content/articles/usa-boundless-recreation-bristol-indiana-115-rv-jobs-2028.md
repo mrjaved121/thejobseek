@@ -23,6 +23,7 @@ faq:
     a: "In a 104,000 sq ft building in Bristol, Elkhart County, northern Indiana."
   - q: "How do I apply?"
     a: "No official careers page has been published yet. Contact the company directly or watch local job listings in Elkhart County."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 People looking for **USA jobs for foreigners** and local factory work in the Midwest have a new employer in Indiana's RV heartland. **Boundless Recreation**, a start-up recreational vehicle maker, plans to create **up to 115 jobs** at its plant in **Bristol, Elkhart County**, by the end of **2028**, Indiana Governor **Mike Braun** announced on 28 October 2026.

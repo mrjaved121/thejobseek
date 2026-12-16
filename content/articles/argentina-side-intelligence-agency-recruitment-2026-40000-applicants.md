@@ -23,6 +23,7 @@ faq:
     a: "Strategic analysis, cyber intelligence, technology, languages, regional studies, operations and counterintelligence."
   - q: "Can foreigners apply?"
     a: "No. The campaign is open only to Argentine citizens."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Argentina's spy agency is recruiting in public for the first time. The **Secretaría de Inteligencia de Estado (SIDE)** has opened a **public recruitment drive** for future intelligence staff and received **more than 40,000 applications in 24 hours**. **Argentine citizens** with **secondary education** who will relocate to **Buenos Aires** can apply online, and media reports say the window runs to **November 30, 2026**.

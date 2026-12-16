@@ -24,6 +24,7 @@ faq:
     a: "Yes. Search and apply on the official USPS careers website, usps.com/careers, which is updated frequently."
   - q: "Does USPS offer training for new employees?"
     a: "USPS says it invests in new employees with training and on-the-job support, alongside competitive wages, benefits and career advancement."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Job seekers in Virginia can meet the **US Postal Service** in person next week. USPS is holding a **job fair in Fredericksburg** on **Friday 13 November 2026** to fill **immediate full- and part-time openings**, making it a good option for **seasonal jobs USA** and longer-term careers.

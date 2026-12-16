@@ -24,6 +24,7 @@ faq:
     a: "Omani citizens registered as job seekers with the Ministry of Labour who are not currently in a government, military or security job."
   - q: "Where are the jobs?"
     a: "In Muscat and Salalah. Some posts are for residents of Dhofar Governorate only."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 There is fresh news for Omanis seeking **Oman government jobs**. On **Sunday 1 November 2026**, the **Ministry of Labour**, working with **Royal Court Affairs**, announced a set of vacancies for Omani citizens in **Muscat** and **Salalah**. Applications are open for two weeks, until **Saturday 14 November 2026**.

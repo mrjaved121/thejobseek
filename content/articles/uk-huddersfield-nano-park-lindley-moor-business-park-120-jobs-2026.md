@@ -23,6 +23,7 @@ faq:
     a: "Small and growing firms and satellite offices of larger companies needing warehouse, storage and office space."
   - q: "When will the jobs be available?"
     a: "Jobs will come as businesses lease and move into the 13 units. Construction is under way, with the steel frame of the second building going up."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Huddersfield jobs** are on the horizon in West Yorkshire. Bradford-based developer **Nano Park Company** is building a business park on the site of the former **Wappy Spring Inn**, on Lindley Moor Road beside the **M62**, and expects it to create **120 jobs** once businesses move in.

@@ -24,6 +24,7 @@ faq:
     a: "A £3,000 payment to businesses that hire eligible young unemployed people."
   - q: "How do I find an apprenticeship in England?"
     a: "Search and apply on the official government service at gov.uk/apply-apprenticeship."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **UK apprenticeships** and youth jobs were a key theme of the **Budget on 28 October 2026**. The Chancellor announced new cash for employers who hire young apprentices, a wider jobs guarantee for young people on benefits, and rules that will force big public building projects to train apprentices.

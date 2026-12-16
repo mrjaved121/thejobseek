@@ -27,6 +27,7 @@ faq:
     a: "Email your CV, passport copy, a recent photo and any certificates or experience letters to info@thejobseek.com, with the job title and your name in the subject line."
   - q: "Do I have to pay any fee?"
     a: "No. Applying, the interview, the job offer and the work visa are free for the worker. If anyone asks you for money in the name of this job, do not pay and report it."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Falcon Voyage Construction** is hiring skilled tradesmen and site workers for construction projects in the **United Arab Emirates**. The company is looking for **plumbers, electricians, helpers and general labour staff** to work on sites in **several emirates**. Candidates who are already in the UAE and candidates living abroad are both welcome to apply.

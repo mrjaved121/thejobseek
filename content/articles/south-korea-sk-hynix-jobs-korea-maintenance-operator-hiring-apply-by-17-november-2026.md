@@ -25,6 +25,7 @@ faq:
     a: "The posting names Icheon and Yongin in Gyeonggi Province and Cheongju in North Chungcheong Province. The site you pick is a preference and can change."
   - q: "How many people will SK hynix hire in this round?"
     a: "The company does not publish a number. Its own FAQ says the size of the intake depends on conditions and cannot be disclosed."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **SK hynix jobs in Korea are open right now: the memory chipmaker is hiring entry-level Maintenance and Operator staff for its Icheon, Yongin and Cheongju plants, and the application window shuts at 3pm Korea time on Tuesday 17 November 2026.** There is no degree or diploma requirement in the advert. You apply free of charge on SK Careers, the SK Group's own recruitment site, and people who are selected start work from February 2027.

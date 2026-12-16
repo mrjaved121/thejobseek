@@ -25,6 +25,7 @@ faq:
     a: "It depends on the scheme. Many ask for GCSE Maths and English at grade 4 or 5; the Licensed Aircraft Engineer route needs A Level Maths plus a science, and Data Science asks for ABB at A Level."
   - q: "What is the closing date?"
     a: "BA does not give one date for all schemes. The Heathrow Aircraft Maintenance autumn 2027 listing closes on 19 November 2026, so apply early."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **British Airways** has opened applications for its **2027 apprenticeships**. The airline is offering paid places in aircraft engineering, business, data science and supply chain at **Heathrow, Gatwick, Glasgow and Cardiff**, with starting pay of up to **£27,611**.

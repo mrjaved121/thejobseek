@@ -22,6 +22,7 @@ faq:
     a: "Saudi Awwal Bank (SAB) signed a memorandum of understanding with Sharakat to back the programme."
   - q: "Who can join the Sharakah Training Programme?"
     a: "It is aimed at Saudi graduates. Full eligibility rules, cohort size and application dates have not been published yet."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi graduates looking for **jobs in Saudi Arabia** have a new route into one of the Kingdom's fastest-moving fields. **Saudi Awwal Bank (SAB)** has signed a memorandum of understanding with **Sharakat** to support the **Sharakah Training Programme**, which prepares young Saudis for careers in **privatisation and public-private partnership (PPP)** projects. The agreement was reported on 26 October 2026.

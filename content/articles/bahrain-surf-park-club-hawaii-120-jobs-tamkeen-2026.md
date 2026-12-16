@@ -23,6 +23,7 @@ faq:
     a: "Jobs across hospitality, managing the tourist destination, running events and sports tourism activities."
   - q: "Who supports the Bahrain Surf Park jobs?"
     a: "Tamkeen, Bahrain's Labour Fund, which signed the agreement at Gateway Gulf 2026 to support employment of Bahrainis."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Tamkeen jobs** support is coming to Bahrain's tourism sector. The Labour Fund (**Tamkeen**) has agreed to back **Club Hawaii @ Bahrain Surf Park**, the Kingdom's first project of this kind, which aims to create **more than 120 jobs for Bahrainis** in tourism and related industries. The agreement was announced on 3 November 2026 at Gateway Gulf 2026.

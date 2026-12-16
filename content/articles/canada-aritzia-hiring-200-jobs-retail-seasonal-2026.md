@@ -24,6 +24,7 @@ faq:
     a: "Cities include Vancouver, Richmond, Delta, Calgary, Toronto, Mississauga, Vaughan, Oshawa and Halifax."
   - q: "How do I apply to Aritzia?"
     a: "Apply through the official careers section of the Aritzia website, which links to its live job listings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The holiday shopping season is creating plenty of **Canada hiring 2026** opportunities, and fashion brand **Aritzia** is one of the busiest recruiters. The Vancouver-based retailer has **more than 200 positions** open across the country, from shop-floor roles in its boutiques to jobs in offices, distribution centres and its concierge service. Both **full-time and seasonal** jobs are available.

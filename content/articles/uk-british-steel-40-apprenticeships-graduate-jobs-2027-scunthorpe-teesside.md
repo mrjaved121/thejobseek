@@ -25,6 +25,7 @@ faq:
     a: "26 February 2027 for graduates and 8 March 2027 for apprentices."
   - q: "What do I need to apply for an apprenticeship?"
     a: "At least three GCSEs at grade 4/C including Maths, English and Science, plus a positive attitude and willingness to learn."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **UK graduate jobs** and apprenticeships are open at one of Britain's biggest industrial employers. **British Steel** said on **2 November 2026** that it is recruiting **40 apprentices** and a new group of graduates, all starting in **early September 2027**.

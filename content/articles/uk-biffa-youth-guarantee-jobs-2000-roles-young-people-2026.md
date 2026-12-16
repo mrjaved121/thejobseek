@@ -24,6 +24,7 @@ faq:
     a: "Driver's Mate posts, recycling operations, green energy, sustainability and specialist teams, plus roles in wider group businesses such as Company Shop Group."
   - q: "Is a Biffa Youth Guarantee job permanent?"
     a: "The stated aim is a permanent role for every young person, but it is not promised. If no vacancy exists, the Biffa Next Gen scheme can pass your details to partner employers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Biffa Youth Guarantee jobs are coming: the waste and recycling company said on 12 November 2026 that it will recruit up to 2,000 young people across the UK.** The roles are aimed at young people who are currently out of work. The fastest route is your Jobcentre Plus work coach, and Biffa's own vacancies are listed on its official careers page.

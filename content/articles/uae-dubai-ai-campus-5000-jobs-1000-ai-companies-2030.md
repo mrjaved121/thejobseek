@@ -23,6 +23,7 @@ faq:
     a: "It is part of Dubai International Financial Centre (DIFC). A new dedicated building is planned in the DIFC Zabeel District expansion."
   - q: "What kind of jobs will be in demand?"
     a: "Mostly specialised technology roles such as AI engineering, data science, machine learning, cloud and AI product work, plus business roles at AI start-ups."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Dubai wants to more than double the number of artificial intelligence jobs at its dedicated AI hub. On **26 October 2026**, **Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum**, Crown Prince of Dubai, approved new goals for **Dubai AI Campus**: attracting **more than 1,000 AI companies** and creating **over 5,000 highly skilled jobs by 2030**.

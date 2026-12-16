@@ -24,6 +24,7 @@ faq:
     a: "Apply on careers.airwallex.com only. The company says any role you see elsewhere should also appear on that site."
   - q: "Does Airwallex hire fresh graduates in Singapore?"
     a: "On the day we checked, the Singapore listings were mostly experienced roles and none had intern or graduate in the title, so new graduates should watch the site for future openings."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Airwallex Singapore jobs are open now: the fintech company has 110 roles listed for Singapore on its official careers site, a day after announcing an investment of more than S$2 billion in the city-state over five years.** The firm wants to grow its local team from about 750 people to more than 1,000, and you can apply today, directly and free of charge, at careers.airwallex.com.

@@ -23,6 +23,7 @@ faq:
     a: "About 490 courses and short courses, more than 80 of them Free TAFE, at over 130 TAFEs, Learn Locals and training providers."
   - q: "Can overseas visitors use Free TAFE?"
     a: "Free TAFE and Skills First are generally for Australian citizens, permanent residents and some other eligible residents. Check eligibility on the Victorian Government website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Victoria is making it cheaper to start a trade, a welcome step for **Australia hiring 2026** in sectors short of skilled workers. From **2027**, the state will pay the **first year of TAFE tuition** for apprentices in **six priority apprenticeships**, the Premier's office announced on **29 October 2026**.

@@ -23,6 +23,7 @@ faq:
     a: "Not fully. Ofgem put it on its Minded-to-Decision list for cap and floor support in June 2026, but SSE says many details still need to be resolved."
   - q: "How can I find SSE jobs?"
     a: "Through SSE's official careers website, which lists roles across SSE Renewables and its other businesses."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Big infrastructure could mean big **UK jobs** opportunities in Scotland. A new study says **SSE Renewables'** proposed **Coire Glas** pumped storage hydro scheme in the Highlands of Scotland would back an estimated **2,880 construction jobs** and add billions to the UK economy. The findings were reported on 2 November 2026.

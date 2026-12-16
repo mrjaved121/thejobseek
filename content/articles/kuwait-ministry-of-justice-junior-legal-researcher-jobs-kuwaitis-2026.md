@@ -24,6 +24,7 @@ faq:
     a: "Use the Employment Services section on the Ministry of Justice website (moj.gov.kw), fill in the form and upload the required documents as PDF files."
   - q: "Is there an exam?"
     a: "Yes. Candidates must pass a written exam before they are invited to a personal interview."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Fresh law graduates looking for **Kuwait government jobs** have a clear opening this month. Kuwait's **Ministry of Justice** is accepting applications for the post of **Junior Legal Researcher**, a training route into the public prosecution. The application window opened on **Sunday 1 November 2026** and closes on **Monday 30 November 2026**, Arab Times reported on 31 October.

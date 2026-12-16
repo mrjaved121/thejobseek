@@ -23,6 +23,7 @@ faq:
     a: "$60 million, invested as equity in the Tanzania Agricultural Development Bank, matched by $60 million from the government."
   - q: "When was the AfDB Tanzania loan approved?"
     a: "It was approved on 21 October and announced on 4 November 2026."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 New **Tanzania jobs** in farming and food businesses could follow a major finance deal. A **$60 million loan** from the **African Development Bank Group** will add capital to the **Tanzania Agricultural Development Bank (TADB)** as part of a **$120 million** plan targeting **8,000 jobs**, mainly for **women and young people**. It was announced on 4 November 2026.

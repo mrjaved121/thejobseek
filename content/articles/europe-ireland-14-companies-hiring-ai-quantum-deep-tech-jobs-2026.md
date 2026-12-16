@@ -23,6 +23,7 @@ faq:
     a: "Many senior tech roles can qualify for Ireland's Critical Skills Employment Permit, but each employer decides whether to sponsor. Check the job advert."
   - q: "Are there internships?"
     a: "Yes. Fidelity has an internship in Dublin or Galway, and Horizon Quantum has a 2027 software engineering internship."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Ireland remains one of the best places for **Europe jobs for foreigners** with tech skills. On **30 October 2026**, Silicon Republic listed **14 Ireland-based companies** recruiting in **AI, quantum computing and deep tech**, from global consultancies to a Dublin quantum chip start-up.

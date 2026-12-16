@@ -24,6 +24,7 @@ faq:
     a: "Use the Singapore page on careers.mastercard.com. Applications are free and go directly to the company."
   - q: "Does Mastercard hire fresh graduates in Singapore?"
     a: "A Singapore minister said the firm has recruited more than 100 early-career professionals through its graduate development programme there, so graduates should watch the careers site."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Mastercard Singapore jobs are growing: the payments company plans to hire 250 more people at its Asia-Pacific headquarters by the end of 2029, and its official careers site already shows 27 vacancies in Singapore.** The announcement came on 12 November 2026 with the launch of a new innovation centre. You can apply today, free and direct, on careers.mastercard.com.

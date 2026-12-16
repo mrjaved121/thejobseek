@@ -24,6 +24,7 @@ faq:
     a: "High-density optical connectors and interconnect parts used in fibre optic networks, including data centres."
   - q: "What kinds of roles will there be?"
     a: "The new building covers manufacturing, research and development, administration and distribution, so jobs are expected across all four areas."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Fibre optic parts maker **US Conec** will create **224 jobs** in **Hickory, North Carolina**, Governor Josh Stein announced on **22 October 2026**. The company is investing more than **$149.7 million** in a new **200,000 sq ft** facility in **Catawba County**.

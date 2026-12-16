@@ -28,6 +28,7 @@ faq:
     a: "You pay your own US visa and SEVIS fees to the US government. Some official J-1 sponsors also charge programme fees, which they must give you in writing first. Never pay anyone who promises a 'guaranteed' US teaching job."
   - q: "Which teachers are most in demand in the USA?"
     a: "Special education, maths, science, elementary (primary), language arts, bilingual and world language teachers, and career and technical education teachers."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The United States needs teachers, and many schools are now looking abroad to find them. A new national study shows that **about 1 in 8 teaching jobs in the USA** is either empty or filled by someone who is not fully qualified for it. School districts from Alaska to North Carolina already bring in teachers from other countries, mainly on the **J-1 Teacher visa**.

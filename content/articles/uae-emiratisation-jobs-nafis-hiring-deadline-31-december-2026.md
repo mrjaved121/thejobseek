@@ -24,6 +24,7 @@ faq:
     a: "Companies with 50 or more workers, which must add 2% Emirati staff in skilled jobs over the year."
   - q: "How do I report a fake Emiratisation job?"
     a: "Call MoHRE on 600590000 or use the ministry's website or smart app."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 The UAE's **Ministry of Human Resources and Emiratisation (MoHRE)** is urging private companies to finish their **Emiratisation jobs** hiring for the year before **31 December 2026**, Gulf News reported on 30 October. For Emirati job seekers, that means the next two months are one of the busiest hiring windows of the year, as firms race to fill skilled roles with UAE nationals.

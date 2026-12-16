@@ -22,6 +22,7 @@ faq:
     a: "Omanisation in technology occupations has risen from 50% to 72%, according to official figures shared at the launch."
   - q: "Which tech skills are in demand in Oman?"
     a: "The plan focuses on digital trade, electronic payments, artificial intelligence and business technology."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Oman wants its technology sector to create **3,000 direct jobs every year** until the end of the decade. The target is part of the **second phase of the National Digital Economy Programme**, launched in Muscat on **22 October 2026** under the patronage of Finance Minister **Sultan bin Salim al Habsi**.

@@ -23,6 +23,7 @@ faq:
     a: "Technician roles in civil, electrical, mechanical and electronic engineering, plus surveying technicians, mechanical maintenance technicians and architectural draftsmen, among others."
   - q: "Where can employers find the full list?"
     a: "In the procedural guide published on the Ministry of Human Resources and Social Development website."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Saudi engineering graduates and technicians will see more doors open in 2027. The **Ministry of Human Resources and Social Development (HRSD)**, working with the **Ministry of Municipalities and Housing**, will lift the **Saudization rate to 35%** for **94 technical engineering professions** from **May 9, 2027**. Private firms with **five or more workers** in these jobs will need to hire more Saudi nationals to comply.

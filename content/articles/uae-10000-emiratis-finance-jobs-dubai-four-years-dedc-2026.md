@@ -23,6 +23,7 @@ faq:
     a: "Dubai's economic officials want more Emiratis in revenue-generating roles and in jobs with international exposure."
   - q: "Where can Emiratis find finance jobs?"
     a: "On the Nafis platform, banks' own careers pages and at Emirati career fairs held by banks and government bodies."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Emiratisation jobs** in finance are growing fast. More than **10,000 Emiratis** have found work in the UAE's financial sector over the past four years, and about **25,000 Emiratis** now work in the industry. Hadi Badri, CEO of the **Dubai Economic Development Corporation (DEDC)**, shared the figures at the Dubai FinTech Summit on 2 November 2026.

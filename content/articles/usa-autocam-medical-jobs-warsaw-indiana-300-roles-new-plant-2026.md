@@ -24,6 +24,7 @@ faq:
     a: "Its careers page lists frequent openings for CNC machinists and programmers, technicians, mechanical and manufacturing engineers, manufacturing quality engineers and controls engineers."
   - q: "How do I apply for Autocam Medical jobs?"
     a: "Visit autocam-medical.com/careers, open the current openings link and apply online for a Warsaw position that matches your skills."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 **Autocam Medical jobs in Warsaw, Indiana are available now: the medical device contract manufacturer opened a $70 million plant in the Warsaw Technology Park on Monday 9 November 2026 and expects its workforce there to grow to 300 or more within a few years.** The company says it is already recruiting, and candidates apply through the current openings link on its official careers page.

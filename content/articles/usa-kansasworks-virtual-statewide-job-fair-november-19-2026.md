@@ -23,6 +23,7 @@ faq:
     a: "Yes. Employers can interview you by video during the fair, so dress as you would for an in-person interview."
   - q: "How do I request disability accommodation for the virtual job fair?"
     a: "Contact your nearest Kansas workforce centre at (877) 509-6757 before the event."
+noindex: true # old news, hidden from search 16 Dec 2026 (still online)
 ---
 
 Looking for **Kansas jobs** without leaving home? **KANSASWORKS** is hosting a free **Virtual Statewide Job Fair** on **Thursday 19 November 2026**, from **8:30am to 4:30pm**, where job seekers can apply, chat live and **interview virtually** with Kansas employers, the Kansas Department of Commerce announced on 5 November.
