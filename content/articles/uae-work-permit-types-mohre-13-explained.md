@@ -78,7 +78,7 @@ The UAE Government portal lists these 13 types. MoHRE issues them to companies r
 
 The portal sets out these conditions before MoHRE issues a permit:
 
-- The minimum age is **18**, except for the juvenile and student training permits.
+- The minimum age is **18**, except for the juvenile and student training permits. For upper age limits, domestic workers and Pakistan's own age rules, see our [Dubai work visa age limit guide](/uae/uae-dubai-work-visa-age-limit-for-pakistani-workers/).
 - The job title must **match the company's business activity**.
 - The company needs a **current trade licence** with no violations on it.
 - For jobs that need a licence to practise, such as many health roles, the worker must meet those **professional licensing rules**.

@@ -24,7 +24,7 @@ Checked on 16 Dec 2026 with Google autocomplete (Pakistan) and Google page one i
 shows mostly manpower agents, Facebook, YouTube, Reddit and small blogs, with few strong guides, so a
 complete official-sourced guide can compete. "Easy"/"Medium" is our judgement from page one, not a
 tool score. One a day (owner, 16 Dec 2026), at least 2,200 words each. Write these before section 1. Link each to 2-3 related UAE guides.
-- [ ] Dubai work visa age limit for Pakistanis: minimum and maximum age, over-60 rules [dubai work visa age limit for pakistani] (Easy)
+- [x] Dubai work visa age limit for Pakistanis: minimum and maximum age, over-60 rules [dubai work visa age limit for pakistani] (Easy)
 - [ ] Minimum salary in Dubai for Pakistani workers: the UAE rule, Pakistan's minimum wage for UAE jobs, salary by job [minimum salary in dubai for pakistani] (Easy)
 - [ ] UAE visa transfer for Pakistanis: changing employer inside the UAE, MOHRE steps, fees, bans [uae visa transfer for pakistani] (Easy)
 - [ ] Police clearance certificate for UAE visa from Pakistan: when it is needed, how to get it, attestation [police clearance certificate for uae visa from pakistan] (Easy)

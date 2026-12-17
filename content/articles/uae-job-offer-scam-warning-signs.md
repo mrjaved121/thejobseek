@@ -66,6 +66,7 @@ Search the company's official website and phone number yourself — not the ones
 - **Never send money** for a job or visa to an individual's account or through money transfer apps.
 - **In Pakistan,** use only overseas employment promoters licensed by the Bureau of Emigration & Overseas Employment, and check the licence on its official website.
 - **In the UAE,** private sector work permits are issued through the Ministry of Human Resources and Emiratisation (MOHRE). Ask the employer how your permit will be processed.
+- **Be wary of "age fixing".** No one can sell you an exemption from the work permit age rules; see our [Dubai work visa age limit guide](/uae/uae-dubai-work-visa-age-limit-for-pakistani-workers/) for the official limits.
 
 > If you have already paid a fake recruiter, keep all chats, receipts and account details and report it to the police and the platform where you were contacted.
 
