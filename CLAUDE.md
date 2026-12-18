@@ -9,38 +9,45 @@ currently not indexed": 152 pages, only 26 indexed). Impressions fell from 340�
 (21–25 Oct 2026) to almost zero after 342 articles in four weeks (56 on one day).
 Fewer, deeper, more useful pages win.
 
-## Strategy (owner, 16 Dec 2026): follow the Travelaxis playbook
-Travelaxis gets steady Google views from one kind of page: an evergreen, Pakistan-first guide
-("<country> visit visa from Pakistan") that fully solves one searched problem, repeated for each
-country. TheJobSeek now does the same for jobs.
+## Strategy (owner, 18 Dec 2026): Gulf-first evergreen guides
+TheJobSeek targets the GULF COUNTRIES. The owner wants the site to rank in Google in the UAE,
+Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. One evergreen guide fully solves one problem that
+workers and job seekers in the Gulf search for (visa transfer, work permit, labour ban, gratuity,
+Qiwa, iqama, LMRA and so on), repeated for each Gulf country.
+- NO PAKISTAN KEYWORDS (owner, 18 Dec 2026; this replaces the "Pakistan first" rule of 16 Dec).
+  The main keyword, title, description, slug, first sentence and first tag must never say "from
+  Pakistan", "for Pakistani", "in Pakistan", or name any other single nationality. The main
+  keyword names the Gulf country or its official system (MOHRE, ICP, GDRFA, Qiwa, Absher, LMRA).
+  `npm run check:quality` fails a new guide whose title, description, slug or first tag says
+  Pakistan. Do not write "from Pakistan" guides, and do not add PKR prices.
+- Write for a reader who is in the Gulf (any nationality): costs in the local currency (AED, SAR,
+  QAR, KWD, OMR, BHD), local offices, portals and apps, local phone numbers and working hours.
+- The two guides published on 17–18 Dec 2026 with "for Pakistani" keywords stay as they are. Do
+  not write more like them, and do not copy their keywords.
 - NO SHORT NEWS (owner, 16 Dec 2026). Publish full guides only. A big hiring story (for example
-  a named Gulf employer recruiting from Pakistan with an official apply page) is not written as
-  news: turn it into a full guide on that employer or job ("<employer> jobs from Pakistan: how
-  to apply"), or use it as a fresh example inside a queue guide.
+  a named Gulf employer with an official apply page) is not written as news: turn it into a full
+  guide on that employer or job ("<employer> jobs in <country>: how to apply"), or use it as a
+  fresh example inside a queue guide.
 - All remaining short news pages were hidden from Google (`noindex: true`) on 16 Dec 2026. Never
   remove `noindex` from one unless it has been rewritten as a full guide.
-- FOCUS: the UAE and the USA (owner, 16 Dec 2026), for readers in Pakistan, India and the Gulf
-  who want to work there. Other Gulf countries come after them in the queue.
+- FOCUS: the UAE first, then Saudi Arabia, then Qatar, Kuwait, Oman and Bahrain. USA and other
+  non-Gulf topics are parked: do not write them unless the owner asks.
 - Work through `content-queue.md` in order: take the first unchecked topic, write the guide (or
   improve the existing page it names), and tick it (`- [x]`) in the same commit. When the page
   you improve has `noindex: true` (old news hidden on 16 Dec 2026), remove that line so the
   improved guide goes back into Google.
-- USA guides: the "Pakistan and India" section must only state emigration steps that apply to
-  the US route, checked on the official site (BE&OE / Protector of Emigrants for Pakistanis,
-  eMigrate for Indians); never assume a Gulf step applies to the USA.
-- Pakistan first: write for a reader in Pakistan (India second). Use the queue's main keyword,
-  which says "from Pakistan" / "for Pakistani", in the title, description, first sentence and
-  first tag. Give costs in PKR as well as the local currency when an official source states them.
-- Main keyword difficulty under 20, never above 30 (confirm with Google autocomplete and the
-  first page of results, as the routine prompt explains). New queue ideas need an autocomplete
-  check before they are added.
-- Every guide links to 2–3 related TheJobSeek guides (work visa ↔ protector ↔ attestation ↔
-  medical ↔ "how to get a job in …"), so the series forms one connected cluster.
+- Main keyword difficulty under 20, never above 30. Confirm demand with Google autocomplete set
+  to the Gulf country (`gl=ae`, `sa`, `qa`, `kw`, `om`, `bh`), and look at the first page of
+  results: if it is mostly government pages plus big publishers with a page on exactly this
+  phrase, use the narrower long-tail keyword the queue gives, or skip the topic. New queue ideas
+  need the same check before they are added.
+- Every guide links to 2–3 related TheJobSeek guides (visa transfer ↔ cancellation ↔ labour ban ↔
+  notice period ↔ gratuity ↔ labour complaint), so each country's series forms one cluster.
 - When the queue is empty, add the next topics from its "Ideas waiting for a demand check" list
   after checking demand, before writing.
 
 ## Pace
-- ONE run a day (owner, 16 Dec 2026): 06:40 Dubai / 07:40 Pakistan, ONE guide from
+- ONE run a day (owner, 16 Dec 2026): 06:40 Dubai time, ONE guide from
   `content-queue.md` (category `guides`). No news.
 - So 1 guide a Dubai day, never more (`npm run check:quality` fails at 2).
 - Publishing nothing is better than publishing a weak article.
@@ -52,14 +59,16 @@ country. TheJobSeek now does the same for jobs.
    Salary only when a reliable source states it, otherwise "Salary: not published by the employer".
 4. Numbered, step-by-step "How to apply" with the exact official link and what to prepare.
 5. Deadline: `lastDate` when official; otherwise say no closing date is published and where to check.
-6. A section headed with "Pakistan and India" (e.g. "Tips for applicants from Pakistan and India"):
-   attestation, police clearance, medicals, the emigration step (Pakistan: BE&OE / Protector of
-   Emigrants, beoe.gov.pk; India: eMigrate, ECR/ECNR, emigrate.gov.in), verified on the official
-   site in the same run, plus a scam warning (never pay an agent for a job, visa or interview).
+6. A scam warning (never pay an agent or anyone else for a job, visa or interview; use the
+   official portal). From 19 Dec 2026 the "Pakistan and India" section is NOT required and its
+   heading must not be used. If workers arriving from abroad need extra steps (attestation,
+   medical, their home country's emigration clearance), cover them in a short section headed
+   for example "Coming from outside the UAE?", for all nationalities, only with facts checked on
+   an official site in the same run.
 7. At least two independent sources: the employer's or government's own page plus one more.
 8. Length (owner, 16 Dec 2026): every new or rewritten guide is at least 2,200 words, normally
    2,200–3,000, not counting link addresses (`check:quality` enforces 2,200). Length must come from useful detail, not filler: a comparison or cost table,
-   every document with where to get it in Pakistan, fees in PKR and local currency, timelines,
+   every document with where to get it in that Gulf country, fees in the local currency, timelines,
    common refusal or rejection reasons, a checklist, 6–8 FAQs. No padding, no boilerplate
    blocks repeated from other guides, no visible keyword lines.
 9. Skip stories the big outlets already cover in full unless we add the official requirements,
@@ -68,7 +77,7 @@ country. TheJobSeek now does the same for jobs.
 ## Evergreen guides
 Topics people search all year, e.g. Emirates / Qatar Airways / Etihad / flydubai cabin crew
 requirements, how to check a UAE work permit (MOHRE), DHA / DOH / MOH nursing licence, Saudi work
-visa steps for Pakistani workers, UAE labour law basics (leave, gratuity, hours). Guides on
+visa transfer on Qiwa, UAE labour law basics (leave, gratuity, hours). Guides on
 labour law and work permits are allowed (news about rule changes is not).
 If we already have an article on the topic, improve that article instead of writing a new one:
 bring it up to the rules above and add `updated: <ISO date>` to its frontmatter.
@@ -77,10 +86,10 @@ bring it up to the rules above and add `updated: <ISO date>` to its frontmatter.
 These follow Google's helpful-content guidance and spam policies. Using AI to write is allowed;
 using it to mass-produce pages that add nothing is not ("scaled content abuse").
 - People first: write each article because a job seeker needs it, not to target a search term.
-  Before writing, ask: would a reader from Pakistan or India who lands here be able to decide
-  and apply without searching again? If not, add what is missing or don't publish.
+  Before writing, ask: would a worker in the Gulf who lands here be able to decide and act
+  without searching again? If not, add what is missing or don't publish.
 - Add value the sources don't: the official apply link, requirements, salary or "not published",
-  deadline, step-by-step apply, and the Pakistan/India emigration steps. Never just reword one
+  deadline, step-by-step apply, fees, timelines and what to do when it goes wrong. Never just reword one
   news report.
 - Titles must match the content. No clickbait, no "urgent", "guaranteed", "100+ jobs" unless the
   official source says exactly that. Never claim a job is open if the source doesn't say so.
@@ -115,7 +124,7 @@ canonical, Open Graph/Twitter tags, image alt text, breadcrumbs and Article mark
   answers and Google can quote them.
 - Citable specifics: fees, documents, office names, timelines and steps as exact figures with an
   "as of <Month Year>" note and a link to the official page; a comparison or cost table.
-- Internal links: 2–3 links with descriptive anchor text ("Protector fees in Pakistan", never
+- Internal links: 2–3 links with descriptive anchor text ("UAE notice period rules", never
   "click here") to related guides, AND add a link to the new guide from 1–2 older related guides
   in the same commit, so every guide in a series links to the others.
 - E-E-A-T (jobs and visas are "your money or your life" topics): author mr-jay, real published
