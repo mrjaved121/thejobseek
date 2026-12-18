@@ -38,7 +38,7 @@ export const SITE = {
     fullName: "", // optional: legal/full name, if different from `name`
     credentials: "", // optional: one line of relevant experience or qualifications
     phone: "", // optional: public editorial phone number, international format
-    postalAddress: "", // optional: public postal address, one line
+    postalAddress: "Sharjah Islamic Building, Office No. 209, Al Qusais 2, Near Al Tawar Center, Dubai, United Arab Emirates", // optional: public postal address, one line
   },
 };
 
