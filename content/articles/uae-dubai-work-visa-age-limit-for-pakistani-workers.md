@@ -188,6 +188,6 @@ The BE&OE website, beoe.gov.pk, blocked our requests on 17 December 2026, so we 
 - [ ] Protector stamp from your Protectorate of Emigrants office before flying.
 - [ ] No money paid to any agent for a job, visa or interview.
 
-Related reading: [how to find a job in the UAE](/uae/how-to-find-a-job-in-uae-guide/).
+Related reading: [how to find a job in the UAE](/uae/how-to-find-a-job-in-uae-guide/) and the [minimum salary in Dubai for Pakistani workers](/uae/uae-minimum-salary-in-dubai-for-pakistani-workers/).
 
 More openings: [all UAE jobs](/jobs/uae/)
