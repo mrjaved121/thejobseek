@@ -24,9 +24,9 @@ URL and original `date`, and add `updated:`. Never create a second page on the s
 
 Main keyword in brackets. Use it in the title, description, first sentence and first tag.
 
-## Done before 18 Dec 2026 (old Pakistan-first plan; keep these pages, do not copy their keywords)
-- [x] Dubai work visa age limit for Pakistanis [dubai work visa age limit for pakistani]
-- [x] Minimum salary in Dubai for Pakistani workers [minimum salary in dubai for pakistani]
+## Done before 18 Dec 2026 (old Pakistan-first plan; the first two were retitled to Gulf keywords on 18 Dec)
+- [x] Dubai work visa age limit [dubai work visa age limit]
+- [x] Minimum salary in Dubai per month [minimum salary in dubai per month]
 - [x] Improve: usajobs-can-non-citizens-apply-federal-jobs [can non citizens apply for federal jobs]
 
 ## 1. UAE (first)
