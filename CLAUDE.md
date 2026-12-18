@@ -22,8 +22,9 @@ Qiwa, iqama, LMRA and so on), repeated for each Gulf country.
   Pakistan. Do not write "from Pakistan" guides, and do not add PKR prices.
 - Write for a reader who is in the Gulf (any nationality): costs in the local currency (AED, SAR,
   QAR, KWD, OMR, BHD), local offices, portals and apps, local phone numbers and working hours.
-- The two guides published on 17–18 Dec 2026 with "for Pakistani" keywords stay as they are. Do
-  not write more like them, and do not copy their keywords.
+- The two guides published on 17–18 Dec 2026 under "for Pakistani" keywords were retitled to Gulf
+  keywords on 18 Dec 2026 (their URLs keep the old words; never change a slug). Do not write
+  more guides like them.
 - NO SHORT NEWS (owner, 16 Dec 2026). Publish full guides only. A big hiring story (for example
   a named Gulf employer with an official apply page) is not written as news: turn it into a full
   guide on that employer or job ("<employer> jobs in <country>: how to apply"), or use it as a
