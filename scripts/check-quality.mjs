@@ -24,6 +24,10 @@ const MIN_WORDS = { guides: 1100, default: 700 };
 // instruction). Applies to new articles and to old ones rewritten (`updated`) since then.
 const LONG_FROM = new Date('2026-12-16T12:00:00+04:00');
 const MIN_WORDS_LONG = { guides: 2200, default: 2200 };
+// From 19 Dec 2026 (owner, 18 Dec 2026) the site targets the Gulf countries: no Pakistan keywords
+// in the title, description, slug or first tag, and no "Pakistan and India" section is required.
+const GULF_FROM = new Date('2026-12-19T00:00:00+04:00');
+const isGulf = (data) => [data.date, data.updated].some((d) => d && new Date(d) >= GULF_FROM);
 const isLong = (data) => [data.date, data.updated].some((d) => d && new Date(d) >= LONG_FROM);
 const reportAll = process.argv.includes('--all');
 
@@ -41,7 +45,13 @@ function checkArticle(file, data, body) {
   if (!/^\|.*\|\s*$/m.test(body) || !/^\|\s*:?-{3,}/m.test(body)) problems.push('no table (salary, roles, locations, requirements or dates)');
   if (!/requirement|who can apply|eligib|qualif/i.test(headings)) problems.push('no "Requirements / Who can apply" section');
   if (!/apply|step[- ]by[- ]step/i.test(headings) || !/^\s*\d+\.\s/m.test(body)) problems.push('no numbered step-by-step "How to apply" section');
-  if (!/pakistan/i.test(headings) || !/india/i.test(headings)) problems.push('no section with tips for applicants from Pakistan and India');
+  if (isGulf(data)) {
+    const firstTag = Array.isArray(data.tags) ? String(data.tags[0] || '') : '';
+    const seo = [data.title, data.seoTitle, data.description, firstTag].filter(Boolean).join(' ');
+    const newPage = new Date(data.date) >= GULF_FROM;
+    if (/pakistan/i.test(seo) || (newPage && /pakistan/i.test(file))) problems.push('Pakistan keyword in the title, description, slug or first tag (owner, 18 Dec 2026: target the Gulf countries, no Pakistan keywords)');
+    if (!/scam|fraud|never pay|do not pay|don't pay/i.test(body)) problems.push('no scam warning (never pay an agent for a job, visa or interview)');
+  } else if (!/pakistan/i.test(headings) || !/india/i.test(headings)) problems.push('no section with tips for applicants from Pakistan and India');
   if (!data.lastDate && !/closing date|deadline|last date|no (official )?closing date|rolling basis|open until/i.test(body)) problems.push('no deadline: set lastDate or say when applications close / that no closing date is published');
   const links = new Set([...(body.match(/https?:\/\/[^\s)"']+/g) || []), data.sourceUrl, data.applyUrl].filter(Boolean).map((u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } }));
   if (links.size < 2) problems.push('fewer than 2 independent sources (employer/government page + one more)');
