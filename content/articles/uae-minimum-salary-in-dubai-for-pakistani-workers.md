@@ -1,24 +1,25 @@
 ---
-title: "Minimum Salary in Dubai for Pakistani Workers 2026: Rules"
-description: "Minimum salary in Dubai for Pakistani workers: UAE law sets no minimum wage for expats, Pakistan's reported floor is AED 800, plus every AED rule to check."
+title: "Minimum Salary in Dubai Per Month 2026: Rules for Expats"
+description: "Minimum salary in Dubai per month: UAE law sets no minimum wage for expats. Every official AED threshold, salary by job and how to check a job offer."
 country: uae
 category: guides
 author: mr-jay
 date: 2026-12-18T06:40:00+04:00
+updated: 2026-12-18T12:30:00+04:00
 organization: Ministry of Human Resources and Emiratisation (MOHRE), UAE
 sourceUrl: https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages
 sourceName: UAE Government portal (u.ae) – Payment of salaries/wages
 applyUrl: https://receipts.mohre.gov.ae/OfferInquiry/Index?langid=2
-tags: [minimum salary in dubai for pakistani, minimum wage in uae for expats, lowest salary in dubai, basic salary in dubai, uae wage protection system]
+tags: [minimum salary in dubai per month, minimum wage in uae for expats, lowest salary in dubai, basic salary in dubai, uae wage protection system]
 keyPoints:
   - "The UAE Government portal says the Labour Law sets no minimum salary; the AED 6,000 minimum wage announced by MOHRE covers Emirati citizens only."
   - "Pakistan's ambassador said in December 2018 that the floor for Pakistani blue-collar workers in the UAE was AED 800 a month plus accommodation and health insurance."
   - "Salary lines that are official: AED 4,000 to count as a skilled worker, AED 4,000 (or AED 3,000 plus accommodation) to sponsor family, AED 1,500 for free labour housing."
   - "Wages are due on the first day of each month through the Wage Protection System, and a MOHRE salary complaint is free."
 faq:
-  - q: "What is the minimum salary in Dubai for Pakistani workers?"
-    a: "UAE law sets none. The u.ae portal says the Labour Law has no minimum salary. Pakistan's ambassador said in 2018 that Pakistani blue-collar workers must get at least AED 800 a month plus accommodation and health insurance."
-  - q: "Does the AED 6,000 minimum wage apply to Pakistanis?"
+  - q: "What is the minimum salary in Dubai per month?"
+    a: "UAE law sets none for expats. The u.ae portal says the Labour Law has no minimum salary. Pakistan's ambassador said in 2018 that Pakistani blue-collar workers must get at least AED 800 a month plus accommodation and health insurance."
+  - q: "Does the AED 6,000 minimum wage apply to expats?"
     a: "No. MOHRE's announcement of 31 December 2025 covers Emirati citizens working in the private sector only. It does not set a wage for expatriate workers."
   - q: "How much is AED 800 in Pakistani rupees?"
     a: "About PKR 60,200 at the mid-market rate of roughly PKR 75.25 per dirham on 18 December 2026. The rate changes daily, so check your bank or exchange house."
@@ -34,11 +35,11 @@ faq:
     a: "File a salary complaint with MOHRE. The service is free, and MOHRE lists a completion time of 14 working days. The call centre number is 600590000."
 ---
 
-**The minimum salary in Dubai for Pakistani workers is not fixed by UAE law: the UAE Government portal states that the Labour Law sets no minimum salary, and the AED 6,000 minimum wage announced in 2026 is for Emirati citizens only.** The only floor aimed at Pakistanis comes from Pakistan's side. In December 2018 Pakistan's ambassador said blue-collar workers must be offered at least AED 800 a month (about PKR 60,200 today) plus accommodation and health insurance. Your real protection is the salary written in your MOHRE job offer, so this guide shows which figures are official and how to check an offer before you sign.
+**The minimum salary in Dubai per month is not fixed by UAE law for expats: the UAE Government portal states that the Labour Law sets no minimum salary, and the AED 6,000 minimum wage announced in 2026 is for Emirati citizens only.** Some home countries set their own floor for their citizens. For example, in December 2018 Pakistan's ambassador said Pakistani blue-collar workers must be offered at least AED 800 a month plus accommodation and health insurance. Your real protection is the salary written in your MOHRE job offer, so this guide shows which figures are official and how to check an offer before you sign.
 
 This guide was written on 18 December 2026 from pages opened that day: the u.ae pages on [payment of wages](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/payment-of-wages), [labour accommodation](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-accommodation) and [family residence visas](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members), MOHRE's [overseas work permit page](https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) and its [Emirati minimum wage announcement](https://mohre.gov.ae/en/media-center/news/31/12/2025/mohre-raises-minimum-wage-for-emiratis-in-the-private-sector-to-aed-6000-per-month-effective-1), the [Labour Law, Decree-Law No. 33 of 2021](https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78), Pakistan's Ministry of Overseas Pakistanis [BE&OE page](https://ophrd.gov.pk/Detail/MjZjNzE5OGItYjQyZC00MzFmLWE4YzEtZWYxNDgzNjQ1MmU2) and the Embassy of India's [minimum wages page](https://www.indembassyuae.gov.in/page/minimum-wages/).
 
-## What is the minimum salary in Dubai for Pakistani workers?
+## What is the minimum salary in Dubai per month for expats?
 
 There are two answers, one from each country.
 
@@ -50,7 +51,7 @@ Dubai has no separate rule. MOHRE regulates private companies in every emirate, 
 
 We could not confirm the current figure on an official Pakistani page. The Bureau of Emigration & Overseas Employment website, beoe.gov.pk, blocked our requests on 18 December 2026, and the ministry's BE&OE page does not list a wage floor. Treat AED 800 as the last publicly reported figure, not a promise, and ask your Protectorate of Emigrants office what minimum it accepts today before you sign.
 
-### Does the AED 6,000 minimum wage apply to Pakistanis?
+### Does the AED 6,000 minimum wage apply to expats?
 
 No. MOHRE announced on 31 December 2025 that the minimum wage for Emiratis working in the private sector would rise to AED 6,000 a month from 1 January 2026. Companies that hired Emiratis earlier had until 30 June 2026 to adjust, and measures against firms that did not began on 1 July 2026. The announcement speaks only about citizens. Many websites present AED 6,000 as "the UAE minimum wage"; for a Pakistani worker that is wrong.
 
@@ -155,7 +156,7 @@ Do not stop working or leave the accommodation without advice; an absence report
 
 **Scam warning.** Fake agents use big salary numbers as bait: "AED 3,500 for helpers, pay only the visa fee". Others show one salary in Pakistan and a lower contract after arrival. UAE law bans charging workers for recruitment. Never pay an agent for a job, visa or interview. Use only the employer's own careers page, or a promoter whose licence you have confirmed with BE&OE, and read our list of [UAE job offer scam warning signs](/uae/uae-job-offer-scam-warning-signs/).
 
-## Common mistakes that cost Pakistani workers money
+## Common mistakes that cost workers money
 
 - **Believing AED 6,000 is the minimum for everyone.** It applies to Emirati citizens only.
 - **Accepting a verbal salary.** Only the figure on MOHRE's offer and contract can be enforced.

@@ -119,6 +119,6 @@ Domestic workers use a different MOHRE service, "Register a Labor Complaint (Dom
 
 **Scam warning.** Filing with MOHRE costs nothing and you can do it yourself on your phone. Do not pay a typing agent, "PRO" or lawyer who says a fee is needed to open a labour file, and never pay an agent for a job, visa or interview. For wider rights at work, see our [UAE labour law guide](/uae/uae-labour-law-guide-private-sector-workers/).
 
-Before you accept an offer, check the [minimum salary in Dubai for Pakistani workers](/uae/uae-minimum-salary-in-dubai-for-pakistani-workers/) and the official salary thresholds.
+Before you accept an offer, check the [minimum salary in Dubai per month](/uae/uae-minimum-salary-in-dubai-for-pakistani-workers/) and the official salary thresholds.
 
 More openings: [all UAE jobs](/jobs/uae/)

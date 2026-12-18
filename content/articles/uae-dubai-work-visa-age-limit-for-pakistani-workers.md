@@ -1,26 +1,27 @@
 ---
-title: "Dubai Work Visa Age Limit for Pakistani Workers 2026"
-description: "Dubai work visa age limit for Pakistani workers: minimum age 18, no maximum published by MOHRE, and a 60 cap for domestic workers. Over-60 rules and steps."
+title: "Dubai Work Visa Age Limit 2026: Minimum 18, Over-60 Rules"
+description: "Dubai work visa age limit: minimum age 18, no maximum published by MOHRE, and a 60 cap for domestic workers. Over-60 rules, documents and steps to apply."
 country: uae
 category: guides
 author: mr-jay
 date: 2026-12-17T06:38:00+04:00
+updated: 2026-12-18T12:30:00+04:00
 organization: Ministry of Human Resources and Emiratisation (MOHRE), UAE
 sourceUrl: https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022
 sourceName: MOHRE – Issuance of a New Work Permit (Overseas) service page
 applyUrl: https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022
-tags: [dubai work visa age limit for pakistani, uae work permit minimum age, uae domestic worker age limit, working in uae after 60, uae retirement visa]
+tags: [dubai work visa age limit, dubai work visa maximum age limit, uae work permit minimum age, uae domestic worker age limit, working in uae after 60, uae retirement visa]
 keyPoints:
   - "MOHRE's overseas work permit page says the employee must be 18 or older; it lists no upper age limit."
   - "Domestic workers, including house drivers, have a MOHRE age limit of 60, with a narrow exemption for workers already in the UAE."
   - "Juveniles aged 15 to 18 can only work on a special one-year juvenile permit with strict hours under Article 5 of the Labour Law."
   - "Pakistan's Emigration Rules set 35 as the minimum age for women going abroad as domestic workers, and bar unaccompanied emigrants under 18."
 faq:
-  - q: "What is the minimum age for a Dubai work visa for Pakistanis?"
+  - q: "What is the minimum age for a Dubai work visa?"
     a: "18 years. MOHRE's overseas work permit page says the employee must be 18 or older. Only the juvenile permit (15 to 18) and the student training permit are exceptions."
   - q: "What is the maximum age for a Dubai work visa?"
     a: "MOHRE's service pages publish no maximum age for company jobs. Legal columns in UAE newspapers say permits above 60 and especially above 65 need MOHRE approval and a strong reason from the employer."
-  - q: "Can a Pakistani over 60 get a work visa in Dubai?"
+  - q: "Can a worker over 60 get a work visa in Dubai?"
     a: "It is possible but harder. No official MOHRE page bans it for company jobs, but approval is case by case and costs fall on the employer. Domestic worker permits stop at 60."
   - q: "What is the age limit for a house driver or maid visa in the UAE?"
     a: "MOHRE's domestic worker permit page sets a minimum of 18 and an age limit of 60, with an exemption for a worker inside the UAE whose domestic visa was cancelled within the last three months."
@@ -32,11 +33,11 @@ faq:
     a: "Yes, if you qualify for the five-year retirement visa: at least 55 years old, 15 years of work, and the property, savings or income conditions listed on u.ae."
 ---
 
-**The Dubai work visa age limit for Pakistani workers starts at 18: the Ministry of Human Resources and Emiratisation (MOHRE) says an employee must be 18 or older for a normal work permit.** MOHRE's own service pages publish no maximum age for company jobs, but workers above 60 need the ministry's approval in practice, and domestic workers such as house drivers and maids have a fixed age limit of 60. There is no closing date: age is checked each time your employer applies for a work permit.
+**The Dubai work visa age limit starts at 18 for every nationality: the Ministry of Human Resources and Emiratisation (MOHRE) says an employee must be 18 or older for a normal work permit.** MOHRE's own service pages publish no maximum age for company jobs, but workers above 60 need the ministry's approval in practice, and domestic workers such as house drivers and maids have a fixed age limit of 60. There is no closing date: age is checked each time your employer applies for a work permit.
 
 This guide was written on 17 December 2026 from pages opened that day: MOHRE's [Issuance of a New Work Permit – Overseas](https://www.mohre.gov.ae/en/services/recruiting-a-worker-from-overseas-2022) and [domestic worker work permit](https://www.mohre.gov.ae/en/services/issuance-of-a-new-work-permit-domestic-workers-2022) service pages, the UAE Government portal's [work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits), the [2021 Labour Law, Decree-Law No. 33](https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78), the u.ae [retirement visa page](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-the-retired), Pakistan's Ministry of Overseas Pakistanis [BE&OE page](https://ophrd.gov.pk/Detail/MjZjNzE5OGItYjQyZC00MzFmLWE4YzEtZWYxNDgzNjQ1MmU2) and India's Ministry of External Affairs [emigrant FAQ](https://mea.gov.in/issues-of-intending-emigrants.htm).
 
-## Dubai work visa age limit for Pakistanis: what is the minimum age?
+## Dubai work visa age limit: what is the minimum age?
 
 The minimum age is 18. MOHRE's overseas recruitment service, the permit an employer uses to bring a worker from Pakistan, says the employee has to be at least 18 before the permit can be issued. The u.ae work permits page repeats the rule: a worker must be at least 18, except on a juvenile permit or a student training permit.
 
@@ -120,7 +121,7 @@ MOHRE adds that a worker earning under AED 4,000 a month, or without a degree, i
 
 MOHRE's overseas permit page lists a federal application fee of AED 50 and a two-year permit fee of AED 250, AED 1,200 or AED 3,450 depending on the company's category (1, 2 or 3). Business centres can charge a commission capped at AED 72 per service. These fees fall on the employer. Article 6 of the Labour Law forbids an employer from charging a worker for recruitment and employment costs, directly or indirectly. Your age does not change this rule: an older worker should not be asked to pay extra to "cover" age.
 
-## How do I apply? Step by step for a Pakistani worker
+## How do I apply? Step by step for a worker hired from abroad
 
 There is no age form and no separate age approval that you can file. Age is checked inside the employer's permit application. Here is the full path from Pakistan:
 
