@@ -19,7 +19,7 @@ export const organizationSchema = () => ({
   correctionsPolicy: abs("/editorial-policy/#corrections"),
   address: {
     "@type": "PostalAddress",
-    ...(SITE.editor.postalAddress ? { streetAddress: SITE.editor.postalAddress } : {}),
+    ...(SITE.editor.postalAddress ? { streetAddress: SITE.editor.postalAddress.replace(/, Dubai, United Arab Emirates$/, "") } : {}),
     addressLocality: "Dubai",
     addressCountry: "AE",
   },
