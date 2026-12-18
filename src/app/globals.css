@@ -419,3 +419,6 @@ main.wrap { padding-top: 22px; padding-bottom: 64px; min-height: 60vh; }
 .join-warning { background: var(--gold-2); border-color: #f1d98c; }
 .join-hero-bottom { margin-top: 0; }
 @media (max-width: 480px) { .join-hero h1 { font-size: 1.4rem; } .join-cta { width: 100%; justify-content: center; } }
+
+/* Google Map on the Contact page */
+.contact-map { display: block; width: 100%; height: clamp(280px, 50vw, 420px); margin: 20px 0; border: 0; border-radius: var(--radius); }

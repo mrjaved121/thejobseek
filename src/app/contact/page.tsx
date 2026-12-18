@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact/" },
 };
 
+const MAP_SRC =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.7607395443765!2d55.27133739678954!3d25.211289999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f433217b88f27%3A0xeccdfa8b62404a0d!2sAmer%20Lounge%20Financial%20Centre%20Metro%20%7C%20Amer%20Center%20Sheikh%20Zayed%20Road%20%7C%20Visa%20Services!5e0!3m2!1sen!2sae!4v1797583793570!5m2!1sen!2sae";
+
 export default function Contact() {
   const socials = Object.entries(SITE.social).filter(([, v]) => v);
   return (
@@ -38,6 +41,14 @@ export default function Contact() {
           ))}
         </p>
       )}
+      <iframe
+        className="contact-map"
+        src={MAP_SRC}
+        title="Google Map of our Dubai location"
+        loading="lazy"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+      />
       <p className="notice">
         We cannot help with individual job applications or visas, and we never ask for payment
         for jobs. Please apply through the official source linked in each article.
