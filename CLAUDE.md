@@ -67,8 +67,10 @@ Qiwa, iqama, LMRA and so on), repeated for each Gulf country.
    for example "Coming from outside the UAE?", for all nationalities, only with facts checked on
    an official site in the same run.
 7. At least two independent sources: the employer's or government's own page plus one more.
-8. Length (owner, 16 Dec 2026): every new or rewritten guide is at least 2,200 words, normally
-   2,200–3,000, not counting link addresses (`check:quality` enforces 2,200). Length must come from useful detail, not filler: a comparison or cost table,
+8. Length (owner, 19 Dec 2026): from 20 Dec 2026 every new or rewritten guide is at least 2,500
+   words, normally 2,500–3,500, not counting link addresses (`check:quality` enforces 2,500 for
+   articles dated or updated from 20 Dec 2026; older ones keep the earlier 2,200). Write and check
+   each guide with the seo-geo-optimizer skill, Step 4b (the 15 qualities and publishing checklist). Length must come from useful detail, not filler: a comparison or cost table,
    every document with where to get it in that Gulf country, fees in the local currency, timelines,
    common refusal or rejection reasons, a checklist, 6–8 FAQs. No padding, no boilerplate
    blocks repeated from other guides, no visible keyword lines.
