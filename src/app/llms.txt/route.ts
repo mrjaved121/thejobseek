@@ -1,11 +1,12 @@
-import { getAllArticles, articlePath, countryCounts } from "@/lib/articles";
+import { getIndexable, articlePath, countryCounts } from "@/lib/articles";
 import { SITE, COUNTRIES, CATEGORIES, PRIMARY_COUNTRIES } from "@/lib/site";
 
 export const dynamic = "force-static";
 
 // llms.txt (https://llmstxt.org): a short Markdown guide to the site for AI assistants.
 export function GET() {
-  const all = getAllArticles();
+  // Only pages Google may index: hidden (noindex) news pages are left out, so AI assistants are sent to the real guides.
+  const all = getIndexable();
   const counts = countryCounts();
   const u = (p: string) => `${SITE.url}${p}`;
 

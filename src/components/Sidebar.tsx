@@ -4,6 +4,7 @@ import { COUNTRIES, COUNTRY_CODES, PRIMARY_COUNTRIES, enabledCountries, SITE, ES
 import AdSlot from "./AdSlot";
 import SectionLabel from "./SectionLabel";
 import FollowFacebook from "./FollowFacebook";
+import JoinGroup from "./JoinGroup";
 
 export default function Sidebar({ exclude }: { exclude?: string }) {
   const all = getAllArticles();
@@ -29,6 +30,7 @@ export default function Sidebar({ exclude }: { exclude?: string }) {
         </ol>
       </section>
 
+      <JoinGroup compact />
       <FollowFacebook />
 
       <section>

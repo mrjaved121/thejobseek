@@ -55,6 +55,11 @@ export default function Header() {
               <Icon d={<path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0" />} />
               <span>Alerts</span>
             </a>
+          ) : SITE.social.facebookGroup ? (
+            <a href={SITE.social.facebookGroup} className="tile tile-gold" target="_blank" rel="noopener" data-cta="join-facebook-group">
+              <Icon d={<><circle cx="9" cy="8" r="3" /><path d="M3 20a6 6 0 0 1 12 0" /><circle cx="17" cy="9" r="2.5" /><path d="M15.5 14.5A5 5 0 0 1 21 19" /></>} />
+              <span>Group</span>
+            </a>
           ) : (
             <Link href="/countries/" className="tile tile-gold">
               <Icon d={<><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" /></>} />
