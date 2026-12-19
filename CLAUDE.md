@@ -37,7 +37,10 @@ Qiwa, iqama, LMRA and so on), repeated for each Gulf country.
   improve the existing page it names), and tick it (`- [x]`) in the same commit. When the page
   you improve has `noindex: true` (old news hidden on 16 Dec 2026), remove that line so the
   improved guide goes back into Google.
-- Main keyword difficulty under 20, never above 30. Confirm demand with Google autocomplete set
+- Keyword difficulty (owner, 19 Dec 2026, the same rule on all his websites): aim for a main
+  keyword under 30, easiest first. A keyword rated 30 to 39 is allowed only when the owner gives a
+  measured number for it (Ahrefs) and only after the easier topics; never 40 or above. Without a
+  measured number, the estimate must be clearly under 30. Confirm demand with Google autocomplete set
   to the Gulf country (`gl=ae`, `sa`, `qa`, `kw`, `om`, `bh`), and look at the first page of
   results: if it is mostly government pages plus big publishers with a page on exactly this
   phrase, use the narrower long-tail keyword the queue gives, or skip the topic. New queue ideas
