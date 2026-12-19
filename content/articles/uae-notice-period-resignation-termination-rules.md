@@ -106,7 +106,7 @@ Under Article 47, a dismissal is unlawful when it happens because the worker mad
 
 ## Can I join another employer after my contract ends?
 
-Yes, the portal says, if the contract ended lawfully: its term expired, it was ended under Article 42 or 45, or the employer ended it through no fault of yours. A grace period then lets you stay to find work or leave. The portal gives no number of days and refers readers to MoHRE and the ICP, the federal identity and residency authority.
+Yes, the portal says, if the contract ended lawfully: its term expired, it was ended under Article 42 or 45, or the employer ended it through no fault of yours. A grace period then lets you stay to find work or leave. The portal gives no number of days and refers readers to MoHRE and the ICP, the federal identity and residency authority. Our guide to a [UAE visa transfer to another company](/uae/uae-visa-transfer-to-another-company/) covers the transfer work permit, its fees and the 90-day limit.
 
 ## Tips for applicants from Pakistan and India
 

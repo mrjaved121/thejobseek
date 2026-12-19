@@ -66,7 +66,7 @@ Compare this with the rule after probation. The portal's termination page puts t
 
 Yes, and the notice depends on where you go next.
 
-**Joining another employer in the UAE.** Give written notice of at least one month. The portal adds that the new employer must compensate your current employer for the cost of recruiting you, unless a different arrangement has been agreed. Raise this with the new employer before you resign, because it is their bill.
+**Joining another employer in the UAE.** Give written notice of at least one month. The portal adds that the new employer must compensate your current employer for the cost of recruiting you, unless a different arrangement has been agreed. Raise this with the new employer before you resign, because it is their bill. The full process, fees and documents are in our guide to a [UAE visa transfer to another company](/uae/uae-visa-transfer-to-another-company/).
 
 **Leaving the job and the UAE.** Give 14 days' written notice. If you come back on a new work permit within three months of leaving, the portal says the new employer is liable for the first employer's recruitment costs, again unless agreed otherwise.
 

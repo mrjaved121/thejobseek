@@ -30,7 +30,7 @@ Main keyword in brackets. Use it in the title, description, first sentence and f
 - [x] Improve: usajobs-can-non-citizens-apply-federal-jobs [can non citizens apply for federal jobs]
 
 ## 1. UAE (first)
-- [ ] UAE visa transfer to another company: MOHRE steps, who pays, fees, notice, bans [uae visa transfer to another company] (autocomplete ae: "uae visa transfer", "how to change job in uae")
+- [x] UAE visa transfer to another company: MOHRE steps, who pays, fees, notice, bans [uae visa transfer to another company] (autocomplete ae: "uae visa transfer", "how to change job in uae")
 - [ ] UAE visa cancellation grace period: how many days by visa type, what you can do in it, fines after [uae visa cancellation grace period] or: [uae employment visa cancellation grace period]
 - [ ] MOHRE job offer letter check: how to verify a UAE job offer online [mohre job offer letter check]
 - [ ] Improve: uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules → part-time work permit in the UAE: who can get one, cost, validity, steps [part time work permit uae cost] or: [part time work permit validity in uae]
