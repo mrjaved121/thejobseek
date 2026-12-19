@@ -28,7 +28,8 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: "*", allow: "/", disallow: DISALLOW },
       { userAgent: AI_BOTS, allow: ["/", "/llms.txt", "/llms-full.txt"], disallow: DISALLOW },
     ],
-    sitemap: [`${SITE.url}/sitemap.xml`, `${SITE.url}/news-sitemap.xml`],
+    // news-sitemap.xml is no longer listed: the site publishes guides only (no short news since 16 Dec 2026), so it is always empty.
+    sitemap: [`${SITE.url}/sitemap.xml`],
     host: SITE.url,
   };
 }

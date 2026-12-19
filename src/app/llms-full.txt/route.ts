@@ -1,4 +1,4 @@
-import { getAllArticles, articlePath } from "@/lib/articles";
+import { getIndexable, articlePath } from "@/lib/articles";
 import { getAuthor } from "@/lib/authors";
 import { SITE, COUNTRIES, CATEGORIES } from "@/lib/site";
 
@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 
 // llms-full.txt: full Markdown text of recent articles, so AI assistants can read and cite accurately.
 export function GET() {
-  const items = getAllArticles().slice(0, 150);
+  const items = getIndexable().slice(0, 150); // hidden (noindex) pages left out
   const parts = [
     `# ${SITE.name} – full text of recent articles`,
     "",
