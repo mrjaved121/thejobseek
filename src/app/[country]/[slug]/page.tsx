@@ -7,6 +7,7 @@ import AdSlot from "@/components/AdSlot";
 import Story from "@/components/Story";
 import ShareBar from "@/components/ShareBar";
 import FollowFacebook from "@/components/FollowFacebook";
+import JoinGroup from "@/components/JoinGroup";
 import Thumb from "@/components/Thumb";
 import JsonLd from "@/components/JsonLd";
 import SectionLabel from "@/components/SectionLabel";
@@ -251,6 +252,7 @@ export default async function ArticlePage({ params }: Props) {
           </p>
         )}
 
+        <JoinGroup />
         <ShareBar url={shareUrl} title={a.title} label="Share this update" />
         <FollowFacebook compact />
 
