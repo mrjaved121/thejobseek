@@ -24,6 +24,10 @@ const MIN_WORDS = { guides: 1100, default: 700 };
 // instruction). Applies to new articles and to old ones rewritten (`updated`) since then.
 const LONG_FROM = new Date('2026-12-16T12:00:00+04:00');
 const MIN_WORDS_LONG = { guides: 2200, default: 2200 };
+// From 20 Dec 2026 (owner, 19 Dec 2026): every new or rewritten guide is at least 2,500 words.
+const LONGER_FROM = new Date('2026-12-20T00:00:00+04:00');
+const MIN_WORDS_LONGER = { guides: 2500, default: 2500 };
+const isLonger = (data) => [data.date, data.updated].some((d) => d && new Date(d) >= LONGER_FROM);
 // From 19 Dec 2026 (owner, 18 Dec 2026) the site targets the Gulf countries: no Pakistan keywords
 // in the title, description, slug or first tag, and no "Pakistan and India" section is required.
 const GULF_FROM = new Date('2026-12-19T00:00:00+04:00');
@@ -38,7 +42,7 @@ const words = (s) => (s.replace(/\]\([^)]*\)/g, '] ').replace(/https?:\/\/\S+/g,
 function checkArticle(file, data, body) {
   const problems = [];
   const headings = body.split('\n').filter((l) => /^#{2,4}\s/.test(l)).join('\n');
-  const table = isLong(data) ? MIN_WORDS_LONG : MIN_WORDS;
+  const table = isLonger(data) ? MIN_WORDS_LONGER : isLong(data) ? MIN_WORDS_LONG : MIN_WORDS;
   const min = table[data.category] || table.default;
   const count = words(body);
   if (count < min) problems.push(`only ${count} words (minimum ${min} for ${data.category || 'news'})`);
