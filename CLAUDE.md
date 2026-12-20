@@ -121,6 +121,8 @@ canonical, Open Graph/Twitter tags, image alt text, breadcrumbs and Article mark
   If another indexable page already targets it, improve that page instead (no cannibalisation).
 - Title (the `title` field) 50–60 characters with the main keyword near the start. Leave
   `seoTitle` out unless it is also 60 characters or fewer (the template ignores longer ones).
+  Whole browser title about 65 characters at most, brand included (owner, 20 Dec 2026, all sites):
+  the template adds " | TheJobSeek" only when the result stays within 60, so a 50–60 title is fine.
 - Description 140–158 characters: the answer plus a reason to click, main keyword included.
 - Slug: short, lowercase, keyword-based, country key first; never change the slug or `date` of
   an existing page.
