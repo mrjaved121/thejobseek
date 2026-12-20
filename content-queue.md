@@ -31,7 +31,7 @@ Main keyword in brackets. Use it in the title, description, first sentence and f
 
 ## 1. UAE (first)
 - [x] UAE visa transfer to another company: MOHRE steps, who pays, fees, notice, bans [uae visa transfer to another company] (autocomplete ae: "uae visa transfer", "how to change job in uae")
-- [ ] UAE visa cancellation grace period: how many days by visa type, what you can do in it, fines after [uae visa cancellation grace period] or: [uae employment visa cancellation grace period]
+- [x] UAE visa cancellation grace period: how many days by visa type, what you can do in it, fines after [uae visa cancellation grace period] or: [uae employment visa cancellation grace period] (20 Dec 2026: page one has Gulf News and Khaleej Times pages on the short phrase, so the long-tail keyword was used)
 - [ ] MOHRE job offer letter check: how to verify a UAE job offer online [mohre job offer letter check]
 - [ ] Improve: uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules → part-time work permit in the UAE: who can get one, cost, validity, steps [part time work permit uae cost] or: [part time work permit validity in uae]
 - [ ] Labour ban in the UAE: how to check it online, when it applies, how it is lifted [labour ban check uae] or: [labour ban lifting fees in uae]

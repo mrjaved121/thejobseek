@@ -181,7 +181,7 @@ Do not stop working and do not sign. Article 13 of the Labour Law forbids an emp
 
 Your residence visa is tied to the employer who sponsors it, so it is cancelled and issued again during the move. Three official points from the u.ae residence visa page:
 
-- **Grace period.** Residents get a grace period of up to 6 months, depending on the resident's category, to stay in the UAE after a residence permit is cancelled or expires. The page does not give the figure for each category, so confirm yours with [ICP](https://icp.gov.ae/en/) or, in Dubai, GDRFA's Amer service.
+- **Grace period.** Residents get a grace period of up to 6 months, depending on the resident's category, to stay in the UAE after a residence permit is cancelled or expires. The page does not give the figure for each category, so confirm yours with [ICP](https://icp.gov.ae/en/) or, in Dubai, GDRFA's Amer service. Our guide to the [UAE employment visa cancellation grace period](/uae/uae-employment-visa-cancellation-grace-period/) lists the days ICP gives each category.
 - **Overstay fine.** Staying past the grace period costs AED 50 a day.
 - **Dependants.** A person who sponsors a spouse and children must cancel the dependants' visas before cancelling their own. If your family is on your sponsorship, ask ICP or Amer before the cancellation what options exist to keep their visas valid during the job change; we could not confirm the current procedure on an official page today.
 
