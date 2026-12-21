@@ -50,7 +50,7 @@ MoHRE's homepage links to an "Offer Inquiry" page for employment offers and cont
 
 **What to prepare:** your passport, the transaction number from your employer, and your Emirates ID number if you already live in the UAE.
 
-**If nothing shows up:** ask the employer for the correct transaction number, then call MoHRE. Its website lists the call centre on **600 590000** and the Labour Claims and Advisory Center on **80084**. The ministry also offers its services through the MOHRE app.
+**If nothing shows up:** ask the employer for the correct transaction number, then call MoHRE. Its website lists the call centre on **600 590000** and the Labour Claims and Advisory Center on **80084**. The ministry also offers its services through the MOHRE app. For every field on the form, the common error messages and what a genuine offer must show, see our [MOHRE offer letter check by passport number](/uae/uae-mohre-offer-letter-check-by-passport-number/) guide.
 
 ## What are the 13 UAE work permit types?
 
