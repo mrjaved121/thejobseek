@@ -63,7 +63,7 @@ The UAE Government portal lists these 13 types. MoHRE issues them to companies r
 | Family-sponsored resident | A resident on a family visa who takes a job | 2 years |
 | Temporary | A worker lent to another company for a limited time | Limited period |
 | Mission | A worker brought from abroad for a time-bound project | Project period |
-| Part-time | Fewer hours or days than full time; more than one employer with approval | Not stated |
+| Part-time | Fewer hours or days than full time; more than one employer with approval. See the [part-time work permit cost and steps](/uae/uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules/) | 1 year (MOHRE service page) |
 | Juvenile | Young people aged 15 to 18, under safety conditions | 1 year |
 | Student training and employment | A 15-year-old student already in the UAE | 3 months |
 | UAE/GCC national | Emirati and GCC citizens | 2 years |

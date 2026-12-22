@@ -81,7 +81,7 @@ A low basic salary with large allowances therefore means low overtime pay. Check
 
 ## What if you work for more than one employer?
 
-The portal says that when a worker has more than one employer, neither the original employer nor the others may demand more hours than the employment contract sets, unless the worker agrees in writing. Keep a copy of anything you sign.
+The portal says that when a worker has more than one employer, neither the original employer nor the others may demand more hours than the employment contract sets, unless the worker agrees in writing. Keep a copy of anything you sign. A second job also needs its own permit: see [how to get a part-time work permit in the UAE](/uae/uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules/).
 
 ## How to apply the rules and claim unpaid overtime: step by step
 
