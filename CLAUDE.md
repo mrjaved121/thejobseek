@@ -55,6 +55,9 @@ Qiwa, iqama, LMRA and so on), repeated for each Gulf country.
   `content-queue.md` (category `guides`). No news.
 - So 1 guide a Dubai day, never more (`npm run check:quality` fails at 2).
 - Publishing nothing is better than publishing a weak article.
+- No skipped days (owner, 22 Dec 2026): if the first queue topic cannot be written honestly
+  (already covered, or its official sources cannot be opened), tick it with a one-line
+  "(skipped <date>: reason)" note and write the NEXT topic the same day.
 
 ## Every article must pass `npm run check:quality` before pushing
 1. Answer-first opening: who is hiring, how many jobs, where, the deadline, how to apply.
