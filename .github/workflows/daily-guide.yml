@@ -70,8 +70,8 @@ jobs:
             7. Tick the topic in content-queue.md in the same commit.
             8. Run `npm run check:quality`, `npm run check:originality` and `npm run build`. All must pass. Then
                `git checkout -- .` for any file the build changed that is not part of the guide.
-            9. Commit with message "TheJobSeek: <date> – guide: <topic>" ending with the line
-               "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>", then `git pull --rebase origin main` and
+            9. Commit with message "TheJobSeek: <date> – guide: <topic>" (no Co-Authored-By or other Claude lines;
+               the git author is already set to the owner), then `git pull --rebase origin main` and
                `git push origin main`. Never force-push. If the push fails, stop and report the error.
             10. Finish with a short report: title, URL (https://thejobseek.com/<country>/<slug>/), main keyword and its
                difficulty estimate with a reason, word count, sources, checks.

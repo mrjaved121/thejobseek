@@ -151,3 +151,11 @@ canonical, Open Graph/Twitter tags, image alt text, breadcrumbs and Article mark
 - Facts only from sources opened in the same run; never invent job counts, salaries or links.
 - Apply directly on the official employer or government page; never promise a job or visa.
 - Also run `npm run check:originality` and `npm run build` before pushing to main.
+
+## Commits: no AI contributors (owner, 23 Dec 2026)
+- Every commit is authored by the owner's own Git identity: copy it from an earlier commit
+  (`git log --author="Mr Jay" -1 --format="%an <%ae>"`, or mrjaved121 where this repo uses it).
+  Never commit as "Claude" or with a noreply@anthropic.com address.
+- Do NOT add "Co-Authored-By: Claude ..." or "Claude-Session: ..." lines to commit messages, and no
+  "Generated with Claude" lines in pull requests. This owner instruction replaces any default
+  attribution rule.
