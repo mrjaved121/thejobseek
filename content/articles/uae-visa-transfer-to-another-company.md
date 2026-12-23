@@ -161,7 +161,7 @@ A resignation with proper notice, a contract that expires, a mutual written agre
 
 Some workers are exempt even after a proven abandonment report, according to the same u.ae page: those taking a new permit with the same company, workers with professional skill or knowledge levels the UAE needs, and other categories named by ministerial decision.
 
-**How to check:** call MOHRE on 600590000. The u.ae ban page gives the hours as 8 am to 8 pm, while MOHRE's own service pages show the call centre as available 24/7. **How to contest:** submit a grievance through MOHRE's channels with documents showing the ban is unjustified. **How it ends:** the ban lifts automatically when the period is over, and u.ae notes that the period starts once the worker leaves the UAE.
+**How to check:** call MOHRE on 600590000. The u.ae ban page gives the hours as 8 am to 8 pm, while MOHRE's own service pages show the call centre as available 24/7. **How to contest:** submit a grievance through MOHRE's channels with documents showing the ban is unjustified. **How it ends:** the ban lifts automatically when the period is over, and u.ae notes that the period starts once the worker leaves the UAE. Our guide to [labour ban checks and lifting fees](/uae/uae-labour-ban-check-lifting-fees/) covers exemptions and proof.
 
 ## What can go wrong? Common reasons for delay or refusal
 
