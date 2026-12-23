@@ -79,7 +79,7 @@ What the portal states about the ban:
 - It follows a labour complaint filed by the employer, which MoHRE reviews before deciding.
 - It runs for one year, counted from the day the worker departs from the UAE, and lifts automatically.
 - You can check for a ban by calling MoHRE on **600590000**, 8 am to 8 pm, in several languages.
-- You can contest it with a grievance request to MoHRE, attaching documents that show the ban is unjustified.
+- You can contest it with a grievance request to MoHRE, attaching documents that show the ban is unjustified. See [how to check and contest a UAE labour ban](/uae/uae-labour-ban-check-lifting-fees/).
 
 The pages we read do not explain how the ban fits with the notice routes above. So before resigning in probation, call MoHRE, describe your case and note the answer. If the employer has broken the contract, for example by not paying the agreed salary, keep the proof: the ban rule applies only where the employer has not breached its obligations.
 
