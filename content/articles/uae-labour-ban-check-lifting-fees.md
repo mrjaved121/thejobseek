@@ -118,7 +118,7 @@ The law says a foreign worker who leaves the country without following these rul
 
 An employer can report you only if you have been away for **more than seven days in a row**, it does not know where you are, and it cannot reach you. A short absence, or one where you answered your manager's messages, does not fit that test.
 
-MOHRE's [absence report service](https://www.mohre.gov.ae/en/services/filing-a-labor-complaint-absence-from-work-2022) adds that the worker must be inside the UAE, and that the work permit is cancelled automatically in most cases once the ministry approves the report. Its listed completion time is only 2 working days, so act fast if you hear that one was filed.
+MOHRE's [absence report service](https://www.mohre.gov.ae/en/services/filing-a-labor-complaint-absence-from-work-2022) adds that the worker must be inside the UAE, and that the work permit is cancelled automatically in most cases once the ministry approves the report. Its listed completion time is only 2 working days, so act fast if you hear that one was filed. The full process is in our guide on [how to remove an absconding case in the UAE](/uae/uae-how-to-remove-absconding-case/).
 
 ### 3. A fictitious company
 

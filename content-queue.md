@@ -35,7 +35,7 @@ Main keyword in brackets. Use it in the title, description, first sentence and f
 - [x] MOHRE job offer letter check: how to verify a UAE job offer online [mohre job offer letter check] (21 Dec 2026: page one has Gulf News and u.ae pages on the short phrase, so the autocomplete long-tail [mohre offer letter check by passport number] was used)
 - [x] Improve: uae-part-time-jobs-2026-sharjah-scheme-pension-expat-rules → part-time work permit in the UAE: who can get one, cost, validity, steps [part time work permit uae cost] or: [part time work permit validity in uae]
 - [x] Labour ban in the UAE: how to check it online, when it applies, how it is lifted [labour ban check uae] or: [labour ban lifting fees in uae] (23 Dec 2026: u.ae and Gulf News have pages on the short phrase, so the long-tail keyword was used)
-- [ ] Absconding case in the UAE: how to check, what it means, how a false report is removed [absconding case check uae] or: [false absconding case in uae]
+- [x] Absconding case in the UAE: how to check, what it means, how a false report is removed [absconding case check uae] or: [false absconding case in uae] (24 Dec 2026: Gulf News has a page on the short check phrase, so the autocomplete long-tail [how to remove absconding case in uae] was used)
 - [ ] Work permit cancellation in the UAE: process, fee, cancellation paper, status check [work permit cancellation paper uae] or: [work permit cancellation uae status]
 - [ ] WPS salary delay in the UAE: fines on the employer, what the worker can do, how to complain [wps salary delay fine] (link the labour complaint guide; do not repeat it)
 - [ ] UAE family visa minimum salary: salary rule, documents, cost, steps [uae family visa minimum salary] or: [uae family visa salary requirements]
