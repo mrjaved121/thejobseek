@@ -171,7 +171,7 @@ Some workers are exempt even after a proven abandonment report, according to the
 - **More than 90 days have passed** since the cancellation.
 - **The new company's file is suspended.** The u.ae work permits page says firms are denied new permits for certain violations, including failing to provide proper labour accommodation, and MOHRE may refuse permits to companies that are fictitious or do not comply with the Wage Protection System.
 - **The job title does not match** the company's licensed activities, or your certificate does not match the skill level.
-- **An absence report is filed against you.** If you stop coming to work before the cancellation, the employer can report work abandonment.
+- **An absence report is filed against you.** If you stop coming to work before the cancellation, the employer can report work abandonment. See [how to remove an absconding case](/uae/uae-how-to-remove-absconding-case/).
 
 ### What if the old employer will not cancel or will not pay?
 
