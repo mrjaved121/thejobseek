@@ -165,7 +165,7 @@ Some workers are exempt even after a proven abandonment report, according to the
 
 ## What can go wrong? Common reasons for delay or refusal
 
-- **The old permit is still active.** MOHRE will not issue a transfer permit to a candidate who holds an active work permit.
+- **The old permit is still active.** MOHRE will not issue a transfer permit to a candidate who holds an active work permit. See [what the work permit cancellation paper is and how to check its status](/uae/uae-work-permit-cancellation-paper-status/).
 - **You did not sign the cancellation, or the employer did not declare your dues paid.** Gulf News lists both as reasons MOHRE does not approve a cancellation. This protects you: never sign that you received money you have not received.
 - **The old employer has unpaid fines** for issuing permits late or not renewing them. MOHRE requires these to be settled before cancellation.
 - **More than 90 days have passed** since the cancellation.
