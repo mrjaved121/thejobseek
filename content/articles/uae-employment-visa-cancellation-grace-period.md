@@ -194,7 +194,7 @@ Family members have their own grace periods after their permits are cancelled. K
 
 Normally only the sponsor can cancel a residence visa, the UAE Government portal says. For an employee the order is fixed: the company applies to MOHRE to cancel the labour contract and work permit, the employee signs, and then the company applies for the residence cancellation, online or through a registered typing centre.
 
-MOHRE lists exceptions to the signature rule: a worker who is abroad, has died, has a contagious disease, or was cancelled administratively. ICP also accepts an "exceptional cancellation" request based on circumstances such as disputes or the death of the guarantor.
+MOHRE lists exceptions to the signature rule: a worker who is abroad, has died, has a contagious disease, or was cancelled administratively. What the form says, the fee and how to follow the request are in our guide to the [work permit cancellation paper in the UAE](/uae/uae-work-permit-cancellation-paper-status/). ICP also accepts an "exceptional cancellation" request based on circumstances such as disputes or the death of the guarantor.
 
 If your employer refuses to cancel after your contract has ended, or asks you to sign that you were paid when you were not, do not sign. File a complaint with MOHRE first; our guide on [how to file a labour complaint in the UAE](/uae/uae-how-to-file-a-labour-complaint-in-uae-mohre-steps-time-limits-2026/) gives the steps and time limits. If you lost the job involuntarily and were insured, read our [ILOE insurance guide](/uae/uae-iloe-unemployment-insurance-guide/) for the claim.
 
