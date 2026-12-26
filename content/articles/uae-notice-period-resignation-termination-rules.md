@@ -85,6 +85,8 @@ Article 45 gives four cases in which you may go without notice and still keep yo
 | You are told to do work fundamentally different from your contract | No written consent from you; cases of necessity are excepted |
 | Grave danger to safety or health | The employer knew and did not remove it |
 
+If late pay is the breach, first check [when a UAE salary counts as delayed](/uae/uae-salary-due-first-of-month-wps-resolution-340-2026/) under the WPS rules.
+
 Leaving outside these cases, without notice, exposes you to the notice allowance. It can also lead to a "work abandonment" report. A separate portal page says a proven abandonment report brings a one-year ban on a new work permit, and that the year is counted from the day the worker leaves the country. To check for a ban, the portal gives MoHRE's call centre, 600590000, open 8 am to 8 pm.
 
 ## What is arbitrary dismissal?

@@ -40,7 +40,7 @@ MOHRE's service page says the service is for employers and employees when one si
 
 Every applicant has to give an ID card number. Workers also enter their passport number, name, date of birth and nationality.
 
-Common reasons to complain are unpaid or late wages, unpaid gratuity, leave pay and notice pay. If you are unsure what you are owed, read our guides on [gratuity calculation](/uae/uae-end-of-service-gratuity-calculation-guide/) and [notice period rules](/uae/uae-notice-period-resignation-termination-rules/) first, and write down the amount you are claiming.
+Common reasons to complain are unpaid or late wages, unpaid gratuity, leave pay and notice pay. For late pay, see the [WPS salary delay fine and penalty timeline](/uae/uae-salary-due-first-of-month-wps-resolution-340-2026/). If you are unsure what you are owed, read our guides on [gratuity calculation](/uae/uae-end-of-service-gratuity-calculation-guide/) and [notice period rules](/uae/uae-notice-period-resignation-termination-rules/) first, and write down the amount you are claiming.
 
 ## What are the key facts, fees and time limits?
 
