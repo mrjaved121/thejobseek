@@ -164,7 +164,7 @@ Do not stop working or leave the accommodation without advice; an absence report
 - **Signing a second, lower contract after arrival.** The contract registered with MOHRE is what counts. Refuse to sign a new one under pressure and call 600590000.
 - **Counting free housing twice.** If accommodation is provided, do not also expect a housing allowance unless the contract lists one.
 - **Paying for the visa from your salary.** Deductions for recruitment costs are illegal under Article 6.
-- **Planning to bring family on a labourer's wage.** You need AED 4,000, or AED 3,000 plus accommodation.
+- **Planning to bring family on a labourer's wage.** You need AED 4,000, or AED 3,000 plus accommodation. Our guide to the [UAE family visa minimum salary and documents](/uae/uae-family-visa-salary-requirements/) has the fees and steps.
 - **Flying without the Protector stamp.** Without a countersigned Foreign Service Agreement you have no Pakistani record of the salary you were promised.
 - **Waiting months before complaining.** MOHRE's complaint service is free; unpaid wages are easier to prove early.
 

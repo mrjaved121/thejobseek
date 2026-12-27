@@ -186,7 +186,7 @@ The residence cancellation is filed by the sponsor, which for an employee is the
 - have their permits held for a short time, against a fee, while you move to a new job;
 - lodge the AED 5,000 guarantee. ICP says this is offered when the sponsor's change to another employer has been approved, the sponsor meets the salary and occupation conditions for all family members, the sponsor's own residence is valid or within the legal grace period, and the family's permits are valid for at least three months.
 
-Family members have their own grace periods after their permits are cancelled. Khaleej Times reported in 2022, quoting an ICP customer care agent, that dependents of skilled workers received 60 days even when the worker received more. Check each person's file separately on File Validity.
+Family members have their own grace periods after their permits are cancelled. Khaleej Times reported in 2022, quoting an ICP customer care agent, that dependents of skilled workers received 60 days even when the worker received more. Check each person's file separately on File Validity. If you will sponsor them again from a new job, see the [UAE family visa salary requirements](/uae/uae-family-visa-salary-requirements/).
 
 **Emirates ID.** ICP's cancellation steps end with the cancellation of the residence permit "and the linked Emirates ID card". Expect services that depend on a valid Emirates ID to ask for your new one once it is issued.
 
