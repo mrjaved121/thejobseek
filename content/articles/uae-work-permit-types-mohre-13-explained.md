@@ -98,7 +98,7 @@ The company applies for the permit, so the fee is its business. If a recruiter a
 
 ## What happens when you renew, change jobs or leave?
 
-- **Renewal:** the company must still meet the issuing conditions, provide the required documents and pay the fee for its category.
+- **Renewal:** the company must still meet the issuing conditions, provide the required documents and pay the fee for its category. If it is late, see our [labour card fine check for the UAE](/uae/uae-labour-card-fine-check-status/).
 - **Transfer:** moving to a new UAE employer needs a transfer permit, valid for two years.
 - **Cancellation:** the company files a formal request, settles any fines for late issuing or renewal, and **confirms you have received all your dues**. Check your final pay before you agree. Our [UAE gratuity guide](/uae/uae-end-of-service-gratuity-calculation-guide/) shows how end-of-service pay is worked out.
 

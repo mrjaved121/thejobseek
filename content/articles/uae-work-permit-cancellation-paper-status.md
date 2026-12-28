@@ -211,7 +211,7 @@ If MOHRE decides against you, its [grievance service](https://www.mohre.gov.ae/e
 
 ## Why are cancellation requests delayed or refused?
 
-- **Unpaid fines** for late issue or renewal of the permit.
+- **Unpaid fines** for late issue or renewal of the permit. Our [labour card fine check guide](/uae/uae-labour-card-fine-check-status/) shows how to see the expiry date and work out the fine.
 - **No signature** from a worker who is inside the country.
 - **No dues statement** from the establishment.
 - **Missing attachments**, such as the unfit medical form or residence details for a worker abroad.
