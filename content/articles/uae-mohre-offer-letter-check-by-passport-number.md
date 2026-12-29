@@ -187,7 +187,7 @@ The UAE Government portal's fraud page gives a further number for questions abou
 Fake offers are designed to look like MOHRE forms. A real transaction number on a real MOHRE page is the best defence, but watch for these signs too:
 
 - **You are asked to pay.** The UAE Government portal states that recruitment expenses are the employer's responsibility under the Labour Law. Gulf News adds that recruitment, visa and processing fees must all be paid by the employer. Never pay an agent, a recruiter, a "visa officer" or anyone else for a job, a visa, an interview or the offer check itself. The check is free.
-- **You are told to come on a visit visa.** The portal says a visit or tourist visa does not give the right to work, and working on one leads to fines and legal liability.
+- **You are told to come on a visit visa.** The portal says a visit or tourist visa does not give the right to work, and working on one leads to fines and legal liability. If you want to search on your own first, see the [UAE job seeker visa price and requirements](/uae/uae-jobseeker-visit-visa-requirements/).
 - **There is no transaction number,** or you are told the offer "will be registered later" after you pay.
 - **The checking link comes from the recruiter.** Type the MOHRE address yourself.
 - **The offer was never signed by the employer.** The portal says the employer signs the offer electronically before sending it.

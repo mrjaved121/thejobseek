@@ -132,7 +132,7 @@ You have four lawful ways out of a grace period. Each one must be finished, not 
 |---|---|---|---|
 | New job, new work permit | Anyone with an offer | The new employer applies to MOHRE within 90 days of the old permit's cancellation; MOHRE lists 2 working days for the permit | MOHRE transfer work permit page |
 | Family sponsorship | Spouse or child of a resident who meets the sponsorship rules | A family member who is a resident sponsors your new residence visa | Gulf News, 14 February 2025 |
-| Job seeker visit visa | Graduates and skilled workers | 60, 90 or 120 days, single trip, no sponsor; needs skill level 1 to 3 or a recent degree from a top-500 university, a bachelor's degree and a financial guarantee | u.ae job seeker visa page |
+| [Job seeker visit visa](/uae/uae-jobseeker-visit-visa-requirements/) | Graduates and skilled workers | 60, 90 or 120 days, single trip, no sponsor; needs skill level 1 to 3 or a recent degree from a top-500 university, a bachelor's degree and a financial guarantee | u.ae job seeker visa page |
 | Leave the UAE | Everyone else | Exit before the last day; no fine and no departure permit needed | ICP |
 
 ### Can you work while you wait?
