@@ -110,7 +110,7 @@ MOHRE says every skill level and profession can apply. This matters because olde
 | On a visit or tourist visa | No | A residence visa first |
 | Employed by a free zone company | Ask first | The free zone authority's own rules, then MOHRE if the second job is on the mainland |
 | You want to give private lessons | Use another permit | MOHRE's free private teacher permit, valid for two years |
-| You want your own clients, not an employer | Use another permit | A freelance permit |
+| You want your own clients, not an employer | Use another permit | A freelance permit: see the [Dubai freelance visa cost for 2 years](/uae/uae-freelance-visa-dubai-cost-for-2-years/) |
 
 Sources: MOHRE and the UAE Government portal, December 2026. The portal gives an age range of 18 to 65 for family visa holders.
 

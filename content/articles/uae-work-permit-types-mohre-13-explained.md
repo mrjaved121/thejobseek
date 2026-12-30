@@ -69,7 +69,7 @@ The UAE Government portal lists these 13 types. MoHRE issues them to companies r
 | UAE/GCC national | Emirati and GCC citizens | 2 years |
 | Golden Visa holder | A Golden Residency holder inside the UAE | 2 years |
 | National trainee | Training a UAE citizen in line with their qualification | 12 months, renewable |
-| Freelance | Self-employed people, including those on self-sponsored residence | Not stated |
+| Freelance | Self-employed people, including those on self-sponsored residence (Dubai's free zone route is separate: see [freelance visa costs in Dubai](/uae/uae-freelance-visa-dubai-cost-for-2-years/)) | Not stated |
 | Private teacher | Qualified people giving private lessons | 2 years, free |
 
 **Salary:** a work permit does not set your pay. The salary is written in your job offer and contract, which is why you should read them on the Offer Inquiry page.
