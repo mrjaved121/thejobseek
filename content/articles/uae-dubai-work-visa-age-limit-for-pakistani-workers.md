@@ -77,7 +77,7 @@ Domestic workers fall under a different law, Federal Decree-Law No. 9 of 2022, a
 - domestic workers are capped at age 60;
 - a worker can be exempt if he or she is already inside the UAE, the previous domestic visa was cancelled by a domestic employer, and the termination was no more than three months ago.
 
-The same page lists the employer's side: a family income of at least AED 25,000 a month, proof of housing, a bank statement for three months, and a passport valid for at least three months for the worker. The permit takes two working days once the papers are complete. This matters for Pakistani men hired as house drivers, cooks, gardeners or security guards for families: if you are 60 or older and outside the UAE, MOHRE's page gives no route for a new domestic permit.
+The same page lists the employer's side: a family income of at least AED 25,000 a month, proof of housing, a bank statement for three months, and a passport valid for at least three months for the worker. The permit takes two working days once the papers are complete. For the costs, salary and licence rules, read our [house driver visa UAE guide](/uae/uae-house-driver-visa-cost-salary-rights/). This matters for Pakistani men hired as house drivers, cooks, gardeners or security guards for families: if you are 60 or older and outside the UAE, MOHRE's page gives no route for a new domestic permit.
 
 ## Age rules at a glance: which limit applies to you?
 

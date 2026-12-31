@@ -184,7 +184,7 @@ Do not go to the airport without checking. A lawyer interviewed by Gulf News in 
 
 ## How do domestic workers remove an absconding report?
 
-House drivers, nannies, cooks and other household staff are under a different law and use different services.
+House drivers, nannies, cooks and other household staff are under a different law and use different services. The [UAE house driver visa guide](/uae/uae-house-driver-visa-cost-salary-rights/) explains that law, the costs and the rights that come with it.
 
 | Point | Worker applies | Employer applies |
 |---|---|---|
