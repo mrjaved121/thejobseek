@@ -172,6 +172,7 @@ Some workers are exempt even after a proven abandonment report, according to the
 - **The new company's file is suspended.** The u.ae work permits page says firms are denied new permits for certain violations, including failing to provide proper labour accommodation, and MOHRE may refuse permits to companies that are fictitious or do not comply with the Wage Protection System.
 - **The job title does not match** the company's licensed activities, or your certificate does not match the skill level.
 - **An absence report is filed against you.** If you stop coming to work before the cancellation, the employer can report work abandonment. See [how to remove an absconding case](/uae/uae-how-to-remove-absconding-case/).
+- **A police certificate is missing.** A free zone notice from July 2026 lists 24 nationalities that need one for a new employment visa. See [how to get a UAE police clearance certificate and check its status](/uae/uae-police-clearance-certificate-online-status-check/).
 
 ### What if the old employer will not cancel or will not pay?
 

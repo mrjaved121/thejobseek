@@ -100,7 +100,7 @@ If you prefer menus, every task in the table except the tenancy item is also lis
 
 **Set up UAE PASS yourself, after arrival.** You need your own Emirates ID, phone and face scan, so nobody else can do it for you. Do not give your PIN, codes or UAE PASS password to anyone, including a "visa agent" or room-mate.
 
-**Attestation, police clearance and medicals** are separate from DubaiNow. They are part of the visa process your employer runs. Your offer letter or HR tells you which of these you need; our [good conduct certificate guide](/uae/uae-good-conduct-certificate-work-visa-nationalities-2026/) explains who is asked for one.
+**Attestation, police clearance and medicals** are separate from DubaiNow. They are part of the visa process your employer runs. Your offer letter or HR tells you which of these you need; our [UAE police clearance certificate guide](/uae/uae-police-clearance-certificate-online-status-check/) explains who is asked for one.
 
 **India: emigration clearance on eMigrate (ECR/ECNR).** India's [eMigrate portal](https://emigrate.gov.in/) says workers holding ECR passports and going to a notified (ECR) country get electronic emigration clearance from the Protector of Emigrants through eMigrate. The clearance is for ECR passports; ECNR holders should check the portal for any registration that applies to them. Do this before you fly. For help, call eMigrate free on 1800 11 3090.
 
