@@ -16,7 +16,7 @@ keyPoints:
   - "The UAE Government portal says notice must be in writing and last at least 30 days and at most 90 days, with the worker on full pay throughout."
   - "A side that does not serve the notice owes the other a notice allowance based on the worker's last wage, even where no harm was caused."
   - "A worker can leave without notice and keep end-of-service rights in four cases under Article 45, two of which have 14-day and 5-day reporting limits."
-  - "Employers must pay outstanding wages, other entitlements and gratuity within 14 days of the contract ending, and no claim is heard after one year."
+  - "Employers must pay outstanding wages, other entitlements and gratuity within 14 days of the contract ending, and claims have a legal time limit, so file within the first year."
 faq:
   - q: "What is the notice period in the UAE in 2026?"
     a: "Not less than 30 days and not more than 90 days, as written in your contract. It must be given in writing, and the contract and your full wage continue until it ends."
@@ -27,7 +27,7 @@ faq:
   - q: "How much compensation is paid for arbitrary dismissal in the UAE?"
     a: "The court decides, but the UAE Government portal says it cannot be more than three months of your last wage. Gratuity, notice dues and unpaid dues are claimed on top."
 ---
-**The UAE notice period is at least 30 days and at most 90 days, given in writing, and you stay on full pay until it ends.** The rule is the same whether you resign or your employer ends the contract. A side that skips the notice must pay the other a notice allowance. There is no form to file for a normal resignation; if your dues are not paid, you complain to the Ministry of Human Resources and Emiratisation (MoHRE) through its [official services page](https://www.mohre.gov.ae/en/services.aspx) or by phone on 80084.
+**The UAE notice period is at least 30 days and at most 90 days, given in writing, and you stay on full pay until it ends.** The rule is the same whether you resign or your employer ends the contract, and it also covers [resigning from a limited contract](/uae/uae-limited-contract-resignation-notice-gratuity/) before its end date. A side that skips the notice must pay the other a notice allowance. There is no form to file for a normal resignation; if your dues are not paid, you complain to the Ministry of Human Resources and Emiratisation (MoHRE) through its [official services page](https://www.mohre.gov.ae/en/services.aspx) or by phone on 80084.
 
 We rewrote this guide on 8 December 2026 from four pages of the UAE Government portal, all opened that day: [terminating employment contracts](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/terminating-employment-contracts), [resolving labour disputes](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute), [the one-year work permit ban](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/banning-the-issuance-of-a-new-work-permit-for-one-year) and [end-of-service benefits](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector). The first three show "updated on 12 Aug 2026".
 
@@ -55,7 +55,7 @@ Notice inside a probation period follows different, shorter rules. Those are in 
 | Different notice for each side | Not allowed, unless the difference favours the worker |
 | Final settlement | Within 14 days after the contract ends: unpaid wages, gratuity and other entitlements |
 | Arbitrary dismissal | Compensation set by the court, never above three months of the last wage |
-| Time limit for claims | One year from the violation; later claims are not heard |
+| Time limit for claims | The portal says one year from the violation; a 2024 amendment made it two years from the end of the job |
 
 A simple example: your contract says 30 days and your last monthly wage was AED 3,000. If the employer tells you to stop coming in today, the allowance for the unserved month is AED 3,000. That is our arithmetic, not an official calculator.
 
@@ -104,7 +104,7 @@ Under Article 47, a dismissal is unlawful when it happens because the worker mad
 7. **Follow the settlement.** MoHRE first seeks an amicable deal. If none is reached within 14 days, the dispute goes to the competent court. For a claim worth less than AED 50,000, the portal adds, MoHRE can settle the matter itself with a final decision.
 8. **Register at court on time.** If your complaint is referred, you have at most 14 days from the referral to register it. Court fees are waived for workers when the claim is below AED 100,000.
 
-**Deadline:** there is no application closing date for any of this, but the law gives you one year. Count it from the day the violation happened; after that, the portal says, a claim will not be heard.
+**Deadline:** there is no application closing date for any of this, but there is a legal time limit for claims. The portal still says one year from the violation. Law firm [Clyde & Co](https://www.clydeco.com/en/insights/2024/09/significant-amendments-to-the-uae-labour-law) reports that a 2024 amendment made it two years from the end of the job. File within the first year to be safe under both.
 
 ## Can I join another employer after my contract ends?
 

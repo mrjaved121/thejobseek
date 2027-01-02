@@ -123,7 +123,7 @@ Three points are worth extra attention:
 
 **The basic salary.** The sample form fills in a total of AED 3,500 made up of a basic salary of AED 1,650 and AED 825 for housing, with transport provided by the employer. These are only sample figures, but they show how a total can be much higher than the basic. The UAE Government portal's [end-of-service benefits page](https://u.ae/en/information-and-services/jobs/sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector) says gratuity is worked out on the basic salary only, without housing or transport allowances, so read that line carefully. Our [UAE gratuity calculation guide](/uae/uae-end-of-service-gratuity-calculation-guide/) shows the effect with worked examples.
 
-**The contract length and notice.** The sample offer is a limited contract for two years with 30 days' notice on both sides. The UAE Government portal says private-sector contracts are fixed-term and may not exceed three years, though they can be renewed as often as both sides wish.
+**The contract length and notice.** The sample offer is a limited contract for two years with 30 days' notice on both sides. The UAE Government portal says private-sector contracts are fixed-term and may not exceed three years, though they can be renewed as often as both sides wish. The National reported that a 2022 amendment lifted the three-year limit; see our guide to [limited contracts in the UAE](/uae/uae-limited-contract-resignation-notice-gratuity/).
 
 **Probation.** Article 1 states the probation period. See our [UAE probation period rules](/uae/uae-probation-period-rules-notice/) for what that means if you later resign or are let go.
 

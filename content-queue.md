@@ -44,7 +44,7 @@ Main keyword in brackets. Use it in the title, description, first sentence and f
 - [x] Freelance visa in Dubai: cost for 1 and 2 years, requirements, who qualifies, steps [freelance visa dubai cost] or: [freelance visa dubai cost for 2 years] (30 Dec 2026: Bayut, Property Finder and Khaleej Times have pages on the short phrase, so the long-tail 2-years keyword was used)
 - [x] House driver visa in the UAE: domestic worker visa, cost, salary, rights [house driver visa uae] (31 Dec 2026: page one is mostly visa agencies, no big-publisher page on this phrase, so the main keyword was used)
 - [x] Police clearance certificate in the UAE: online application, fee, status check [police clearance certificate uae online] or: [police clearance certificate uae fee] (1 Jan 2027: Gulf News, Emirates 24|7, Wego and Bayut have pages on the short phrases, so the autocomplete long-tail [police clearance certificate uae online status check] was used)
-- [ ] Limited contract in the UAE: resignation, gratuity and what changed [limited contract uae resignation] (link the gratuity and notice period guides)
+- [x] Limited contract in the UAE: resignation, gratuity and what changed [limited contract uae resignation] (link the gratuity and notice period guides) (2 Jan 2027: page one is u.ae pages on the general topic, legal Q&As and outdated guides, so the main keyword was used)
 - [ ] Salary certificate in the UAE: what it is, how to get one, MOHRE and UAE Pass options [salary certificate uae mohre]
 - [ ] Dubai driving licence for expats: who can convert a licence, RTA steps, cost [dubai driving license for expats]
 - [ ] Improve: how-to-find-a-job-in-uae-guide → how to find a job in the UAE: official portals, CV, visa options, scams [how to find new job in uae]

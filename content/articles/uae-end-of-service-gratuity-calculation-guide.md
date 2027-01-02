@@ -15,7 +15,7 @@ keyPoints:
   - "UAE gratuity for foreign private-sector workers is 21 days of basic salary for each of the first 5 years and 30 days for each year after that, according to the UAE Government portal."
   - "You need at least one year of continuous service; allowances and days of unpaid absence are left out, and the total can never exceed two years' wages."
   - "The employer must pay gratuity and all other dues within 14 days of the contract ending."
-  - "Unpaid gratuity can be taken to MoHRE, which can issue a final decision on claims under AED 50,000; claims older than one year are not heard."
+  - "Unpaid gratuity can be taken to MoHRE, which can issue a final decision on claims under AED 50,000; file within one year of the job ending to stay inside every published time limit."
 faq:
   - q: "How is gratuity calculated in the UAE?"
     a: "Take your last basic salary without allowances. You get 21 days of it for each of the first 5 years and 30 days for each later year. The total cannot exceed two years' wages."
@@ -42,7 +42,7 @@ The portal bases its rules on Article 51 of the UAE Labour Law (Federal Decree L
 - Gratuity is worked out on your **last basic salary**. Housing, transport, utilities and furniture allowances are not included.
 - The employer **may deduct amounts you owe** the company from the gratuity.
 
-The portal ties gratuity to the end of the contract and one year of service. Its formula makes no distinction between a worker who resigns and one who is let go.
+The portal ties gratuity to the end of the contract and one year of service. Its formula makes no distinction between a worker who resigns and one who is let go. Our guide to [limited contract resignation and gratuity](/uae/uae-limited-contract-resignation-notice-gratuity/) explains the old rule that did cut it.
 
 ## How is gratuity calculated?
 
@@ -102,7 +102,7 @@ The scheme covers the private sector and free zones. If your employer enrols you
 
 **Prepare:** passport and Emirates ID copies, your contract, payslips or bank statements, the resignation or termination letter, and the settlement statement if you have one.
 
-**Time limit:** the portal sets a one-year limit: a claim older than a year, counted from the violation, will not be heard. Do not wait for months on promises.
+**Time limit:** the portal quotes a one-year limit, counted from the violation. That looks outdated: [Clyde & Co](https://www.clydeco.com/en/insights/2024/09/significant-amendments-to-the-uae-labour-law) says claims can now be brought for up to two years after employment ends, following a change in 2024. Filing in the first twelve months keeps you inside either limit. Do not wait for months on promises.
 
 ## Tips for applicants from Pakistan and India
 
